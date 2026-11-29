@@ -40,13 +40,13 @@ export async function generateMetadata({
     authors: [{ name: SITE_CONFIG.name }],
     // Search Console verificado por DNS (propiedad de Dominio). Este meta tag
     // es solo un método alternativo opcional; se activa si se define la env.
-    ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-      ? {
-          verification: {
-            google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
-          },
-        }
-      : {}),
+    // Pinterest: verificación del sitio (no quitar).
+    verification: {
+      ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+        ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+        : {}),
+      other: { "p:domain_verify": "a207db64135d7f1efe4adb43430ab6be" },
+    },
     openGraph: {
       type: "website",
       siteName: SITE_CONFIG.name,

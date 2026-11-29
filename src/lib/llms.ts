@@ -102,6 +102,7 @@ function contactBlock(locale: Locale, r: GooglePlaceData): string[] {
     `- TikTok: [tiktok.com/@clinicahispananslaporte](${SOCIAL_LINKS.tiktok})`,
     `- Nextdoor: [nextdoor.com/pages/clinica-hispana-nueva-salud-la-porte-la-porte-tx](${SOCIAL_LINKS.nextdoor})`,
     `- Yelp: [yelp.com/biz/clinica-hispana-nueva-salud-la-porte](${SOCIAL_LINKS.yelp})`,
+    `- Pinterest: [pinterest.com/clinicahispananslaporte](${SOCIAL_LINKS.pinterest})`,
     "",
     ...t.facts(r).map((f) => `- ${f}`),
     "",

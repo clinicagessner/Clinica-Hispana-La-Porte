@@ -41,6 +41,7 @@ const SAME_AS = [
   SOCIAL_LINKS.tiktok,
   SOCIAL_LINKS.nextdoor,
   SOCIAL_LINKS.yelp,
+  SOCIAL_LINKS.pinterest,
 ];
 
 // Valores de la enumeración MedicalSpecialty de schema.org.
