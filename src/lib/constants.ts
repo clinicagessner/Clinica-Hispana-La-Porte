@@ -81,6 +81,9 @@ export const SOCIAL_LINKS = {
   instagram: "https://www.instagram.com/clinicanuevasaludporte",
   youtube: "https://www.youtube.com/@NuevaSaludLaPorte",
   x: "https://x.com/NSLaPorte",
+  tiktok: "https://www.tiktok.com/@clinicahispananslaporte",
+  nextdoor: "https://nextdoor.com/pages/clinica-hispana-nueva-salud-la-porte-la-porte-tx/",
+  yelp: "https://www.yelp.com/biz/clinica-hispana-nueva-salud-la-porte",
 } as const;
 
 // Fallback de build para rating/reseñas. La data en vivo la trae

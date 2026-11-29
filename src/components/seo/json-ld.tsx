@@ -33,7 +33,15 @@ const postalAddress = {
 export const CLINIC_ID = `${SITE_CONFIG.baseUrl}/#clinic`;
 
 // Solo perfiles reales de la clínica (los mismos que enlaza el sitio).
-const SAME_AS = [SOCIAL_LINKS.facebook, SOCIAL_LINKS.instagram, SOCIAL_LINKS.youtube, SOCIAL_LINKS.x];
+const SAME_AS = [
+  SOCIAL_LINKS.facebook,
+  SOCIAL_LINKS.instagram,
+  SOCIAL_LINKS.youtube,
+  SOCIAL_LINKS.x,
+  SOCIAL_LINKS.tiktok,
+  SOCIAL_LINKS.nextdoor,
+  SOCIAL_LINKS.yelp,
+];
 
 // Valores de la enumeración MedicalSpecialty de schema.org.
 const MEDICAL_SPECIALTY = [
