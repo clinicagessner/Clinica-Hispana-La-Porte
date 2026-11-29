@@ -29,7 +29,7 @@ const CONTENT: Record<Locale, PromotionsLandingContent> = {
     metaTitle:
       "Promociones del Mes | Clínica Hispana La Porte, TX",
     metaDescription:
-      "Promociones del mes en Clínica Hispana Nueva Salud La Porte: chequeos y exámenes a precio fijo, en español, sin cita y sin seguro en La Porte, TX.",
+      "Promociones del mes en Clínica Hispana Nueva Salud La Porte: chequeos y exámenes en promoción, en español, sin cita y sin seguro en La Porte, TX.",
     backToHome: "Volver al inicio",
     eyebrow: "Promociones del mes",
     title: "Promociones de nuestra clínica hispana",
@@ -69,7 +69,7 @@ const CONTENT: Record<Locale, PromotionsLandingContent> = {
     metaTitle:
       "Monthly Promotions | Hispanic Clinic La Porte, TX",
     metaDescription:
-      "This month's promotions at Clínica Hispana Nueva Salud La Porte: checkups and exams at a flat price, in Spanish, walk-ins and no insurance needed.",
+      "This month's promotions at Clínica Hispana Nueva Salud La Porte: checkups and exams on promotion, in Spanish, walk-ins and no insurance needed.",
     backToHome: "Back to home",
     eyebrow: "This month's offers",
     title: "Promotions at our Hispanic clinic",

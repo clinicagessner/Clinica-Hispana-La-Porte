@@ -33,7 +33,7 @@ USCIS requires this exam to confirm there are no health conditions affecting you
 
 ## Which vaccines do I need?
 
-USCIS requires certain vaccines depending on your age and history (for example, influenza, tetanus, hepatitis, among others). If you're missing any, we can administer them the same day.
+USCIS requires certain vaccines depending on your age and history (for example, influenza, tetanus, hepatitis, among others). If you're missing any, we can give them during the same visit.
 
 ## What should I bring?
 

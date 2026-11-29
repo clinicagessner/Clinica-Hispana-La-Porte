@@ -26,9 +26,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "Perdí mi seguimiento porque ya no tengo seguro, ¿puedo retomarlo aquí?",
-      answer: "Sí. No necesitas seguro; la consulta y el laboratorio tienen precio fijo. Trae tus últimos resultados o recetas si los tienes y retomamos el control desde ahí.",
+      answer: "Sí. No necesitas seguro; pregunta el precio por teléfono. Trae tus últimos resultados o recetas si los tienes y retomamos el control desde ahí.",
       questionEn: "I lost my follow-up because I no longer have insurance. Can I resume it here?",
-      answerEn: "Yes. No insurance needed; the visit and lab work have a flat price. Bring your latest results or prescriptions if you have them and we pick up your care from there.",
+      answerEn: "Yes. No insurance needed; ask us for the price by phone. Bring your latest results or prescriptions if you have them and we pick up your care from there.",
     },
     {
       question: "¿Tengo que venir en ayunas a la consulta de control?",
@@ -64,9 +64,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "Tengo un bulto en el cuello, ¿qué hacen?",
-      answer: "Además del laboratorio, hacemos un ultrasonido de tiroides para medir la glándula y describir el nódulo. La mayoría son benignos; según sus características te indicamos vigilancia o biopsia con el especialista.",
+      answer: "Además del laboratorio, hacemos un ultrasonido de tiroides para medir la glándula y describir el nódulo. La mayoría son benignos; según sus características te indicamos el seguimiento.",
       questionEn: "I have a lump in my neck. What do you do?",
-      answerEn: "Besides lab work, we do a thyroid ultrasound to measure the gland and describe the nodule. Most are benign; based on its features we recommend monitoring or a biopsy with the specialist.",
+      answerEn: "Besides lab work, we do a thyroid ultrasound to measure the gland and describe the nodule. Most are benign; based on its features we recommend the follow-up.",
     },
     {
       question: "¿La tiroides puede causar que no baje de peso o que se me caiga el cabello?",
@@ -96,9 +96,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Tratan alergias en la piel y ronchas?",
-      answer: "Sí. Urticaria, dermatitis, reacciones a productos y picaduras inflamadas. Te damos tratamiento para cortar la comezón desde el primer día y, en crisis intensas, una inyección que alivia en minutos.",
+      answer: "Sí. Urticaria, dermatitis, reacciones a productos y picaduras inflamadas. Te damos tratamiento para cortar la comezón desde el primer día y, en crisis intensas, una inyección que alivia rápido.",
       questionEn: "Do you treat skin allergies and hives?",
-      answerEn: "Yes. Hives, dermatitis, reactions to products and swollen insect bites. We give you treatment to stop the itching from day one and, for severe flare-ups, an injection that brings relief in minutes.",
+      answerEn: "Yes. Hives, dermatitis, reactions to products and swollen insect bites. We give you treatment to stop the itching from day one and, for severe flare-ups, an injection that brings quick relief.",
     },
     {
       question: "¿Los medicamentos para la alergia dan sueño?",
@@ -114,17 +114,17 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Necesito cita o seguro para la consulta de alergias?",
-      answer: "No. Ven sin cita de lunes a sábado de 9 AM a 9 PM o domingo de 9 AM a 7 PM. No necesitas seguro; la consulta tiene precio fijo y lo que te receta nuestro equipo médico lo compras en nuestra farmacia en la clínica.",
+      answer: "No. Ven sin cita de lunes a sábado de 9 AM a 9 PM o domingo de 9 AM a 7 PM. No necesitas seguro, y lo que te receta nuestro equipo médico lo compras en nuestra farmacia en la clínica.",
       questionEn: "Do I need an appointment or insurance for an allergy visit?",
-      answerEn: "No. Walk in Monday to Saturday from 9 AM to 9 PM or Sunday from 9 AM to 7 PM. No insurance needed; the visit has a flat price and you buy what our medical team prescribes at our on-site pharmacy.",
+      answerEn: "No. Walk in Monday to Saturday from 9 AM to 9 PM or Sunday from 9 AM to 7 PM. No insurance needed, and you buy what our medical team prescribes at our on-site pharmacy.",
     },
   ],
   "enfermedades-respiratorias": [
     {
-      question: "¿Hacen prueba de flu y de COVID el mismo día?",
-      answer: "Sí. Con un solo hisopado nasal tienes el resultado de influenza A y B y de COVID-19 en pocos minutos, y el tratamiento sale en la misma visita.",
-      questionEn: "Do you test for flu and COVID the same day?",
-      answerEn: "Yes. With a single nasal swab you get the result for influenza A and B and COVID-19 within minutes, and treatment is started during the same visit.",
+      question: "¿Hacen prueba de flu y de COVID en la misma visita?",
+      answer: "Sí. Con un solo hisopado nasal tienes un resultado rápido de influenza A y B y de COVID-19, y el tratamiento sale en la misma visita.",
+      questionEn: "Do you test for flu and COVID in the same visit?",
+      answerEn: "Yes. With a single nasal swab you get the result for influenza A and B and COVID-19 quickly, and treatment is started during the same visit.",
     },
     {
       question: "¿Cuándo debo hacerme la prueba?",
@@ -152,9 +152,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Atienden sin cita los fines de semana?",
-      answer: "Sí. Abrimos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, sin cita y sin seguro, con precio fijo para la consulta y las pruebas.",
+      answer: "Sí. Abrimos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, sin cita y sin seguro; pregunta el precio por teléfono.",
       questionEn: "Do you see walk-ins on weekends?",
-      answerEn: "Yes. We are open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, with no appointment or insurance, at a flat price for the visit and tests.",
+      answerEn: "Yes. We are open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, with no appointment or insurance; ask us for the price by phone.",
     },
   ],
   "examen-fisico-escolar": [
@@ -253,10 +253,10 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
       answerEn: "Both are reliable. The urine test is quick and enough in most cases; the blood test detects earlier and measures the exact hormone level, useful in very early pregnancies or if there is pain or bleeding. The medical team guides you.",
     },
     {
-      question: "¿Me dan el resultado el mismo día?",
-      answer: "La prueba de orina se lee en minutos, en la misma visita. La de sangre sale rápido y te avisamos por teléfono o en persona, como prefieras.",
-      questionEn: "Do I get the result the same day?",
-      answerEn: "The urine test is read in minutes, during the same visit. The blood test comes back quickly and we notify you by phone or in person, whichever you prefer.",
+      question: "¿Me dan el resultado rápido?",
+      answer: "La prueba de orina se lee rápido, en la misma visita. La de sangre sale rápido y te avisamos por teléfono o en persona, como prefieras.",
+      questionEn: "Do I get the result quickly?",
+      answerEn: "The urine test is read quickly, during the same visit. The blood test comes back quickly and we notify you by phone or in person, whichever you prefer.",
     },
     {
       question: "¿Puedo confirmar el embarazo con ultrasonido ahí mismo?",
@@ -304,9 +304,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Necesito receta o seguro médico?",
-      answer: "No. La consulta y el método se pagan directamente con precio fijo, sin seguro. Si necesitas receta para tus pastillas, te la damos en la misma visita.",
+      answer: "No. La consulta y el método se pagan directamente, sin seguro; pregunta el precio por teléfono. Si necesitas receta para tus pastillas, te la damos en la misma visita.",
       questionEn: "Do I need a prescription or health insurance?",
-      answerEn: "No. The visit and the method are paid directly at a flat price, without insurance. If you need a prescription to fill your pills, we give it to you during the same visit.",
+      answerEn: "No. The visit and the method are paid directly, without insurance; ask us for the price by phone. If you need a prescription to fill your pills, we give it to you during the same visit.",
     },
     {
       question: "¿Atienden sin cita para anticonceptivos?",
@@ -348,9 +348,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Necesito cita o seguro para retirar el implante?",
-      answer: "No. Atendemos sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro; el procedimiento tiene precio fijo que te confirmamos por teléfono.",
+      answer: "No. Atendemos sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro; pregunta el precio por teléfono.",
       questionEn: "Do I need an appointment or insurance for implant removal?",
-      answerEn: "No. We see walk-ins Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No insurance needed; the procedure has a flat price we confirm by phone.",
+      answerEn: "No. We see walk-ins Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No insurance needed; ask us for the price by phone.",
     },
   ],
   "salud-hombre": [
@@ -418,9 +418,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Cuánto cuesta un análisis de sangre sin seguro?",
-      answer: "Depende de las pruebas. Tenemos paquetes con precio fijo, como el chequeo general completo por $99 con sangre, A1C, orina y consulta incluida, y cada prueba también se puede hacer por separado. Te damos el precio exacto antes de tomar la muestra.",
+      answer: "Depende de las pruebas. Tenemos paquetes de promoción, como el chequeo general completo por $99 con sangre, A1C, orina y consulta incluida, y cada prueba también se puede hacer por separado. Te damos el precio exacto antes de tomar la muestra.",
       questionEn: "How much does blood work cost without insurance?",
-      answerEn: "It depends on the tests. We have flat-price packages, such as the complete general checkup for $99 with blood panel, A1C, urine test and consultation included, and every test can also be ordered separately. We give you the exact price before drawing your sample.",
+      answerEn: "It depends on the tests. We have promotion packages, such as the complete general checkup for $99 with blood panel, A1C, urine test and consultation included, and every test can also be ordered separately. We give you the exact price before drawing your sample.",
     },
     {
       question: "¿Puedo hacerme los análisis el fin de semana y sin cita?",
@@ -437,10 +437,10 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
   ],
   "infecciones-urinarias": [
     {
-      question: "¿Puedo recibir tratamiento el mismo día?",
-      answer: "Sí. El examen general de orina se hace en la clínica y, si hay infección, sales con tu tratamiento el mismo día: el antibiótico lo compras ahí mismo en nuestra farmacia.",
-      questionEn: "Can I get treatment the same day?",
-      answerEn: "Yes. The urinalysis is done at the clinic and, if there is an infection, you leave with your treatment the same day: you buy the antibiotic right here at our pharmacy.",
+      question: "¿Puedo salir con tratamiento?",
+      answer: "Sí. El examen general de orina se hace en la clínica y, si hay infección, sales con tu receta electrónica: el antibiótico lo compras ahí mismo en nuestra farmacia.",
+      questionEn: "Can I leave with treatment?",
+      answerEn: "Yes. The urinalysis is done at the clinic and, if there is an infection, you leave with an e-prescription: you buy the antibiotic right here at our pharmacy.",
     },
     {
       question: "¿Cómo debo recoger la muestra de orina?",
@@ -468,9 +468,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Necesito cita o seguro para el examen de orina?",
-      answer: "No. Ven sin cita de lunes a sábado de 9 AM a 9 PM o domingo de 9 AM a 7 PM. No necesitas seguro; la consulta y el examen de orina tienen precio fijo.",
+      answer: "No. Ven sin cita de lunes a sábado de 9 AM a 9 PM o domingo de 9 AM a 7 PM. No necesitas seguro; pregunta el precio por teléfono.",
       questionEn: "Do I need an appointment or insurance for a urine test?",
-      answerEn: "No. Walk in Monday to Saturday from 9 AM to 9 PM or Sunday from 9 AM to 7 PM. No insurance needed; the visit and urine test have a flat price.",
+      answerEn: "No. Walk in Monday to Saturday from 9 AM to 9 PM or Sunday from 9 AM to 7 PM. No insurance needed; ask us for the price by phone.",
     },
   ],
   "examen-heces": [
@@ -514,15 +514,15 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
   "prueba-strep": [
     {
       question: "¿Cuánto tarda el resultado del strep test?",
-      answer: "Pocos minutos, en la misma consulta. Si sale positivo, sales con el antibiótico en la misma visita. Si sale negativo pero los síntomas son muy claros, podemos enviar un cultivo para confirmarlo.",
+      answer: "Es rápido, en la misma consulta. Si sale positivo, sales con el antibiótico en la misma visita. Si sale negativo pero los síntomas son muy claros, podemos enviar un cultivo para confirmarlo.",
       questionEn: "How long does the strep test take?",
-      answerEn: "Just a few minutes, during the same visit. If it is positive, you leave with the antibiotic during the same visit. If it is negative but symptoms are very clear, we can send a culture to confirm it.",
+      answerEn: "It is quick, during the same visit. If it is positive, you leave with the antibiotic during the same visit. If it is negative but symptoms are very clear, we can send a culture to confirm it.",
     },
     {
       question: "¿Cómo sé si mi dolor de garganta es estreptococo o un virus?",
-      answer: "El estreptococo empieza de golpe, con fiebre, amígdalas inflamadas con placas y ganglios dolorosos, y sin tos ni mocos. Si hay tos, congestión o ronquera, lo más probable es un virus. La prueba lo confirma en minutos.",
+      answer: "El estreptococo empieza de golpe, con fiebre, amígdalas inflamadas con placas y ganglios dolorosos, y sin tos ni mocos. Si hay tos, congestión o ronquera, lo más probable es un virus. La prueba lo confirma rápido.",
       questionEn: "How do I know if my sore throat is strep or a virus?",
-      answerEn: "Strep starts suddenly, with fever, swollen tonsils with patches and tender glands, and no cough or runny nose. If there is cough, congestion or hoarseness, a virus is more likely. The test confirms it in minutes.",
+      answerEn: "Strep starts suddenly, with fever, swollen tonsils with patches and tender glands, and no cough or runny nose. If there is cough, congestion or hoarseness, a virus is more likely. The test confirms it quickly.",
     },
     {
       question: "¿La prueba duele? Es para mi hijo.",
@@ -544,9 +544,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Necesito cita o seguro para la prueba de estreptococo?",
-      answer: "No. Ven sin cita de lunes a sábado de 9 AM a 9 PM o domingo de 9 AM a 7 PM. No necesitas seguro; la consulta y la prueba tienen precio fijo y el antibiótico lo compras al terminar en nuestra farmacia.",
+      answer: "No. Ven sin cita de lunes a sábado de 9 AM a 9 PM o domingo de 9 AM a 7 PM. No necesitas seguro, y el antibiótico lo compras al terminar en nuestra farmacia.",
       questionEn: "Do I need an appointment or insurance for a strep test?",
-      answerEn: "No. Walk in Monday to Saturday from 9 AM to 9 PM or Sunday from 9 AM to 7 PM. No insurance needed; the visit and test have a flat price and you buy the antibiotic after the visit at our pharmacy.",
+      answerEn: "No. Walk in Monday to Saturday from 9 AM to 9 PM or Sunday from 9 AM to 7 PM. No insurance needed, and you buy the antibiotic after the visit at our pharmacy.",
     },
   ],
   "prueba-tuberculosis": [
@@ -614,9 +614,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "Si salgo positivo, ¿me dan el tratamiento ahí mismo?",
-      answer: "En la mayoría de los casos sí: iniciamos rápido los antibióticos y los compras ahí mismo en nuestra farmacia. Para VIH o hepatitis te referimos con un especialista y te acompañamos.",
+      answer: "En la mayoría de los casos sí: iniciamos rápido los antibióticos y los compras ahí mismo en nuestra farmacia. También te acompañamos en el seguimiento.",
       questionEn: "If I test positive, do I get treatment right there?",
-      answerEn: "In most cases yes: we start antibiotics quickly and you buy them right here at our pharmacy. For HIV or hepatitis we refer you to a specialist and support you.",
+      answerEn: "In most cases yes: we start antibiotics quickly and you buy them right here at our pharmacy. We also support you through follow-up.",
     },
     {
       question: "¿Debe hacerse la prueba mi pareja también?",
@@ -634,9 +634,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿En cuánto tiempo tengo el resultado?",
-      answer: "La prueba rápida da resultado en pocos minutos. Si sale positiva o tu empresa exige confirmación certificada, la muestra va al laboratorio y el resultado tarda unos días.",
+      answer: "La prueba rápida da un resultado rápido. Si sale positiva o tu empresa exige confirmación certificada, la muestra va al laboratorio para confirmarla.",
       questionEn: "How soon do I get the result?",
-      answerEn: "The rapid test gives a result within minutes. If it is positive or your company requires certified confirmation, the sample goes to the lab and the result takes a few days.",
+      answerEn: "The rapid test gives a quick result. If it is positive or your company requires certified confirmation, the sample goes to the lab for confirmation.",
     },
     {
       question: "¿Qué drogas detecta la prueba?",
@@ -690,15 +690,15 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "Si el EKG sale alterado, ¿qué sigue?",
-      answer: "El equipo médico te explica el hallazgo, completa con análisis de sangre si hace falta y te refiere con un cardiólogo con el trazo impreso. Si el resultado sugiere algo urgente, te indicamos ir a un hospital de inmediato.",
+      answer: "El equipo médico te explica el hallazgo, completa con análisis de sangre si hace falta y te entrega el trazo impreso. Si el resultado sugiere algo urgente, te indicamos ir a un hospital de inmediato.",
       questionEn: "If the EKG is abnormal, what happens next?",
-      answerEn: "The medical team explains the finding, adds blood work if needed and refers you to a cardiologist with the printed tracing. If the result suggests something urgent, we direct you to a hospital right away.",
+      answerEn: "The medical team explains the finding, adds blood work if needed and gives you the printed tracing. If the result suggests something urgent, we direct you to a hospital right away.",
     },
     {
       question: "¿Necesito cita o seguro para el electrocardiograma?",
-      answer: "No. Atendemos sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, y no necesitas seguro; el EKG con interpretación tiene precio fijo.",
+      answer: "No. Atendemos sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, y no necesitas seguro; pregunta el precio por teléfono.",
       questionEn: "Do I need an appointment or insurance for an EKG?",
-      answerEn: "No. We see walk-ins Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, and no insurance is needed; the EKG with interpretation has a flat price.",
+      answerEn: "No. We see walk-ins Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, and no insurance is needed; ask us for the price by phone.",
     },
   ],
   "ultrasonido": [
@@ -747,10 +747,10 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
       answerEn: "Your current driver's license, the glasses or hearing aids you wear behind the wheel and a list of your medications with doses. If you're treated for high blood pressure, diabetes, sleep apnea or a heart condition, bring recent results or a letter from the provider who follows you. On insulin? Also bring form MCSA-5870 completed by the prescriber.",
     },
     {
-      question: "¿Me entregan el certificado DOT el mismo día?",
-      answer: "Sí, si cumples los requisitos sales con el certificado MCSA-5876 el mismo día.",
-      questionEn: "Do I get the DOT certificate the same day?",
-      answerEn: "Yes, if you meet the requirements you leave with the MCSA-5876 certificate the same day.",
+      question: "¿Cuándo me entregan el certificado DOT?",
+      answer: "Si cumples los requisitos, sales con el certificado MCSA-5876 al terminar el examen.",
+      questionEn: "When do I get the DOT certificate?",
+      answerEn: "If you meet the requirements, you leave with the MCSA-5876 certificate when the exam is done.",
     },
     {
       question: "¿Por cuánto tiempo es válido el certificado?",
@@ -772,9 +772,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Necesito cita para el examen DOT y cuánto cuesta?",
-      answer: "No necesitas cita ni seguro. Atendemos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM; el examen tiene precio fijo que te confirmamos por teléfono.",
+      answer: "No necesitas cita ni seguro. Atendemos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM; pregunta el precio por teléfono.",
       questionEn: "Do I need an appointment for the DOT exam and how much is it?",
-      answerEn: "No appointment or insurance needed. We are open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM; the exam has a flat price we confirm by phone.",
+      answerEn: "No appointment or insurance needed. We are open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM; ask us for the price by phone.",
     },
   ],
   "examenes-inmigracion": [
@@ -804,9 +804,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Cuánto cuesta el examen de inmigración?",
-      answer: "Es un precio fijo que incluye el examen, el llenado del I-693 y las pruebas de laboratorio requeridas; las vacunas que te falten se cotizan aparte. Te damos el total antes de empezar. El seguro médico no lo cubre.",
+      answer: "Pregunta el precio por teléfono: te decimos qué incluye y el total antes de empezar. El seguro médico no lo cubre.",
       questionEn: "How much does the immigration exam cost?",
-      answerEn: "It is a flat price that includes the exam, completion of the I-693 and the required lab tests; any missing vaccines are priced separately. We give you the total before starting. Health insurance does not cover it.",
+      answerEn: "Ask us for the price by phone: we tell you what is included and the total before starting. Health insurance does not cover it.",
     },
     {
       question: "¿Puedo abrir el sobre para revisar el formulario?",
@@ -848,9 +848,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Necesito cita o seguro para vacunarme?",
-      answer: "Ninguno de los dos. Atendemos sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, con precio fijo que te confirmamos por teléfono.",
+      answer: "Ninguno de los dos. Atendemos sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM; pregunta el precio por teléfono.",
       questionEn: "Do I need an appointment or insurance to get vaccinated?",
-      answerEn: "Neither. We see walk-ins Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, at a flat price we can confirm by phone.",
+      answerEn: "Neither. We see walk-ins Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM; ask us for the price by phone.",
     },
   ],
   "sueros-vitaminados": [
@@ -924,9 +924,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Atienden heridas sin cita y sin seguro?",
-      answer: "Sí. Ven directamente de lunes a sábado de 9 AM a 9 PM o domingo de 9 AM a 7 PM. No necesitas seguro; el procedimiento tiene precio fijo que te decimos antes de empezar.",
+      answer: "Sí. Ven directamente de lunes a sábado de 9 AM a 9 PM o domingo de 9 AM a 7 PM. No necesitas seguro; pregunta el precio por teléfono.",
       questionEn: "Do you treat wounds without an appointment or insurance?",
-      answerEn: "Yes. Come directly Monday to Saturday from 9 AM to 9 PM or Sunday from 9 AM to 7 PM. No insurance needed; the procedure has a flat price we tell you before starting.",
+      answerEn: "Yes. Come directly Monday to Saturday from 9 AM to 9 PM or Sunday from 9 AM to 7 PM. No insurance needed; ask us for the price by phone.",
     },
   ],
   "curacion-heridas": [
@@ -962,9 +962,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Necesito cita o seguro para las curaciones?",
-      answer: "No. Atendemos sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro; cada curación tiene precio fijo que te informamos antes.",
+      answer: "No. Atendemos sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro; pregunta el precio por teléfono.",
       questionEn: "Do I need an appointment or insurance for wound care?",
-      answerEn: "No. We see walk-ins Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No insurance needed; each visit has a flat price we tell you beforehand.",
+      answerEn: "No. We see walk-ins Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No insurance needed; ask us for the price by phone.",
     },
   ],
   "cirugias-menores": [
@@ -1038,9 +1038,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Necesito cita o seguro para drenar un absceso?",
-      answer: "No. Ven directamente de lunes a sábado de 9 AM a 9 PM o domingo de 9 AM a 7 PM. No necesitas seguro; el drenaje tiene precio fijo que te decimos antes de empezar.",
+      answer: "No. Ven directamente de lunes a sábado de 9 AM a 9 PM o domingo de 9 AM a 7 PM. No necesitas seguro; pregunta el precio por teléfono.",
       questionEn: "Do I need an appointment or insurance to have an abscess drained?",
-      answerEn: "No. Come directly Monday to Saturday from 9 AM to 9 PM or Sunday from 9 AM to 7 PM. No insurance needed; drainage has a flat price we tell you before starting.",
+      answerEn: "No. Come directly Monday to Saturday from 9 AM to 9 PM or Sunday from 9 AM to 7 PM. No insurance needed; ask us for the price by phone.",
     },
   ],
   "unas-encarnadas": [
@@ -1076,9 +1076,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Necesito cita o seguro para tratar la uña encarnada?",
-      answer: "No. Atendemos sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro; el procedimiento tiene precio fijo que te informamos antes.",
+      answer: "No. Atendemos sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro; pregunta el precio por teléfono.",
       questionEn: "Do I need an appointment or insurance for ingrown toenail treatment?",
-      answerEn: "No. We see walk-ins Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No insurance needed; the procedure has a flat price we tell you beforehand.",
+      answerEn: "No. We see walk-ins Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No insurance needed; ask us for the price by phone.",
     },
   ],
   "farmacia": [

@@ -368,7 +368,7 @@ Si tienes más de 35 años, sobrepeso, familiares con diabetes o presión alta, 
 
 ## Control de enfermedades crónicas en La Porte, sin seguro
 
-Muchos de nuestros pacientes perdieron el seguimiento al cambiar de trabajo o de seguro. Aquí no lo necesitas: la consulta y el laboratorio tienen precio fijo que te informamos antes. Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, para que puedas venir a tu control sin faltar al trabajo. Atendemos a pacientes de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+Muchos de nuestros pacientes perdieron el seguimiento al cambiar de trabajo o de seguro. Aquí no lo necesitas: pregunta el precio por teléfono. Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, para que puedas venir a tu control sin faltar al trabajo. Atendemos a pacientes de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
     longDescriptionEn: `Diabetes, high blood pressure and high cholesterol do not hurt, which is why many people in La Porte go years without knowing they have them or without controlling them. At Clínica Hispana Nueva Salud La Porte we make the diagnosis with our own lab, give you a plan you can actually follow and see you regularly, in Spanish or English and with no appointment.
 
 ## Type 2 diabetes and prediabetes
@@ -397,7 +397,7 @@ If you are over 35, overweight, have relatives with diabetes or high blood press
 
 ## Chronic disease care in La Porte, no insurance needed
 
-Many of our patients lost their follow-up when they changed jobs or insurance. Here you do not need it: the visit and lab work have a flat price we tell you up front. Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, so you can come for your checkup without missing work. We serve patients from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+Many of our patients lost their follow-up when they changed jobs or insurance. Here you do not need it: ask us for the price by phone. Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, so you can come for your checkup without missing work. We serve patients from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "tiroides",
@@ -454,7 +454,7 @@ TSH baja con T4 alta. Síntomas: pérdida de peso comiendo igual o más, palpita
 
 ## Nódulos y bocio
 
-Si notas un bulto en el cuello, dificultad para tragar o el cuello más ancho, además del laboratorio hacemos un [ultrasonido de tiroides](/services/ultrasonido) para medir la glándula y describir los nódulos. La gran mayoría son benignos; según sus características te decimos si solo necesita vigilancia o una biopsia con el especialista.
+Si notas un bulto en el cuello, dificultad para tragar o el cuello más ancho, además del laboratorio hacemos un [ultrasonido de tiroides](/services/ultrasonido) para medir la glándula y describir los nódulos. La gran mayoría son benignos; según sus características te decimos si solo necesita vigilancia, con referencia al especialista cuando el resultado lo requiere.
 
 ## Tiroides y otras situaciones
 
@@ -465,7 +465,7 @@ Si notas un bulto en el cuello, dificultad para tragar o el cuello más ancho, a
 
 ## Examen de tiroides en La Porte, sin cita
 
-Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro médico; el perfil tiroideo y la consulta tienen precio fijo que te decimos antes. Consulta también las [promociones vigentes](/promociones). Atendemos a pacientes de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro médico; pregunta el precio por teléfono. Consulta también las [promociones vigentes](/promociones). Atendemos a pacientes de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
     longDescriptionEn: `Tiredness that sleep does not fix, pounds going up or down for no reason, hair loss, feeling cold when everyone else is warm, palpitations or nervousness: very often the answer is in the thyroid. At Clínica Hispana Nueva Salud La Porte we run the thyroid panel in our own lab, with no appointment or doctor's order, and the medical team starts or adjusts your treatment in the same clinic, in Spanish or English.
 
 ## The tests: TSH, T3 and T4
@@ -482,7 +482,7 @@ Low TSH with high T4. Symptoms: weight loss while eating the same or more, palpi
 
 ## Nodules and goiter
 
-If you notice a lump in your neck, trouble swallowing or a wider neck, in addition to lab work we do a [thyroid ultrasound](/en/services/ultrasonido) to measure the gland and describe the nodules. The vast majority are benign; based on their features we tell you whether they only need monitoring or a biopsy with the specialist.
+If you notice a lump in your neck, trouble swallowing or a wider neck, in addition to lab work we do a [thyroid ultrasound](/en/services/ultrasonido) to measure the gland and describe the nodules. The vast majority are benign; based on their features we tell you whether they only need monitoring, with specialist referral when results call for it.
 
 ## Thyroid and other situations
 
@@ -493,7 +493,7 @@ If you notice a lump in your neck, trouble swallowing or a wider neck, in additi
 
 ## Thyroid testing in La Porte, no appointment needed
 
-We look forward to seeing you at our medical center, at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No health insurance needed; the thyroid panel and visit have a flat price we tell you beforehand. Check our [current promotions](/en/promociones) too. We serve patients from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+We look forward to seeing you at our medical center, at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No health insurance needed; ask us for the price by phone. Check our [current promotions](/en/promociones) too. We serve patients from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "alergias",
@@ -554,7 +554,7 @@ La mayoría de las alergias se identifican con una buena historia clínica: en q
 - Spray nasal con corticoide para la congestión persistente, el tratamiento más efectivo para la rinitis
 - Gotas para los ojos con comezón
 - Inhaladores cuando hay tos o silbidos en el pecho
-- Cremas y antihistamínicos para la piel; en crisis intensas, una inyección que alivia en minutos
+- Cremas y antihistamínicos para la piel; en crisis intensas, una inyección que alivia rápido
 - Lo que te receta nuestro equipo médico lo compras al terminar en nuestra [farmacia en la clínica](/services/farmacia)
 
 Te explicamos cuáles son de uso diario en temporada y cuáles solo cuando hay síntomas, para que no gastes en medicamentos que no necesitas.
@@ -569,7 +569,7 @@ Hinchazón de labios, lengua o garganta, dificultad para respirar o mareo despu�
 
 ## Tratamiento de alergias en La Porte
 
-Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro ni cita; la consulta tiene precio fijo que te decimos antes. Atendemos a familias de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro ni cita; pregunta el precio por teléfono. Atendemos a familias de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
     longDescriptionEn: `Allergies never let up in the La Porte area: oak and cedar pollen in winter and spring, grass in summer, ragweed in fall, and humidity and mold all year long. At Clínica Hispana Nueva Salud La Porte we identify what is affecting you and give you treatment that lets you breathe and sleep well, in Spanish or English and with no appointment.
 
 ## Respiratory allergies
@@ -590,7 +590,7 @@ Most allergies are identified with a good history: what time of year they get wo
 - Steroid nasal spray for persistent congestion, the most effective treatment for rhinitis
 - Eye drops for itchy eyes
 - Inhalers when there is cough or wheezing
-- Creams and antihistamines for the skin; for severe flare-ups, an injection that brings relief in minutes
+- Creams and antihistamines for the skin; for severe flare-ups, an injection that brings quick relief
 - What our medical team prescribes you can buy after the visit at our [on-site pharmacy](/en/services/farmacia)
 
 We explain which ones to use daily during the season and which only when symptoms appear, so you do not spend on medication you do not need.
@@ -605,7 +605,7 @@ Swelling of the lips, tongue or throat, trouble breathing or dizziness after eat
 
 ## Allergy treatment in La Porte
 
-Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No insurance or appointment needed; the visit has a flat price we tell you beforehand. We serve families from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No insurance or appointment needed; ask us for the price by phone. We serve families from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "enfermedades-respiratorias",
@@ -650,7 +650,7 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
 
 ## Pruebas rápidas de flu y COVID
 
-Con un hisopado nasal obtenemos el resultado de influenza A y B y de COVID-19 en pocos minutos. Lo ideal es hacerte la prueba en los primeros 2 a 3 días de síntomas, cuando es más precisa y cuando los antivirales todavía funcionan. Si tu empleador o la escuela de tus hijos pide constancia del resultado, te la entregamos por escrito.
+Con un hisopado nasal obtenemos un resultado rápido de influenza A y B y de COVID-19. Lo ideal es hacerte la prueba en los primeros 2 a 3 días de síntomas, cuando es más precisa y cuando los antivirales todavía funcionan. Si tu empleador o la escuela de tus hijos pide constancia del resultado, te la entregamos por escrito.
 
 Si el dolor de garganta es lo principal, con fiebre y sin tos, agregamos la [prueba de estreptococo](/services/prueba-strep) para saber si necesitas antibiótico.
 
@@ -679,12 +679,12 @@ Si necesitas justificante de la consulta o del reposo, te lo entregamos en la mi
 
 ## Pruebas de flu y COVID en La Porte, 7 días a la semana
 
-Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. Cuando la fiebre empieza un sábado por la noche, no tienes que esperar al lunes ni pagar una sala de urgencias. No necesitas seguro; la consulta y las pruebas tienen precio fijo. Atendemos a familias de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. Cuando la fiebre empieza un sábado por la noche, no tienes que esperar al lunes ni pagar una sala de urgencias. No necesitas seguro; pregunta el precio por teléfono. Atendemos a familias de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
     longDescriptionEn: `Fever, body aches, cough and a sore throat can be influenza, COVID, a bad cold or bronchitis, and each is treated differently. At Clínica Hispana Nueva Salud La Porte we run the rapid tests and give you the diagnosis and treatment during the same visit, no appointment needed, in Spanish or English and on weekends too.
 
 ## Rapid flu and COVID tests
 
-A nasal swab gives us the result for influenza A and B and for COVID-19 within minutes. The best time to test is within the first 2 to 3 days of symptoms, when the test is most accurate and antivirals still work. If your employer or your children's school needs proof of the result, we give it to you in writing.
+A nasal swab gives us a rapid result for influenza A and B and for COVID-19. The best time to test is within the first 2 to 3 days of symptoms, when the test is most accurate and antivirals still work. If your employer or your children's school needs proof of the result, we give it to you in writing.
 
 If a sore throat is the main symptom, with fever and no cough, we add a [strep test](/en/services/prueba-strep) to find out whether you need an antibiotic.
 
@@ -713,7 +713,7 @@ If you need a note for the visit or for time off, we give it to you during the s
 
 ## Flu and COVID testing in La Porte, 7 days a week
 
-Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. When the fever starts on a Saturday night, you do not have to wait until Monday or pay for an emergency room. No insurance needed; the visit and tests have a flat price. We serve families from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. When the fever starts on a Saturday night, you do not have to wait until Monday or pay for an emergency room. No insurance needed; ask us for the price by phone. We serve families from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "examen-fisico-escolar",
@@ -723,9 +723,9 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
     title: "Examen Físico Escolar, Deportivo y General sin Cita",
     titleEn: "School, Sports & General Physical Exam, Walk-In",
     shortDescription:
-      "Exámenes físicos para la escuela, deportes, trabajo o chequeo anual. Sin cita, sin seguro, con formularios completados el mismo día.",
+      "Exámenes físicos para la escuela, deportes, trabajo o chequeo anual. Sin cita, sin seguro y con los formularios completados en la visita.",
     shortDescriptionEn:
-      "Physical exams for school, sports, work or your annual checkup. No appointment, no insurance needed, forms completed the same day.",
+      "Physical exams for school, sports, work or your annual checkup. No appointment, no insurance needed, forms completed during the visit.",
     description:
       "Examen físico en La Porte, TX sin cita: escolar, deportivo, para el trabajo o chequeo anual con análisis de sangre. En español y sin seguro.",
     descriptionEn:
@@ -782,7 +782,7 @@ Un físico anual es la forma más sencilla de detectar a tiempo presión alta, d
 
 ## Exámenes físicos en La Porte, sin cita y sin seguro
 
-Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, y abrimos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, así que puedes traer a tus hijos después de la escuela o venir tú al salir del trabajo. No necesitas seguro médico; el examen tiene precio fijo que te decimos por teléfono. Atendemos a familias de La Porte ISD, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, y abrimos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, así que puedes traer a tus hijos después de la escuela o venir tú al salir del trabajo. No necesitas seguro médico; pregunta el precio por teléfono. Atendemos a familias de La Porte ISD, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
     longDescriptionEn: `Looking for a walk-in physical exam near you? At Clínica Hispana Nueva Salud La Porte we do physical exams for kids, teens and adults: for school, for sports, for work or simply as an annual checkup. Fast, in Spanish, with all the forms ready.
 
 ## What's included?
@@ -799,7 +799,7 @@ Meet school enrollment requirements and the evaluation to play sports safely. Br
 
 ## Physical exam for adults and for work
 
-If your employer requires a medical checkup or a fitness form, we complete it the same day. If your job also requires a drug test, see our [alcohol and drug testing](/en/services/examen-alcohol-drogas). Commercial drivers need the [DOT physical exam](/en/services/examen-dot), a separate certified exam.
+If your employer requires a medical checkup or a fitness form, we complete it during the visit. If your job also requires a drug test, see our [alcohol and drug testing](/en/services/examen-alcohol-drogas). Commercial drivers need the [DOT physical exam](/en/services/examen-dot), a separate certified exam.
 
 ## Annual checkup with lab work
 
@@ -807,7 +807,7 @@ An annual physical is the simplest way to catch high blood pressure, diabetes, c
 
 ## Physical exams in La Porte, no appointment and no insurance
 
-We look forward to seeing you at our medical center, at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, so you can bring your kids after school or come yourself after work. No health insurance needed; the exam has a flat price we can tell you by phone. We serve families from La Porte ISD, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+We look forward to seeing you at our medical center, at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, so you can bring your kids after school or come yourself after work. No health insurance needed; ask us for the price by phone. We serve families from La Porte ISD, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "ginecologia",
@@ -961,7 +961,7 @@ If you are looking for gynecology care in Spanish in La Porte, TX, you need neit
 
 ## Prueba de orina o prueba de sangre
 
-La **prueba de orina** da resultado en minutos y es confiable desde el primer día de retraso; funciona mejor con la primera orina de la mañana, cuando la hormona está más concentrada. La **prueba de sangre** (hCG cuantitativa) detecta el embarazo antes, entre 7 y 10 días después de la concepción, y además mide el nivel exacto de la hormona, lo que sirve para dar seguimiento a un embarazo muy temprano o cuando hay dolor o sangrado que preocupa. El equipo médico te recomienda cuál conviene según tu caso y cuántos días de retraso tienes.
+La **prueba de orina** da un resultado rápido y es confiable desde el primer día de retraso; funciona mejor con la primera orina de la mañana, cuando la hormona está más concentrada. La **prueba de sangre** (hCG cuantitativa) detecta el embarazo antes, entre 7 y 10 días después de la concepción, y además mide el nivel exacto de la hormona, lo que sirve para dar seguimiento a un embarazo muy temprano o cuando hay dolor o sangrado que preocupa. El equipo médico te recomienda cuál conviene según tu caso y cuántos días de retraso tienes.
 
 ## Confirmación con ultrasonido
 
@@ -988,7 +988,7 @@ Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, $
 
 ## Urine test or blood test
 
-The **urine test** gives a result in minutes and is reliable from the first day of a missed period; it works best with the first urine of the morning, when the hormone is most concentrated. The **blood test** (quantitative hCG) detects pregnancy earlier, 7 to 10 days after conception, and also measures the exact hormone level, which is useful for following a very early pregnancy or when there is worrying pain or bleeding. The medical team recommends the right one for your situation and how many days late you are.
+The **urine test** gives a rapid result and is reliable from the first day of a missed period; it works best with the first urine of the morning, when the hormone is most concentrated. The **blood test** (quantitative hCG) detects pregnancy earlier, 7 to 10 days after conception, and also measures the exact hormone level, which is useful for following a very early pregnancy or when there is worrying pain or bleeding. The medical team recommends the right one for your situation and how many days late you are.
 
 ## Confirmation with ultrasound
 
@@ -1081,7 +1081,7 @@ Ni las pastillas ni la inyección protegen contra las infecciones de transmisió
 
 ## Anticonceptivos en La Porte, sin seguro y en español
 
-Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, y abrimos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro médico ni receta previa: la consulta y el método tienen precio fijo que te confirmamos por teléfono. Atendemos a mujeres de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, y abrimos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro médico ni receta previa: pregunta el precio por teléfono. Atendemos a mujeres de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
     longDescriptionEn: `Deciding when and how to build your family is your right. At Clínica Hispana Nueva Salud La Porte we give you clear, judgment-free information so you can choose the birth control method that fits you best, and we start it during the same visit, no appointment needed.
 
 ## Methods we offer at the clinic
@@ -1112,7 +1112,7 @@ Neither the pill nor the shot protects against sexually transmitted infections. 
 
 ## Birth control in La Porte, no insurance needed, in Spanish
 
-We look forward to seeing you at our medical center, at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No health insurance or prior prescription needed: the visit and the method have a flat price we confirm by phone. We care for women from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+We look forward to seeing you at our medical center, at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No health insurance or prior prescription needed: ask us for the price by phone. We care for women from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "extraccion-implantes",
@@ -1153,7 +1153,7 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
       "Trained staff",
       "After-care explained",
     ],
-    longDescription: `El implante anticonceptivo del brazo dura 3 años (en algunos casos hasta 5, según indicación médica) y después hay que retirarlo, ya sea para colocar uno nuevo, cambiar de método o buscar un embarazo. En Clínica Hispana Nueva Salud La Porte lo extraemos con anestesia local en un procedimiento de unos 15 minutos, sin cita, en español y a un precio fijo sin seguro.
+    longDescription: `El implante anticonceptivo del brazo dura 3 años (en algunos casos hasta 5, según indicación médica) y después hay que retirarlo, ya sea para colocar uno nuevo, cambiar de método o buscar un embarazo. En Clínica Hispana Nueva Salud La Porte lo extraemos con anestesia local en un procedimiento de unos 15 minutos, sin cita, en español y sin seguro; pregunta el precio por teléfono.
 
 ## Cuándo retirarlo
 
@@ -1185,7 +1185,7 @@ Recuerda que la protección anticonceptiva termina el mismo día de la extracci�
 
 ## Extracción de implantes en La Porte, sin seguro
 
-Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas cita ni seguro médico; el procedimiento tiene precio fijo que te confirmamos por teléfono. Atendemos a mujeres de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas cita ni seguro médico; pregunta el precio por teléfono. Atendemos a mujeres de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
     longDescriptionEn: `The contraceptive arm implant lasts 3 years (in some cases up to 5, per medical guidance) and then has to be removed, whether to place a new one, switch methods or try for a pregnancy. At Clínica Hispana Nueva Salud La Porte we remove it under local anesthesia in a procedure of about 15 minutes, with no appointment, in Spanish or English and at a flat self-pay price.
 
 ## When to have it removed
@@ -1218,7 +1218,7 @@ Remember that contraceptive protection ends the same day the implant is removed.
 
 ## Implant removal in La Porte, no insurance needed
 
-Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No appointment or health insurance needed; the procedure has a flat price we confirm by phone. We care for women from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No appointment or health insurance needed; ask us for the price by phone. We care for women from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "salud-hombre",
@@ -1292,7 +1292,7 @@ Además del chequeo del hombre, aquí tienes consulta de urología en español, 
 
 ## Exámenes del hombre en La Porte, sin cita
 
-Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, así que puedes venir antes o después del turno. No necesitas seguro médico; cada prueba y paquete tiene precio fijo que te decimos antes. Atendemos a hombres de La Porte, Deer Park, Pasadena, Baytown, Shoreacres, Morgan's Point y el área de Houston.`,
+Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, así que puedes venir antes o después del turno. No necesitas seguro médico; pregunta el precio por teléfono. Atendemos a hombres de La Porte, Deer Park, Pasadena, Baytown, Shoreacres, Morgan's Point y el área de Houston.`,
     longDescriptionEn: `Most of the men we see in La Porte have gone years without a checkup: they work long shifts at the plants, the port or in construction, and only see a doctor when something hurts. At Clínica Hispana Nueva Salud La Porte we do men's health exams in a single visit, with no appointment, results explained in Spanish or English, and no insurance needed.
 
 ## Testosterone
@@ -1321,7 +1321,7 @@ Beyond the men's checkup, here you get urology visits in Spanish, for anyone loo
 
 ## Men's health exams in La Porte, no appointment needed
 
-Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, so you can come before or after your shift. No health insurance needed; each test and package has a flat price we tell you beforehand. We serve men from La Porte, Deer Park, Pasadena, Baytown, Shoreacres, Morgan's Point and the greater Houston area.`,
+Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, so you can come before or after your shift. No health insurance needed; ask us for the price by phone. We serve men from La Porte, Deer Park, Pasadena, Baytown, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "examenes-sangre",
@@ -1396,7 +1396,7 @@ Para glucosa, colesterol y triglicéridos necesitas entre 8 y 12 horas de ayuno;
 
 Las pruebas de rutina salen rápido. Cuando llegan, un médico los revisa contigo: qué está bien, qué está fuera de rango y qué significa para ti. Si algo necesita atención, iniciamos tratamiento o seguimiento en esa misma visita, sin mandarte a otro lugar. También te entregamos tu copia impresa para que la lleves a donde la necesites.
 
-## Paquetes con precio fijo
+## Paquetes de promoción
 
 - [Chequeo general completo por $99](/promociones): examen general de sangre, A1C, examen de orina y consulta médica incluida
 - Examen general de sangre más inyección de vitamina B12 por $99
@@ -1442,7 +1442,7 @@ Glucose, cholesterol and triglycerides require 8 to 12 hours of fasting; water i
 
 Routine tests come back quickly. When they arrive, a physician goes over them with you: what is normal, what is out of range and what it means for you. If something needs attention, we start treatment or follow-up during that same visit, without sending you somewhere else. You also get a printed copy to take wherever you need it.
 
-## Flat-price packages
+## Promotion packages
 
 - [Complete general checkup for $99](/en/promociones): full blood panel, A1C, urine test and medical consultation included
 - Full blood panel plus a vitamin B12 shot for $99
@@ -1464,13 +1464,13 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     title: "Examen de Orina y Tratamiento de Infecciones Urinarias",
     titleEn: "Urinalysis & Urinary Infection Treatment",
     shortDescription:
-      "Examen de orina y tratamiento de infecciones urinarias el mismo día, en español.",
+      "Examen de orina y tratamiento rápido de infecciones urinarias, en español.",
     shortDescriptionEn:
-      "Urinalysis and same-day urinary infection treatment, in Spanish.",
+      "Urinalysis and fast urinary infection treatment, in Spanish.",
     description:
-      "Examen de orina y tratamiento de infecciones urinarias el mismo día en La Porte, TX. En español, con precios accesibles.",
+      "Examen de orina y tratamiento rápido de infecciones urinarias en La Porte, TX. En español, con precios accesibles.",
     descriptionEn:
-      "Urinalysis and same-day urinary infection treatment in La Porte, TX. In Spanish, with affordable pricing.",
+      "Urinalysis and fast urinary infection treatment in La Porte, TX. In Spanish, with affordable pricing.",
     keywords: [
       "examen de orina la porte",
       "infeccion urinaria la porte",
@@ -1486,16 +1486,16 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     features: [
       "Examen de orina en la clínica",
       "Diagnóstico de infección urinaria",
-      "Tratamiento el mismo día",
+      "Tratamiento rápido",
       "Atención sin cita en español",
     ],
     featuresEn: [
       "In-clinic urinalysis",
       "Diagnosis of urinary infection",
-      "Same-day treatment",
+      "Fast treatment",
       "Walk-in care in Spanish",
     ],
-    longDescription: `El examen de orina ayuda a detectar infecciones urinarias y otras condiciones. En Clínica Hispana Nueva Salud La Porte te hacemos el examen de orina en la clínica y, si hay infección, sales con tu tratamiento el mismo día.
+    longDescription: `El examen de orina ayuda a detectar infecciones urinarias y otras condiciones. En Clínica Hispana Nueva Salud La Porte te hacemos el examen de orina en la clínica y, si hay infección, sales con tu receta electrónica.
 
 ## Cómo saber si es infección urinaria
 
@@ -1504,9 +1504,9 @@ Ardor o dolor al orinar, ganas de ir al baño cada rato aunque salga poco, urgen
 ## Qué hacemos en la visita
 
 1. Recoges una muestra de orina en la clínica; te explicamos cómo tomarla del chorro medio para que no se contamine
-2. Hacemos el **examen general de orina** con tira reactiva y microscopio, con resultado en pocos minutos: leucocitos, nitritos, sangre, proteínas y glucosa
+2. Hacemos el **examen general de orina** con tira reactiva y microscopio, con resultado rápido: leucocitos, nitritos, sangre, proteínas y glucosa
 3. Si la infección se repite, no mejora con antibiótico o eres hombre, enviamos un **urocultivo** que identifica la bacteria y el antibiótico exacto al que responde, en 2 a 3 días
-4. El equipo médico revisa tus síntomas y tu historial, y si hay infección inicias el antibiótico el mismo día, disponible en nuestra [farmacia](/services/farmacia)
+4. El equipo médico revisa tus síntomas y tu historial, y si hay infección te indica el antibiótico, disponible en nuestra [farmacia](/services/farmacia)
 
 El examen de orina también detecta otras cosas: glucosa (que puede indicar diabetes), proteínas (riñón), sangre (piedras) o cetonas, y se usa para [chequeos generales](/services/examen-fisico-escolar) y para la [prueba de embarazo](/services/prueba-embarazo).
 
@@ -1524,8 +1524,8 @@ Si tienes 3 o más infecciones al año, buscamos la causa: relaciones sexuales, 
 
 ## Tratamiento de infecciones urinarias en una clínica hispana cerca de ti
 
-Si tienes síntomas de infección urinaria en La Porte, TX, ven a nuestra clínica hispana sin cita: te hacemos el examen de orina y, si hay infección, sales con tu tratamiento el mismo día. Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro médico; la consulta y el examen tienen precio fijo. Atendemos a pacientes de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
-    longDescriptionEn: `A urine test helps detect urinary infections and other conditions. At Clínica Hispana Nueva Salud La Porte we run the urine test at the clinic and, if there's an infection, you leave with your treatment the same day.
+Si tienes síntomas de infección urinaria en La Porte, TX, ven a nuestra clínica hispana sin cita: te hacemos el examen de orina y, si hay infección, sales con tu receta electrónica. Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro médico; pregunta el precio por teléfono. Atendemos a pacientes de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+    longDescriptionEn: `A urine test helps detect urinary infections and other conditions. At Clínica Hispana Nueva Salud La Porte we run the urine test at the clinic and, if there's an infection, you leave with an e-prescription.
 
 ## How to tell if it is a urinary infection
 
@@ -1534,9 +1534,9 @@ Burning or pain when urinating, needing to go all the time even if little comes 
 ## What we do during the visit
 
 1. You provide a urine sample at the clinic; we explain how to collect it midstream so it is not contaminated
-2. We run the **urinalysis** with a test strip and microscope, with results within minutes: white cells, nitrites, blood, protein and glucose
+2. We run the **urinalysis** with a test strip and microscope, with rapid results: white cells, nitrites, blood, protein and glucose
 3. If the infection is recurrent, does not improve with antibiotics or you are a man, we send a **urine culture** that identifies the bacterium and the exact antibiotic it responds to, in 2 to 3 days
-4. The medical team reviews your symptoms and history, and if there is an infection you start the antibiotic the same day, available at our [pharmacy](/en/services/farmacia)
+4. The medical team reviews your symptoms and history, and if there is an infection prescribes the antibiotic, available at our [pharmacy](/en/services/farmacia)
 
 The urine test also detects other things: glucose (which may indicate diabetes), protein (kidney), blood (stones) or ketones, and is used for [general checkups](/en/services/examen-fisico-escolar) and for [pregnancy testing](/en/services/prueba-embarazo).
 
@@ -1554,7 +1554,7 @@ If you have 3 or more infections a year, we look for the cause: sex, low water i
 
 ## Urinary infection treatment at a Hispanic clinic near you
 
-If you have urinary infection symptoms in La Porte, TX, come to our Hispanic clinic with no appointment: we run the urine test and, if there is an infection, you leave with your treatment the same day. Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No health insurance needed; the visit and test have a flat price. We serve patients from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+If you have urinary infection symptoms in La Porte, TX, come to our Hispanic clinic with no appointment: we run the urine test and, if there is an infection, you leave with an e-prescription. Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No health insurance needed; ask us for the price by phone. We serve patients from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "examen-heces",
@@ -1672,9 +1672,9 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
     title: "Prueba de Estreptococo (Strep Test)",
     titleEn: "Strep Test",
     shortDescription:
-      "Prueba rápida de estreptococo (strep) para el dolor de garganta, con resultado el mismo día.",
+      "Prueba rápida de estreptococo (strep) para el dolor de garganta, con resultado rápido.",
     shortDescriptionEn:
-      "Rapid strep test for sore throat, with same-day result.",
+      "Rapid strep test for sore throat, with a quick result.",
     description:
       "Prueba de estreptococo (strep test) en La Porte, TX. Resultado rápido y tratamiento en español, con precios accesibles.",
     descriptionEn:
@@ -1693,17 +1693,17 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
     ],
     features: [
       "Prueba rápida de estreptococo",
-      "Resultado el mismo día",
+      "Resultado rápido",
       "Tratamiento si es positivo",
       "Atención sin cita en español",
     ],
     featuresEn: [
       "Rapid strep test",
-      "Same-day result",
+      "Quick result",
       "Treatment if positive",
       "Walk-in care in Spanish",
     ],
-    longDescription: `Un dolor de garganta que aparece de golpe, con fiebre y sin tos, puede ser estreptococo, y esa sí necesita antibiótico. En Clínica Hispana Nueva Salud La Porte hacemos la prueba rápida en la misma visita, te damos el resultado en pocos minutos y, si sale positiva, sales con el tratamiento. Sin cita, en español y también los fines de semana.
+    longDescription: `Un dolor de garganta que aparece de golpe, con fiebre y sin tos, puede ser estreptococo, y esa sí necesita antibiótico. En Clínica Hispana Nueva Salud La Porte hacemos la prueba rápida en la misma visita, te damos un resultado rápido y, si sale positiva, sales con el tratamiento. Sin cita, en español y también los fines de semana.
 
 ## Cómo saber si puede ser estreptococo
 
@@ -1721,7 +1721,7 @@ Si tu síntoma principal es tos, congestión o dolor de cuerpo, lo más probable
 
 ## Cómo es la prueba
 
-Pasamos un hisopo por el fondo de la garganta y las amígdalas durante unos segundos. Es incómodo pero no duele, y en niños lo hacemos rápido y con calma. El resultado de la prueba rápida sale en pocos minutos. Si sale negativa pero los síntomas son muy sugestivos, sobre todo en niños, podemos enviar un cultivo de garganta para confirmarlo, porque la prueba rápida a veces no detecta casos leves.
+Pasamos un hisopo por el fondo de la garganta y las amígdalas durante unos segundos. Es incómodo pero no duele, y en niños lo hacemos rápido y con calma. La prueba rápida da el resultado en la misma visita. Si sale negativa pero los síntomas son muy sugestivos, sobre todo en niños, podemos enviar un cultivo de garganta para confirmarlo, porque la prueba rápida a veces no detecta casos leves.
 
 ## Tratamiento
 
@@ -1731,7 +1731,7 @@ Después de 24 horas de antibiótico ya no contagias y puedes volver a la escuel
 
 ## Si se repite mucho
 
-Algunas personas tienen varios episodios al año. En esos casos revisamos si hay portadores en casa, evaluamos la técnica de tratamiento y, si son más de 5 o 6 episodios anuales, te referimos al otorrinolaringólogo para valorar las amígdalas.
+Algunas personas tienen varios episodios al año. En esos casos revisamos si hay portadores en casa, evaluamos la técnica de tratamiento y, si son más de 5 o 6 episodios anuales, damos referencia al especialista cuando el resultado lo requiere.
 
 ## Constancia para la escuela o el trabajo
 
@@ -1739,8 +1739,8 @@ Te entregamos el resultado por escrito y un justificante con los días de reposo
 
 ## Prueba de estreptococo en La Porte, sin cita
 
-Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. Cuando el niño amanece con la garganta cerrada un domingo, aquí lo atendemos sin pasar por urgencias. No necesitas seguro médico; la consulta y la prueba tienen precio fijo. Atendemos a familias de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
-    longDescriptionEn: `A sore throat that comes on suddenly, with fever and no cough, may be strep, and that one does need an antibiotic. At Clínica Hispana Nueva Salud La Porte we run the rapid test during the same visit, give you the result within minutes and, if it is positive, you leave with treatment. No appointment, in Spanish or English, and on weekends too.
+Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. Cuando el niño amanece con la garganta cerrada un domingo, aquí lo atendemos sin pasar por urgencias. No necesitas seguro médico; pregunta el precio por teléfono. Atendemos a familias de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+    longDescriptionEn: `A sore throat that comes on suddenly, with fever and no cough, may be strep, and that one does need an antibiotic. At Clínica Hispana Nueva Salud La Porte we run the rapid test during the same visit, give you a quick result and, if it is positive, you leave with treatment. No appointment, in Spanish or English, and on weekends too.
 
 ## How to tell if it might be strep
 
@@ -1758,7 +1758,7 @@ If your main symptom is cough, congestion or body aches, a virus is more likely,
 
 ## What the test is like
 
-We run a swab across the back of the throat and tonsils for a few seconds. It is uncomfortable but not painful, and with children we do it quickly and calmly. The rapid test result is ready within minutes. If it is negative but symptoms strongly suggest strep, especially in children, we can send a throat culture to confirm it, because the rapid test sometimes misses mild cases.
+We run a swab across the back of the throat and tonsils for a few seconds. It is uncomfortable but not painful, and with children we do it quickly and calmly. The rapid test gives the result during the same visit. If it is negative but symptoms strongly suggest strep, especially in children, we can send a throat culture to confirm it, because the rapid test sometimes misses mild cases.
 
 ## Treatment
 
@@ -1768,7 +1768,7 @@ After 24 hours on the antibiotic you are no longer contagious and can return to 
 
 ## If it keeps coming back
 
-Some people have several episodes a year. In those cases we check for carriers at home, review how treatment was taken and, if there are more than 5 or 6 episodes a year, refer you to an ENT specialist to evaluate the tonsils.
+Some people have several episodes a year. In those cases we check for carriers at home, review how treatment was taken and, if there are more than 5 or 6 episodes a year, provide specialist referral when results call for it.
 
 ## Note for school or work
 
@@ -1776,7 +1776,7 @@ We give you the written result and a note with the recommended days off.
 
 ## Strep testing in La Porte, no appointment needed
 
-We look forward to seeing you at our medical center, at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. When your child wakes up on a Sunday with a throat that feels closed, we see them here without a trip to the ER. No health insurance needed; the visit and the test have a flat price. We serve families from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+We look forward to seeing you at our medical center, at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. When your child wakes up on a Sunday with a throat that feels closed, we see them here without a trip to the ER. No health insurance needed; ask us for the price by phone. We serve families from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "prueba-tuberculosis",
@@ -1950,7 +1950,7 @@ Cada infección tarda un tiempo distinto en detectarse después del contacto: cl
 
 ## Tratamiento rápido
 
-Si una prueba sale positiva, en la mayoría de los casos iniciamos rápido el tratamiento con antibióticos y lo compras ahí mismo en nuestra [farmacia](/services/farmacia). Te explicamos cuánto tiempo evitar relaciones y cómo tratar también a tu pareja para que no se repita la infección. Si se trata de VIH o hepatitis, te referimos con un especialista y te acompañamos en el proceso.
+Si una prueba sale positiva, en la mayoría de los casos iniciamos rápido el tratamiento con antibióticos y lo compras ahí mismo en nuestra [farmacia](/services/farmacia). Te explicamos cuánto tiempo evitar relaciones y cómo tratar también a tu pareja para que no se repita la infección. Para VIH o hepatitis, referencia al especialista cuando el resultado lo requiere, y te acompañamos en el proceso.
 
 El ardor al orinar también puede deberse a una [infección urinaria](/services/infecciones-urinarias); con el examen de orina lo diferenciamos. Las mujeres con flujo o molestias pueden completar su revisión en [ginecología](/services/ginecologia), y los hombres en [salud del hombre](/services/salud-hombre).
 
@@ -1960,7 +1960,7 @@ La consulta es en un consultorio cerrado y solo hablamos del resultado contigo. 
 
 ## Pruebas de ETS en La Porte, sin cita
 
-Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. Vienen pacientes de La Porte, Deer Park, Pasadena, Baytown, Shoreacres y el área de Houston porque pueden hacerse la prueba en la tarde o el fin de semana sin faltar al trabajo. Precio fijo, sin seguro; pregúntalo por teléfono.`,
+Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. Vienen pacientes de La Porte, Deer Park, Pasadena, Baytown, Shoreacres y el área de Houston porque pueden hacerse la prueba en la tarde o el fin de semana sin faltar al trabajo. Sin seguro; pregunta el precio por teléfono.`,
     longDescriptionEn: `Getting tested for sexually transmitted diseases does not have to be uncomfortable. At Clínica Hispana Nueva Salud La Porte we see you with no appointment, in a private exam room, with staff who speak your language and do not judge. The result is yours alone.
 
 ## Infections we test for
@@ -1990,7 +1990,7 @@ Each infection takes a different amount of time to become detectable after expos
 
 ## Fast treatment
 
-If a test is positive, in most cases we start antibiotic treatment quickly and you can buy it right here at our [pharmacy](/en/services/farmacia). We explain how long to avoid sex and how to treat your partner too so the infection does not come back. For HIV or hepatitis, we refer you to a specialist and support you through the process.
+If a test is positive, in most cases we start antibiotic treatment quickly and you can buy it right here at our [pharmacy](/en/services/farmacia). We explain how long to avoid sex and how to treat your partner too so the infection does not come back. For HIV or hepatitis, specialist referral when results call for it, and we support you through the process.
 
 Burning when urinating can also be a [urinary tract infection](/en/services/infecciones-urinarias); the urine test tells them apart. Women with discharge or discomfort can complete their checkup in [gynecology](/en/services/ginecologia), and men in [men's health](/en/services/salud-hombre).
 
@@ -2000,7 +2000,7 @@ The visit takes place in a closed exam room and we discuss the result only with 
 
 ## STD testing in La Porte, no appointment needed
 
-Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. Patients come from La Porte, Deer Park, Pasadena, Baytown, Shoreacres and the greater Houston area because they can get tested in the evening or on the weekend without missing work. Flat price, no insurance; call us for it.`,
+Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. Patients come from La Porte, Deer Park, Pasadena, Baytown, Shoreacres and the greater Houston area because they can get tested in the evening or on the weekend without missing work. No insurance needed; ask us for the price by phone.`,
   },
   {
     slug: "examen-alcohol-drogas",
@@ -2050,7 +2050,7 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
 - **Panel de 5 drogas:** marihuana (THC), cocaína, anfetaminas y metanfetaminas, opiáceos y PCP; es el panel básico que piden la mayoría de los empleadores
 - **Panel de 10 drogas:** agrega benzodiacepinas, barbitúricos, metadona, propoxifeno y otros opioides sintéticos; común en plantas, puerto, transporte y construcción
 - **Prueba de alcohol:** en aliento o en orina (etilglucurónido, que detecta consumo de hasta 3 días)
-- **Prueba rápida:** resultado preliminar en la clínica en pocos minutos
+- **Prueba rápida:** resultado preliminar rápido en la clínica
 - **Confirmación de laboratorio:** cuando la prueba rápida sale positiva o tu empleador exige confirmación certificada, la muestra se envía al laboratorio y el resultado tarda unos días
 
 Dinos qué panel pide tu empresa; si traes el formulario o la orden del empleador, seguimos exactamente lo que indica.
@@ -2085,7 +2085,7 @@ El resultado se entrega solo a ti o a quien tú autorices por escrito, como tu e
 
 ## Pruebas de drogas y alcohol en La Porte, sin cita
 
-Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, así que puedes cumplir con el plazo que te dio recursos humanos aunque sea fin de semana. No necesitas seguro; la prueba tiene precio fijo según el panel. Atendemos a trabajadores de La Porte, Deer Park, Pasadena, Baytown, Shoreacres, Morgan's Point y el área de Houston.`,
+Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, así que puedes cumplir con el plazo que te dio recursos humanos aunque sea fin de semana. No necesitas seguro; pregunta el precio por teléfono. Atendemos a trabajadores de La Porte, Deer Park, Pasadena, Baytown, Shoreacres, Morgan's Point y el área de Houston.`,
     longDescriptionEn: `Does your new job require a drug test before you start, or does your company do random testing and today is your day? At Clínica Hispana Nueva Salud La Porte we perform urine drug tests and alcohol tests with no appointment, with fast results and documentation ready for your employer, in Spanish or English, 7 days a week.
 
 ## Types of tests
@@ -2093,7 +2093,7 @@ Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_IN
 - **5-panel drug test:** marijuana (THC), cocaine, amphetamines and methamphetamines, opiates and PCP; the basic panel most employers request
 - **10-panel drug test:** adds benzodiazepines, barbiturates, methadone, propoxyphene and other synthetic opioids; common at plants, the port, transportation and construction
 - **Alcohol test:** breath or urine (ethyl glucuronide, which detects use within the last 3 days)
-- **Rapid test:** preliminary result at the clinic within minutes
+- **Rapid test:** quick preliminary result at the clinic
 - **Lab confirmation:** when the rapid test is positive or your employer requires certified confirmation, the sample is sent to the lab and the result takes a few days
 
 Tell us which panel your company requires; if you bring the employer's form or order, we follow exactly what it says.
@@ -2128,7 +2128,7 @@ The result is given only to you or to whomever you authorize in writing, such as
 
 ## Drug and alcohol testing in La Porte, no appointment needed
 
-We look forward to seeing you at our medical center, at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, so you can meet the deadline HR gave you even on a weekend. No insurance needed; the test has a flat price depending on the panel. We serve workers from La Porte, Deer Park, Pasadena, Baytown, Shoreacres, Morgan's Point and the greater Houston area.`,
+We look forward to seeing you at our medical center, at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, so you can meet the deadline HR gave you even on a weekend. No insurance needed; ask us for the price by phone. We serve workers from La Porte, Deer Park, Pasadena, Baytown, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "electrocardiograma",
@@ -2192,11 +2192,11 @@ Te recuestas en la camilla y colocamos 10 electrodos adhesivos en el pecho, los 
 
 ## Resultados y siguientes pasos
 
-El equipo médico lee el trazo en la misma visita y te explica qué significa. Si el EKG es normal pero los síntomas continúan, o si muestra una alteración, complementamos con [análisis de sangre](/services/examenes-sangre), como electrolitos, tiroides o perfil de lípidos, y te referimos con un cardiólogo con el trazo impreso para que no tengas que repetirlo. Un EKG normal no descarta todo; por eso siempre lo valoramos junto con tus síntomas y tu historial.
+El equipo médico lee el trazo en la misma visita y te explica qué significa. Si el EKG es normal pero los síntomas continúan, o si muestra una alteración, complementamos con [análisis de sangre](/services/examenes-sangre), como electrolitos, tiroides o perfil de lípidos, con referencia al especialista cuando el resultado lo requiere, junto con el trazo impreso para que no tengas que repetirlo. Un EKG normal no descarta todo; por eso siempre lo valoramos junto con tus síntomas y tu historial.
 
 ## Electrocardiograma sin seguro en La Porte
 
-Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas orden médica ni seguro: el EKG con interpretación tiene precio fijo que te confirmamos por teléfono. Atendemos a pacientes de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas orden médica ni seguro: pregunta el precio por teléfono. Atendemos a pacientes de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
     longDescriptionEn: `An electrocardiogram (EKG or ECG) records the heart's electrical activity in about 5 minutes, with no pain and no radiation. At Clínica Hispana Nueva Salud La Porte we do it with no appointment and the medical team interprets it on the spot, so you leave the clinic knowing how your heart rhythm is, in Spanish or English.
 
 ## What it is for
@@ -2220,11 +2220,11 @@ You lie down on the exam table and we place 10 adhesive electrodes on your chest
 
 ## Results and next steps
 
-The medical team reads the tracing during the same visit and explains what it means. If the EKG is normal but symptoms continue, or if it shows an abnormality, we complete the workup with [blood work](/en/services/examenes-sangre), such as electrolytes, thyroid or a lipid panel, and refer you to a cardiologist with the printed tracing so you do not have to repeat it. A normal EKG does not rule out everything; that is why we always assess it together with your symptoms and history.
+The medical team reads the tracing during the same visit and explains what it means. If the EKG is normal but symptoms continue, or if it shows an abnormality, we complete the workup with [blood work](/en/services/examenes-sangre), such as electrolytes, thyroid or a lipid panel, with specialist referral when results call for it, along with the printed tracing so you do not have to repeat it. A normal EKG does not rule out everything; that is why we always assess it together with your symptoms and history.
 
 ## EKG without insurance in La Porte
 
-Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No doctor's order or insurance needed: the EKG with interpretation has a flat price we confirm by phone. We serve patients from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No doctor's order or insurance needed: ask us for the price by phone. We serve patients from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "ultrasonido",
@@ -2265,7 +2265,7 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
       "Modern equipment",
       "Care in Spanish",
     ],
-    longDescription: `¿Buscas un ultrasonido cerca de ti sin esperar semanas por una cita? En Clínica Hispana Nueva Salud La Porte hacemos ultrasonidos diagnósticos y de embarazo en la misma clínica, con precio fijo sin seguro y un médico que te explica lo que se ve en pantalla, en español.
+    longDescription: `¿Buscas un ultrasonido cerca de ti sin esperar semanas por una cita? En Clínica Hispana Nueva Salud La Porte hacemos ultrasonidos diagnósticos y de embarazo en la misma clínica, sin seguro y con el equipo médico explicándote en español lo que se ve en pantalla.
 
 ## Tipos de ultrasonido que realizamos
 
@@ -2291,7 +2291,7 @@ A partir de la sexta semana suele verse el saco gestacional y poco después el l
 
 ## Resultados en la misma visita
 
-El equipo médico interpreta el estudio en el momento, te muestra las imágenes y te entrega un reporte escrito. Si el hallazgo requiere un especialista, te damos la referencia con el reporte y las imágenes para que no tengas que repetir el estudio. Si traes ultrasonidos anteriores, los comparamos.
+El equipo médico interpreta el estudio en el momento, te muestra las imágenes y te entrega un reporte escrito. Incluye referencia al especialista cuando el resultado lo requiere, con el reporte y las imágenes para que no tengas que repetir el estudio. Si traes ultrasonidos anteriores, los comparamos.
 
 ## Ultrasonido sin seguro en La Porte
 
@@ -2322,7 +2322,7 @@ From about the sixth week the gestational sac is usually visible, and the heartb
 
 ## Results during the same visit
 
-The medical team interprets the study on the spot, shows you the images and gives you a written report. If the finding requires a specialist, we provide the referral with the report and images so you do not have to repeat the exam. If you bring previous ultrasounds, we compare them.
+The medical team interprets the study on the spot, shows you the images and gives you a written report. It includes specialist referral when results call for it, with the report and images so you do not have to repeat the exam. If you bring previous ultrasounds, we compare them.
 
 ## Ultrasound without insurance in La Porte
 
@@ -2337,13 +2337,13 @@ No doctor's order or insurance needed. Our medical center is at ${CONTACT_INFO.a
     title: "Examen Físico DOT - Licencia CDL",
     titleEn: "DOT Physical Exam - CDL License",
     shortDescription:
-      "Examen físico DOT para conductores comerciales (CDL), sin cita y con certificado el mismo día.",
+      "Examen físico DOT para conductores comerciales (CDL), sin cita y con certificado médico DOT si apruebas.",
     shortDescriptionEn:
-      "DOT physical exam for commercial drivers (CDL), walk-in, with same-day certificate.",
+      "DOT physical exam for commercial drivers (CDL), walk-in, with a DOT medical certificate if you pass.",
     description:
-      "Examen físico DOT cerca de ti en La Porte, TX: sin cita, certificado médico CDL el mismo día y en español. Precios accesibles, sin seguro.",
+      "Examen físico DOT cerca de ti en La Porte, TX: sin cita, en español y con certificado médico CDL si apruebas. Precios accesibles, sin seguro.",
     descriptionEn:
-      "DOT physical exam near you in La Porte, TX: walk-in, same-day CDL medical certificate, in Spanish. Affordable pricing, no insurance needed.",
+      "DOT physical exam near you in La Porte, TX: walk-in, in Spanish, with a CDL medical certificate if you pass. Affordable pricing, no insurance needed.",
     keywords: [
       "examen dot near me",
       "examen dot la porte",
@@ -2359,18 +2359,18 @@ No doctor's order or insurance needed. Our medical center is at ${CONTACT_INFO.a
       "dot medical exam walk in",
     ],
     features: [
-      "Certificado DOT el mismo día",
+      "Certificado DOT si apruebas",
       "Sin cita, 7 días a la semana",
       "Para obtener o renovar la licencia CDL",
-      "Atención en español y precio fijo sin seguro",
+      "Atención en español y sin seguro",
     ],
     featuresEn: [
-      "Same-day DOT certificate",
+      "DOT certificate if you pass",
       "Walk-ins welcome, 7 days a week",
       "To obtain or renew your CDL license",
       "Care in Spanish, flat self-pay price",
     ],
-    longDescription: `Si manejas tráiler, camión de volteo, pipa o cualquier vehículo comercial, necesitas tu certificado médico DOT vigente para conservar la licencia CDL. En Clínica Hispana Nueva Salud La Porte hacemos el examen físico DOT sin cita, en español, y si cumples los requisitos sales con tu certificado el mismo día, los 7 días de la semana.
+    longDescription: `Si manejas tráiler, camión de volteo, pipa o cualquier vehículo comercial, necesitas tu certificado médico DOT vigente para conservar la licencia CDL. En Clínica Hispana Nueva Salud La Porte hacemos el examen físico DOT sin cita, en español, y si cumples los requisitos sales con tu certificado, los 7 días de la semana.
 
 ## Qué revisa el examen DOT
 
@@ -2406,10 +2406,10 @@ Duerme bien la noche anterior y evita café, bebidas energéticas y cigarro dos 
 
 Te entregamos el certificado médico (MCSA-5876) para que lo presentes donde te lo pidan. Lleva una copia a tu empleador y conserva otra en la cabina. Si tu empresa también exige [prueba de drogas y alcohol](/services/examen-alcohol-drogas) o [examen físico general](/services/examen-fisico-escolar), los hacemos en la misma visita.
 
-## Examen DOT en La Porte, sin cita y con precio fijo
+## Examen DOT en La Porte, sin cita
 
-Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, a minutos del puerto, de la 225 y de la 146, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. Puedes venir entre cargas o después de la ruta. No necesitas seguro; el examen DOT tiene precio fijo que te confirmamos por teléfono. Atendemos a conductores de La Porte, Deer Park, Pasadena, Baytown, Channelview y toda el área de Houston.`,
-    longDescriptionEn: `If you drive a semi, dump truck, tanker or any commercial vehicle, you need a current DOT medical certificate to keep your CDL. At Clínica Hispana Nueva Salud La Porte we do the DOT physical exam with no appointment, in Spanish or English, and if you meet the requirements you leave with your certificate the same day, 7 days a week.
+Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, a minutos del puerto, de la 225 y de la 146, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. Puedes venir entre cargas o después de la ruta. No necesitas seguro; pregunta el precio por teléfono. Atendemos a conductores de La Porte, Deer Park, Pasadena, Baytown, Channelview y toda el área de Houston.`,
+    longDescriptionEn: `If you drive a semi, dump truck, tanker or any commercial vehicle, you need a current DOT medical certificate to keep your CDL. At Clínica Hispana Nueva Salud La Porte we do the DOT physical exam with no appointment, in Spanish or English, and if you meet the requirements you leave with your certificate, 7 days a week.
 
 ## What the DOT exam checks
 
@@ -2445,9 +2445,9 @@ Sleep well the night before and avoid coffee, energy drinks and cigarettes for t
 
 We give you the medical certificate (MCSA-5876) so you can present it wherever it is required. Give a copy to your employer and keep another in the cab. If your company also requires [drug and alcohol testing](/en/services/examen-alcohol-drogas) or a [general physical](/en/services/examen-fisico-escolar), we do them during the same visit.
 
-## DOT exam in La Porte, no appointment and flat price
+## DOT exam in La Porte, no appointment
 
-We look forward to seeing you at our medical center, at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, minutes from the port, Highway 225 and Highway 146, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. You can come between loads or after your route. No insurance needed; the DOT exam has a flat price we confirm by phone. We serve drivers from La Porte, Deer Park, Pasadena, Baytown, Channelview and the greater Houston area.`,
+We look forward to seeing you at our medical center, at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, minutes from the port, Highway 225 and Highway 146, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. You can come between loads or after your route. No insurance needed; ask us for the price by phone. We serve drivers from La Porte, Deer Park, Pasadena, Baytown, Channelview and the greater Houston area.`,
   },
   {
     slug: "examenes-inmigracion",
@@ -2523,13 +2523,13 @@ El I-693 es válido si se firma dentro de los plazos que USCIS establece en rela
 
 Para trámites de trabajo o escuela paralelos, podemos hacer el [examen físico](/services/examen-fisico-escolar) o la [prueba de drogas](/services/examen-alcohol-drogas) en la misma visita. La [prueba de tuberculosis cutánea (PPD)](/services/prueba-tuberculosis) no sirve para el I-693, que exige la prueba de sangre.
 
-## Precio fijo y sin seguro
+## Precio y seguro
 
-El examen de inmigración no lo cubre el seguro médico, así que trabajamos con un precio fijo que incluye el examen, el llenado del formulario y las pruebas de laboratorio requeridas; las vacunas que te falten se cotizan por separado, y te decimos el total antes de empezar. Aceptamos efectivo y tarjetas.
+El examen de inmigración no lo cubre el seguro médico. Pregunta el precio por teléfono: te decimos qué incluye y el total antes de empezar. Aceptamos efectivo y tarjetas.
 
 ## Examen médico de inmigración en La Porte
 
-Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. Puedes venir sin cita, aunque para el I-693 te recomendamos llamar antes para confirmar la disponibilidad del médico autorizado ese día. Atendemos a solicitantes de La Porte, Deer Park, Pasadena, Baytown, Channelview y toda el área de Houston.`,
+Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. Puedes venir sin cita, aunque para el I-693 te recomendamos llamar antes para confirmar la disponibilidad del civil surgeon ese día. Atendemos a solicitantes de La Porte, Deer Park, Pasadena, Baytown, Channelview y toda el área de Houston.`,
     longDescriptionEn: `If you are adjusting your status for permanent residence, USCIS will require Form I-693 completed by an authorized physician, known as a civil surgeon. At Clínica Hispana Nueva Salud La Porte we perform the complete immigration medical exam, with the tests and vaccines in the same place, and hand you the sealed envelope ready for your case, all explained in Spanish or English.
 
 ## What the I-693 exam includes
@@ -2563,9 +2563,9 @@ The I-693 is valid if signed within the time frames USCIS sets in relation to yo
 
 For parallel work or school requirements, we can do the [physical exam](/en/services/examen-fisico-escolar) or the [drug test](/en/services/examen-alcohol-drogas) during the same visit. The [tuberculosis skin test (PPD)](/en/services/prueba-tuberculosis) is not accepted for the I-693, which requires the blood test.
 
-## Flat price, no insurance
+## Price and insurance
 
-Health insurance does not cover the immigration exam, so we work with a flat price that includes the exam, form completion and the required lab tests; any vaccines you are missing are priced separately, and we tell you the total before starting. We accept cash and cards.
+Health insurance does not cover the immigration exam. Ask us for the price by phone: we tell you what is included and the total before starting. We accept cash and cards.
 
 ## Immigration medical exam in La Porte
 
@@ -2610,7 +2610,7 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
       "Administered by medical staff",
       "Care in Spanish",
     ],
-    longDescription: `En Clínica Hispana Nueva Salud La Porte aplicamos la vacuna contra la influenza y el toxoide tetánico sin cita, en español y con precio fijo. Llegas, te evaluamos en unos minutos y sales protegido, con tu comprobante de vacunación si lo necesitas para el trabajo o la escuela.
+    longDescription: `En Clínica Hispana Nueva Salud La Porte aplicamos la vacuna contra la influenza y el toxoide tetánico sin cita y en español. Llegas, te evaluamos en unos minutos y sales protegido, con tu comprobante de vacunación si lo necesitas para el trabajo o la escuela.
 
 ## Vacuna contra la influenza (flu)
 
@@ -2646,7 +2646,7 @@ Una identificación, tu cartilla de vacunación si la tienes y el formulario de 
 ## Vacunas sin seguro en La Porte
 
 No necesitas seguro médico ni cita. Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, con horario de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, para que puedas vacunarte al salir del trabajo. Atendemos a familias de La Porte, Deer Park, Pasadena, Morgan's Point, Shoreacres y el área de Houston. Pregúntanos el precio por teléfono antes de venir.`,
-    longDescriptionEn: `At Clínica Hispana Nueva Salud La Porte we give the influenza vaccine and tetanus toxoid with no appointment, in Spanish or English and at a flat price. You walk in, we check you in a few minutes and you leave protected, with a vaccination record if you need one for work or school.
+    longDescriptionEn: `At Clínica Hispana Nueva Salud La Porte we give the influenza vaccine and tetanus toxoid with no appointment, in Spanish or English. You walk in, we check you in a few minutes and you leave protected, with a vaccination record if you need one for work or school.
 
 ## Influenza (flu) vaccine
 
@@ -2870,7 +2870,7 @@ Si te lastimaste en el trabajo, dínoslo al llegar: documentamos la lesión y te
 
 ## Suturas en La Porte, sin cita y sin seguro
 
-Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro médico; el procedimiento tiene precio fijo que te decimos antes de empezar. Atendemos a familias y trabajadores de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston. Si la herida es muy profunda, no deja de sangrar a chorro, hay un hueso expuesto o la persona se desmayó, llama al 911.`,
+Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro médico; pregunta el precio por teléfono. Atendemos a familias y trabajadores de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston. Si la herida es muy profunda, no deja de sangrar a chorro, hay un hueso expuesto o la persona se desmayó, llama al 911.`,
     longDescriptionEn: `A kitchen cut, a fall off a bike, a wound from a tool at work: if the edges are open and it will not stop bleeding, it needs stitches, and the sooner the better. At Clínica Hispana Nueva Salud La Porte we suture wounds with no appointment, under local anesthesia and in Spanish or English, 7 days a week, at a fraction of what an emergency room costs.
 
 ## When a wound needs stitches
@@ -2907,7 +2907,7 @@ If you were hurt at work, tell us when you arrive: we document the injury and gi
 
 ## Stitches in La Porte, no appointment and no insurance
 
-Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No health insurance needed; the procedure has a flat price we tell you before starting. We serve families and workers from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area. If the wound is very deep, is spurting blood, bone is exposed or the person fainted, call 911.`,
+Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No health insurance needed; ask us for the price by phone. We serve families and workers from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area. If the wound is very deep, is spurting blood, bone is exposed or the person fainted, call 911.`,
   },
   {
     slug: "curacion-heridas",
@@ -2979,7 +2979,7 @@ Fiebre, enrojecimiento que se extiende más allá del borde, líneas rojas que s
 
 ## Curación de heridas en La Porte, sin seguro
 
-Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, lo que facilita mantener el ritmo de curaciones sin faltar al trabajo. No necesitas seguro; cada curación tiene precio fijo y te lo decimos antes. Atendemos a pacientes de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, lo que facilita mantener el ritmo de curaciones sin faltar al trabajo. No necesitas seguro; pregunta el precio por teléfono. Atendemos a pacientes de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
     longDescriptionEn: `Some wounds cannot be handled with a bandage: the incision after surgery, a burn from oil or steam, a sore on the foot of someone with diabetes, or a large scrape that got infected. At Clínica Hispana Nueva Salud La Porte we provide professional wound care and follow up until the wound closes, with no appointment and in Spanish or English.
 
 ## Wounds we treat
@@ -3011,7 +3011,7 @@ Fever, redness spreading beyond the edge, red streaks running up the skin, heavy
 
 ## Wound care in La Porte, no insurance needed
 
-Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, which makes it easy to keep up with dressing changes without missing work. No insurance needed; each visit has a flat price we tell you beforehand. We serve patients from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, which makes it easy to keep up with dressing changes without missing work. No insurance needed; ask us for the price by phone. We serve patients from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "cirugias-menores",
@@ -3052,7 +3052,7 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
       "Removal of moles, cysts and lipomas",
       "After-care explained",
     ],
-    longDescription: `Ese lunar que roza con el cinturón, el quiste en la espalda que se inflama cada tanto o la bolita blanda en el brazo que lleva años creciendo se pueden quitar en una sola visita, con anestesia local y sin hospital. En Clínica Hispana Nueva Salud La Porte hacemos cirugías menores ambulatorias sin cita, en español y con precio fijo sin seguro.
+    longDescription: `Ese lunar que roza con el cinturón, el quiste en la espalda que se inflama cada tanto o la bolita blanda en el brazo que lleva años creciendo se pueden quitar en una sola visita, con anestesia local y sin hospital. En Clínica Hispana Nueva Salud La Porte hacemos cirugías menores ambulatorias sin cita, en español y sin seguro.
 
 ## Procedimientos que realizamos
 
@@ -3066,7 +3066,7 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
 
 ## Cómo es la visita
 
-Primero el equipo médico revisa la lesión y te dice si se puede tratar en la clínica o si conviene un especialista, por ejemplo cuando un lunar tiene características que requieren estudio dermatológico. Si procede, hacemos el procedimiento en ese momento o te damos fecha si necesitas prepararte. Se limpia la zona, se aplica anestesia local, se retira la lesión y se cierra con puntos o cintas adhesivas. La mayoría toma entre 15 y 45 minutos. Cuando la lesión lo amerita, enviamos el tejido a patología y te avisamos el resultado.
+Primero el equipo médico revisa la lesión y te dice si se puede tratar en la clínica, con referencia al especialista cuando el resultado lo requiere. Si procede, hacemos el procedimiento en ese momento o te damos fecha si necesitas prepararte. Se limpia la zona, se aplica anestesia local, se retira la lesión y se cierra con puntos o cintas adhesivas. La mayoría toma entre 15 y 45 minutos. Cuando la lesión lo amerita, enviamos el tejido a patología y te avisamos el resultado.
 
 ## Antes del procedimiento
 
@@ -3078,7 +3078,7 @@ Puedes volver a casa de inmediato y a la mayoría de los trabajos al día siguie
 
 ## Lo que no hacemos aquí
 
-Lesiones grandes o profundas, tumores que requieran estudio de imagen previo, procedimientos que necesiten anestesia general o cirugía estética. En esos casos te orientamos y te referimos con el especialista adecuado.
+Lesiones grandes o profundas, tumores que requieran estudio de imagen previo, procedimientos que necesiten anestesia general o cirugía estética. En esos casos te orientamos, con referencia al especialista cuando el resultado lo requiere.
 
 ## Cirugía menor en La Porte, sin seguro
 
@@ -3097,7 +3097,7 @@ Te esperamos en nuestro centro médico, en ${CONTACT_INFO.address}, ${CONTACT_IN
 
 ## What the visit is like
 
-First the medical team examines the lesion and tells you whether it can be treated at the clinic or whether a specialist is better, for example when a mole has features that require dermatological study. If appropriate, we do the procedure right then or give you a date if you need to prepare. The area is cleaned, local anesthesia is applied, the lesion is removed and closed with stitches or adhesive strips. Most take 15 to 45 minutes. When the lesion warrants it, we send the tissue to pathology and let you know the result.
+First the medical team examines the lesion and tells you whether it can be treated at the clinic, with specialist referral when results call for it. If appropriate, we do the procedure right then or give you a date if you need to prepare. The area is cleaned, local anesthesia is applied, the lesion is removed and closed with stitches or adhesive strips. Most take 15 to 45 minutes. When the lesion warrants it, we send the tissue to pathology and let you know the result.
 
 ## Before the procedure
 
@@ -3109,7 +3109,7 @@ You can go home right away and back to most jobs the next day; avoid straining t
 
 ## What we do not do here
 
-Large or deep lesions, tumors that require prior imaging, procedures that need general anesthesia, or cosmetic surgery. In those cases we guide you and refer you to the right specialist.
+Large or deep lesions, tumors that require prior imaging, procedures that need general anesthesia, or cosmetic surgery. In those cases we guide you, with specialist referral when results call for it.
 
 ## Minor surgery in La Porte, no insurance needed
 
@@ -3154,7 +3154,7 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
       "Local anesthesia",
       "After-care instructions",
     ],
-    longDescription: `Un bulto rojo, caliente, duro y cada vez más doloroso, a veces con un punto blanco en el centro, es casi siempre un absceso: una bolsa de pus que el cuerpo no puede eliminar solo. Los antibióticos por sí solos no lo curan; hay que drenarlo. En Clínica Hispana Nueva Salud La Porte lo hacemos el mismo día que llegas, con anestesia local, sin cita y en español.
+    longDescription: `Un bulto rojo, caliente, duro y cada vez más doloroso, a veces con un punto blanco en el centro, es casi siempre un absceso: una bolsa de pus que el cuerpo no puede eliminar solo. Los antibióticos por sí solos no lo curan; hay que drenarlo. En Clínica Hispana Nueva Salud La Porte lo drenamos con anestesia local, sin cita y en español.
 
 ## Dónde aparecen y por qué
 
@@ -3186,8 +3186,8 @@ Si lo que tienes es un quiste o un lipoma que no está infectado, no hace falta 
 
 ## Drenaje de abscesos en La Porte, sin cita
 
-Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro médico; el drenaje tiene precio fijo que te informamos antes de empezar. Atendemos a pacientes de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
-    longDescriptionEn: `A red, hot, firm and increasingly painful lump, sometimes with a white spot in the center, is almost always an abscess: a pocket of pus the body cannot clear on its own. Antibiotics alone do not cure it; it has to be drained. At Clínica Hispana Nueva Salud La Porte we do it the same day you walk in, under local anesthesia, with no appointment and in Spanish or English.
+Encuentra nuestro centro médico en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro médico; pregunta el precio por teléfono. Atendemos a pacientes de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+    longDescriptionEn: `A red, hot, firm and increasingly painful lump, sometimes with a white spot in the center, is almost always an abscess: a pocket of pus the body cannot clear on its own. Antibiotics alone do not cure it; it has to be drained. At Clínica Hispana Nueva Salud La Porte we drain it under local anesthesia, with no appointment and in Spanish or English.
 
 ## Where they appear and why
 
@@ -3219,7 +3219,7 @@ If what you have is a cyst or lipoma that is not infected, it does not need drai
 
 ## Abscess drainage in La Porte, no appointment needed
 
-Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No health insurance needed; drainage has a flat price we tell you before starting. We serve patients from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. No health insurance needed; ask us for the price by phone. We serve patients from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "unas-encarnadas",
@@ -3293,7 +3293,7 @@ Si tienes diabetes, mala circulación o el dedo está muy hinchado, con pus o l�
 
 ## Tratamiento de uñas encarnadas en La Porte, sin cita
 
-Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, para que puedas venir al salir del turno. No necesitas seguro médico; el procedimiento tiene precio fijo que te informamos antes. Atendemos a trabajadores y familias de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
+Nuestro centro médico está en ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, sobre Spencer Hwy, abiertos de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, para que puedas venir al salir del turno. No necesitas seguro médico; pregunta el precio por teléfono. Atendemos a trabajadores y familias de La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point y el área de Houston.`,
     longDescriptionEn: `When the edge of your big toenail digs into the skin, every step hurts, your safety boot becomes a punishment and the toe turns red, swollen and sometimes full of pus. At Clínica Hispana Nueva Salud La Porte we treat ingrown toenails under local anesthesia in a single visit, with no appointment and in Spanish or English, so you walk out with relief.
 
 ## Why toenails become ingrown
@@ -3327,7 +3327,7 @@ If you have diabetes, poor circulation, or the toe is very swollen, with pus or 
 
 ## Ingrown toenail treatment in La Porte, no appointment needed
 
-Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, so you can come after your shift. No health insurance needed; the procedure has a flat price we tell you beforehand. We serve workers and families from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
+Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip}, on Spencer Hwy, open Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, so you can come after your shift. No health insurance needed; ask us for the price by phone. We serve workers and families from La Porte, Deer Park, Pasadena, Shoreacres, Morgan's Point and the greater Houston area.`,
   },
   {
     slug: "farmacia",

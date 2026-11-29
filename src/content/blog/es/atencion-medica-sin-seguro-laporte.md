@@ -10,7 +10,6 @@ coverAlt: "Paciente recibiendo atención médica sin seguro en una clínica hisp
 keywords:
   - "atención médica sin seguro la porte"
   - "clínica sin seguro la porte"
-  - "doctor barato la porte español"
 services:
   - "examenes-sangre"
   - "condiciones-cronicas"

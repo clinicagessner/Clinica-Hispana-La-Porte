@@ -41,8 +41,8 @@ To speed up your visit, bring:
 
 ## How long does it take?
 
-The exam is quick. In most cases you leave the **same day with your certificate** ready to process or renew your license.
+The exam is quick. If you meet the requirements, you leave **with your certificate** ready to process or renew your license.
 
 ## Do it with us
 
-At Clínica Hispana Nueva Salud La Porte we perform your DOT exam in Spanish, quickly and with a same-day certificate. Call us at **(346) 222-1006** or walk in.
+At Clínica Hispana Nueva Salud La Porte we perform your DOT exam in Spanish, quickly and with a DOT medical certificate if you pass. Call us at **(346) 222-1006** or walk in.

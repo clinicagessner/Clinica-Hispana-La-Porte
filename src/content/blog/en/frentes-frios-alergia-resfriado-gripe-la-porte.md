@@ -97,7 +97,7 @@ So if you already know you're allergic and suddenly get a fever, body aches or a
 
 ## When to come in, and what we do
 
-- **If you have a fever or feel like you got hit by a truck:** we run a rapid flu and COVID test with a nasal swab, and you get the result in minutes. If it's the flu and you're within the first two days of symptoms, or you're in a higher-risk group, the clinic's medical team decides whether an antiviral makes sense for you.
+- **If you have a fever or feel like you got hit by a truck:** we run a rapid flu and COVID test with a nasal swab, and you get a quick result. If it's the flu and you're within the first two days of symptoms, or you're in a higher-risk group, the clinic's medical team decides whether an antiviral makes sense for you.
 - **If your throat hurts most,** with a fever and no cough, we add a [strep test](/en/services/prueba-strep).
 - **If every weather change leaves you feeling the same way,** what you need is an [allergy visit](/en/services/alergias): we go over your symptoms and triggers, and when needed we order [blood work](/en/services/examenes-sangre) to measure IgE and the most common allergens. We'll explain which treatment to use daily during the season and which only when symptoms show up.
 - **To protect yourself this fall,** the [flu vaccine](/en/services/vacunas) is given without an appointment.

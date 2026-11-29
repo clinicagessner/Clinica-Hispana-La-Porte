@@ -32,7 +32,7 @@ USCIS exige este examen para confirmar que no existen condiciones de salud que a
 
 ## ¿Qué vacunas necesito?
 
-USCIS requiere ciertas vacunas según tu edad e historial (por ejemplo, influenza, tétanos, hepatitis, entre otras). Si te falta alguna, podemos aplicarla el mismo día.
+USCIS requiere ciertas vacunas según tu edad e historial (por ejemplo, influenza, tétanos, hepatitis, entre otras). Si te falta alguna, podemos aplicarla en la misma visita.
 
 ## ¿Qué debo llevar?
 
