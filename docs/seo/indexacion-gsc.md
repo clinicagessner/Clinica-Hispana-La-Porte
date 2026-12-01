@@ -94,6 +94,21 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-11-29
 - [ ] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-11-29
 
+## Tanda 94 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
+
+- [ ] https://www.clinicahispananslaporte.com/services  — cambiada 2026-12-01
+- [ ] https://www.clinicahispananslaporte.com/services/ginecologia  — cambiada 2026-12-01
+- [ ] https://www.clinicahispananslaporte.com/services/examen-heces  — cambiada 2026-12-01
+
+## Tanda 95 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
+
+- [ ] https://www.clinicahispananslaporte.com/services/sueros-vitaminados  — cambiada 2026-12-01
+- [ ] https://www.clinicahispananslaporte.com/services/farmacia  — cambiada 2026-12-01
+- [ ] https://www.clinicahispananslaporte.com/services/prueba-tuberculosis  — cambiada 2026-12-01
+
+## Tanda 96 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
+
+
 ## Tanda 93
 
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-10-03 · rastreada 2026-06-09 · rastreada sin indexar · pedida 2026-11-08 · 0 impr.
