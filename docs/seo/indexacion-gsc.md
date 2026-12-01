@@ -6,25 +6,12 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananslaporte.com/`, cuenta **clinicaporte@chnuevasalud.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-30; URL Inspection API, datos de hoy 2026-11-30):** 53 de 108 URLs del sitemap indexadas · 55 sin indexar (30 desconocida · 21 descubierta sin indexar · 4 rastreada sin indexar).
+**Estado (actualizado 2026-12-01; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 53 de 108 URLs del sitemap indexadas · 55 sin indexar (30 desconocida · 21 descubierta sin indexar · 4 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-6 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-03).
+8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-14).
 <!-- /tandas:auto -->
-
-## Tanda 74 — cambios del 2026-11-25 (devueltas de la tanda 70 por el post del blog semanal)  📨 ENVIADA 30/11/2026  ✅ PEDIDA 01/12/2026
-
-- [x] https://www.clinicahispananslaporte.com/en/services/alergias  — cambiada 2026-11-05 · desconocida · pedida 2026-11-06 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/anticonceptivos  — cambiada 2026-10-03 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/cirugias-menores  — cambiada 2026-10-03 · desconocida · pedida 2026-11-04 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/condiciones-cronicas  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/curacion-heridas  — cambiada 2026-10-15 · desconocida · pedida 2026-11-04 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/drenaje-abscesos  — cambiada 2026-10-03 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/electrocardiograma  — cambiada 2026-10-03 · desconocida · pedida 2026-11-04 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-05 · desconocida · pedida 2026-11-07 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/en  — cambiada 2026-11-29
 
 ## Tanda 87 — cambios del 2026-11-29 (limpieza §9)
 
@@ -103,7 +90,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/services/farmacia  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananslaporte.com/services/prueba-tuberculosis  — cambiada 2026-12-01
 
-## Tanda 93
+## Tanda 95
 
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-10-03 · rastreada 2026-06-09 · rastreada sin indexar · pedida 2026-11-08 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
@@ -468,6 +455,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispananslaporte.com/services/examenes-inmigracion  — cambiada 2026-10-03 · rastreada 2026-06-09 · rastreada sin indexar · pedida 2026-11-11 · 0 impr.
 - [x] https://www.clinicahispananslaporte.com/services/extraccion-implantes  — cambiada 2026-10-23 · desconocida · pedida 2026-11-08 · 0 impr.
 - [x] https://www.clinicahispananslaporte.com/services/prueba-embarazo  — cambiada 2026-10-23 · desconocida · pedida 2026-11-08 · 0 impr.
+
+## Tanda 74 — cambios del 2026-11-25 (devueltas de la tanda 70 por el post del blog semanal)  📨 ENVIADA 30/11/2026  ✅ PEDIDA 01/12/2026
+
+- [x] https://www.clinicahispananslaporte.com/en/services/alergias  — cambiada 2026-11-05 · desconocida · pedida 2026-11-06 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/anticonceptivos  — cambiada 2026-10-03 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/cirugias-menores  — cambiada 2026-10-03 · desconocida · pedida 2026-11-04 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/condiciones-cronicas  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/curacion-heridas  — cambiada 2026-10-15 · desconocida · pedida 2026-11-04 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/drenaje-abscesos  — cambiada 2026-10-03 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/electrocardiograma  — cambiada 2026-10-03 · desconocida · pedida 2026-11-04 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-05 · desconocida · pedida 2026-11-07 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en  — cambiada 2026-11-29
 
 ## Tanda 78 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 29/11/2026  ✅ PEDIDA 29/11/2026
 
