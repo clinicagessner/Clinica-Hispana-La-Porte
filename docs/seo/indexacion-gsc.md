@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananslaporte.com/`, cuenta **clinicaporte@chnuevasalud.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-01; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 53 de 108 URLs del sitemap indexadas · 55 sin indexar (30 desconocida · 21 descubierta sin indexar · 4 rastreada sin indexar).
+**Estado (actualizado 2026-12-02; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 53 de 108 URLs del sitemap indexadas · 55 sin indexar (30 desconocida · 21 descubierta sin indexar · 4 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-14).
 <!-- /tandas:auto -->
 
-## Tanda 87 — cambios del 2026-11-29 (limpieza §9)
+## Tanda 87 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 02/12/2026
 
 - [ ] https://www.clinicahispananslaporte.com/services/condiciones-cronicas  — cambiada 2026-11-29
 - [ ] https://www.clinicahispananslaporte.com/services/tiroides  — cambiada 2026-11-29
@@ -23,11 +23,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-29
 - [ ] https://www.clinicahispananslaporte.com/services/examen-fisico-escolar  — cambiada 2026-11-29
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-fisico-escolar  — cambiada 2026-11-29
+- [ ] https://www.clinicahispananslaporte.com/services/prueba-embarazo  — cambiada 2026-11-29
+- [ ] https://www.clinicahispananslaporte.com/en/services/prueba-embarazo  — cambiada 2026-11-29
 
 ## Tanda 88 — cambios del 2026-11-29 (limpieza §9)
 
-- [ ] https://www.clinicahispananslaporte.com/services/prueba-embarazo  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/en/services/prueba-embarazo  — cambiada 2026-11-29
 - [ ] https://www.clinicahispananslaporte.com/services/anticonceptivos  — cambiada 2026-11-29
 - [ ] https://www.clinicahispananslaporte.com/services/extraccion-implantes  — cambiada 2026-11-29
 - [ ] https://www.clinicahispananslaporte.com/en/services/extraccion-implantes  — cambiada 2026-11-29
