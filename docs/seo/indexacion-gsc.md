@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 87 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 02/12/2026
 
+- [ ] https://www.clinicahispananslaporte.com/blog/diabetes-turnos-de-noche-trabajo-la-porte  — cambiada 2026-12-02 (post del blog semanal)
+- [ ] https://www.clinicahispananslaporte.com/en/blog/diabetes-turnos-de-noche-trabajo-la-porte  — cambiada 2026-12-02 (post del blog semanal)
 - [ ] https://www.clinicahispananslaporte.com/services/condiciones-cronicas  — cambiada 2026-11-29
 - [ ] https://www.clinicahispananslaporte.com/services/tiroides  — cambiada 2026-11-29
 - [ ] https://www.clinicahispananslaporte.com/en/services/tiroides  — cambiada 2026-11-29
@@ -23,8 +25,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-29
 - [ ] https://www.clinicahispananslaporte.com/services/examen-fisico-escolar  — cambiada 2026-11-29
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-fisico-escolar  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/services/prueba-embarazo  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/en/services/prueba-embarazo  — cambiada 2026-11-29
 
 ## Tanda 88 — cambios del 2026-11-29 (limpieza §9)
 
@@ -89,6 +89,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/services/sueros-vitaminados  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananslaporte.com/services/farmacia  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananslaporte.com/services/prueba-tuberculosis  — cambiada 2026-12-01
+
+## Tanda 96 — cambios del 2026-12-02 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.clinicahispananslaporte.com/services/prueba-embarazo  — cambiada 2026-12-02
+- [ ] https://www.clinicahispananslaporte.com/en/services/prueba-embarazo  — cambiada 2026-12-02
 
 ## Tanda 95
 
