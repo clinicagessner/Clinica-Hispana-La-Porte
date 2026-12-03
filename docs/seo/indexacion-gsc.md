@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-14).
 <!-- /tandas:auto -->
 
-## Tanda 87 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 03/12/2026
+## Tanda 87 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/blog/diabetes-turnos-de-noche-trabajo-la-porte  — cambiada 2026-12-02 (post del blog semanal)
-- [ ] https://www.clinicahispananslaporte.com/en/blog/diabetes-turnos-de-noche-trabajo-la-porte  — cambiada 2026-12-02 (post del blog semanal)
-- [ ] https://www.clinicahispananslaporte.com/services/condiciones-cronicas  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/services/tiroides  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/en/services/tiroides  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/services/alergias  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/services/enfermedades-respiratorias  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/services/examen-fisico-escolar  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/en/services/examen-fisico-escolar  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/blog/diabetes-turnos-de-noche-trabajo-la-porte  — cambiada 2026-12-02 (post del blog semanal)
+- [x] https://www.clinicahispananslaporte.com/en/blog/diabetes-turnos-de-noche-trabajo-la-porte  — cambiada 2026-12-02 (post del blog semanal)
+- [x] https://www.clinicahispananslaporte.com/services/condiciones-cronicas  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/tiroides  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/services/tiroides  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/alergias  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/enfermedades-respiratorias  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/examen-fisico-escolar  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/services/examen-fisico-escolar  — cambiada 2026-11-29
 
 ## Tanda 88 — cambios del 2026-11-29 (limpieza §9)
 
@@ -94,6 +94,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicahispananslaporte.com/services/prueba-embarazo  — cambiada 2026-12-02
 - [ ] https://www.clinicahispananslaporte.com/en/services/prueba-embarazo  — cambiada 2026-12-02
+
+## Tanda 98 — cambios del 2026-12-04 (devueltas por error de GSC el 03/12)
+
+- [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-04
 
 ## Tanda 97
 
