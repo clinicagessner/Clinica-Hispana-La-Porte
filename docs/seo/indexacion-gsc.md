@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananslaporte.com/`, cuenta **clinicaporte@chnuevasalud.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-02; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 53 de 108 URLs del sitemap indexadas · 55 sin indexar (30 desconocida · 21 descubierta sin indexar · 4 rastreada sin indexar).
+**Estado (actualizado 2026-12-03; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 53 de 110 URLs del sitemap indexadas · 57 sin indexar (30 desconocida · 21 descubierta sin indexar · 4 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-14).
 <!-- /tandas:auto -->
 
-## Tanda 87 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 02/12/2026
+## Tanda 87 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 03/12/2026
 
 - [ ] https://www.clinicahispananslaporte.com/blog/diabetes-turnos-de-noche-trabajo-la-porte  — cambiada 2026-12-02 (post del blog semanal)
 - [ ] https://www.clinicahispananslaporte.com/en/blog/diabetes-turnos-de-noche-trabajo-la-porte  — cambiada 2026-12-02 (post del blog semanal)
@@ -95,7 +95,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/services/prueba-embarazo  — cambiada 2026-12-02
 - [ ] https://www.clinicahispananslaporte.com/en/services/prueba-embarazo  — cambiada 2026-12-02
 
-## Tanda 95
+## Tanda 97
 
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-10-03 · rastreada 2026-06-09 · rastreada sin indexar · pedida 2026-11-08 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
