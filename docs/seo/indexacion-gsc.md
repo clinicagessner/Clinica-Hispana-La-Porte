@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 16 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-14).
 <!-- /tandas:auto -->
 
-## Tanda 88 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 04/12/2026
+## Tanda 88 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/services/anticonceptivos  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/services/extraccion-implantes  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/en/services/extraccion-implantes  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/services/salud-hombre  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/en/services/salud-hombre  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/services/examenes-sangre  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/en/services/examenes-sangre  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/services/infecciones-urinarias  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/en/services/infecciones-urinarias  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/services/prueba-strep  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/anticonceptivos  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/extraccion-implantes  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/services/extraccion-implantes  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/salud-hombre  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/services/salud-hombre  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/examenes-sangre  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/services/examenes-sangre  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/infecciones-urinarias  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/services/infecciones-urinarias  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/prueba-strep  — cambiada 2026-11-29
 
 ## Tanda 89 — cambios del 2026-11-29 (limpieza §9)
 
