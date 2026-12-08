@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananslaporte.com/`, cuenta **clinicaporte@chnuevasalud.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-07; URL Inspection API, datos de hoy 2026-12-07):** 55 de 110 URLs del sitemap indexadas · 55 sin indexar (31 descubierta sin indexar · 20 desconocida · 4 rastreada sin indexar).
+**Estado (actualizado 2026-12-08; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 55 de 110 URLs del sitemap indexadas · 55 sin indexar (31 descubierta sin indexar · 20 desconocida · 4 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-32 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-14).
+33 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 90 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 07/12/2026
+## Tanda 90 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 08/12/2026
 
 - [ ] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-11-29
 - [ ] https://www.clinicahispananslaporte.com/en/services/vacunas  — cambiada 2026-11-29
