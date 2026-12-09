@@ -6,25 +6,24 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananslaporte.com/`, cuenta **clinicaporte@chnuevasalud.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-08; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 55 de 110 URLs del sitemap indexadas · 55 sin indexar (31 descubierta sin indexar · 20 desconocida · 4 rastreada sin indexar).
+**Estado (actualizado 2026-12-09; URL Inspection API, datos de hoy 2026-12-09):** 55 de 110 URLs del sitemap indexadas · 55 sin indexar (32 descubierta sin indexar · 19 desconocida · 4 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-33 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
+37 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 90 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
+## Tanda 101 — cambios del 2026-12-09 (I-693 pausado en el héroe y la FAQ de la home y en el post de bienvenida)  📨 ENVIADA 09/12/2026
 
-- [x] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/en/services/vacunas  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/en/services/suturas-heridas  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/services/cirugias-menores  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/en/services/unas-encarnadas  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/blog/calor-orina-oscura-trabajo-aire-libre-la-porte  — cambiada 2026-11-29
+- [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-09
+- [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-09
+- [ ] https://www.clinicahispananslaporte.com/blog/bienvenidos-clinica-hispana-nueva-salud  — cambiada 2026-12-09
+- [ ] https://www.clinicahispananslaporte.com/en/blog/bienvenidos-clinica-hispana-nueva-salud  — cambiada 2026-12-09
+- [ ] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-12-09
+- [ ] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-09
+- [ ] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-09
+- [ ] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-09
+- [ ] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-12-09
 
 ## Tanda 91 — cambios del 2026-11-29 (limpieza §9)
 
@@ -57,18 +56,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-04
 
-## Tanda 100 — cambios del 2026-12-09 (devueltas por error de GSC el 08/12)
-
-- [ ] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-12-09
-- [ ] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-09
-- [ ] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-09
-- [ ] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-09
-- [ ] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-12-09
-
-## Tanda 99
+## Tanda 102
 
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-10-03 · rastreada 2026-06-09 · rastreada sin indexar · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-11-05 · desconocida · pedida 2026-11-07 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/prueba-tuberculosis  — cambiada 2026-10-03 · desconocida · pedida 2026-11-08 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-03 · 0 impr.
 
@@ -495,3 +486,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispananslaporte.com/services/examen-dot  — cambiada 2026-11-29
 - [x] https://www.clinicahispananslaporte.com/en/services/examen-dot  — cambiada 2026-11-29
 - [x] https://www.clinicahispananslaporte.com/services/examenes-inmigracion  — cambiada 2026-11-29
+
+## Tanda 90 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
+
+- [x] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/services/vacunas  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/services/suturas-heridas  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/cirugias-menores  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/services/unas-encarnadas  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/blog/calor-orina-oscura-trabajo-aire-libre-la-porte  — cambiada 2026-11-29
