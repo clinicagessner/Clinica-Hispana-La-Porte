@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 101 — cambios del 2026-12-09 (I-693 pausado en el héroe y la FAQ de la home y en el post de bienvenida)  📨 ENVIADA 09/12/2026
 
+- [ ] https://www.clinicahispananslaporte.com/blog/neumonia-o-bronquitis-trabajo-aire-libre-la-porte  — cambiada 2026-12-09 (post nuevo del blog semanal)
+- [ ] https://www.clinicahispananslaporte.com/en/blog/neumonia-o-bronquitis-trabajo-aire-libre-la-porte  — cambiada 2026-12-09 (post nuevo del blog semanal)
 - [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-09
 - [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-09
 - [ ] https://www.clinicahispananslaporte.com/blog/bienvenidos-clinica-hispana-nueva-salud  — cambiada 2026-12-09
@@ -23,7 +25,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-09
 - [ ] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-09
 - [ ] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-09
-- [ ] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-12-09
 
 ## Tanda 91 — cambios del 2026-11-29 (limpieza §9)
 
@@ -55,6 +56,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 ## Tanda 98 — cambios del 2026-12-04 (devueltas por error de GSC el 03/12)
 
 - [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-04
+
+## Tanda 103 — cambios del 2026-12-09 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-12-09
 
 ## Tanda 102
 
