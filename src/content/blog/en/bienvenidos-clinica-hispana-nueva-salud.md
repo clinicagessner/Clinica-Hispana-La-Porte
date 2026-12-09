@@ -33,7 +33,7 @@ Under one roof we handle what families in La Porte and nearby ask for most:
 
 - **Sick visits**: flu, cough, sore throat and other [respiratory infections](/en/services/enfermedades-respiratorias).
 - **Blood work** at our [lab](/en/services/examenes-sangre), with quick results we walk you through in Spanish.
-- **The I-693 exam for your green card case**, signed by a civil surgeon designated by USCIS. Our [immigration exams](/en/services/examenes-inmigracion) page has the details.
+- **The I-693 exam for your green card case**, signed by a civil surgeon designated by USCIS (temporarily paused until further notice). Our [immigration exams](/en/services/examenes-inmigracion) page has the details.
 - **DOT physical** for CDL drivers, described on our [DOT exam](/en/services/examen-dot) page.
 - **Women's health**: basic [gynecology](/en/services/ginecologia) visits, Pap tests and [birth control](/en/services/anticonceptivos).
 - **Ongoing care for chronic conditions** such as diabetes, high blood pressure and cholesterol, under [chronic conditions](/en/services/condiciones-cronicas).

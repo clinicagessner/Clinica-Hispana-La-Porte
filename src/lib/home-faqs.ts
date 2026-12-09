@@ -30,10 +30,10 @@ export const HOME_FAQS: ServiceFaq[] = [
   {
     question: "¿Qué tipo de atención encuentro en la clínica?",
     answer:
-      "Medicina general y familiar, laboratorio clínico, ultrasonido, ginecología básica, examen DOT, examen de inmigración I-693, vacunas, procedimientos menores y seguimiento de diabetes, presión alta y tiroides. La lista completa está en la página de servicios.",
+      "Medicina general y familiar, laboratorio clínico, ultrasonido, ginecología básica, examen DOT, examen de inmigración I-693 (temporalmente pausado hasta nuevo aviso), vacunas, procedimientos menores y seguimiento de diabetes, presión alta y tiroides. La lista completa está en la página de servicios.",
     questionEn: "What kind of care can I get at the clinic?",
     answerEn:
-      "General and family medicine, clinical lab, ultrasound, basic gynecology, DOT exams, I-693 immigration exams, vaccines, minor procedures and follow-up for diabetes, high blood pressure and thyroid. The full list is on the services page.",
+      "General and family medicine, clinical lab, ultrasound, basic gynecology, DOT exams, I-693 immigration exams (temporarily paused until further notice), vaccines, minor procedures and follow-up for diabetes, high blood pressure and thyroid. The full list is on the services page.",
   },
   {
     question: "¿Cuál es la dirección de la clínica?",

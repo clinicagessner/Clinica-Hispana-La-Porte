@@ -33,7 +33,7 @@ En un mismo lugar cubrimos lo que más nos piden las familias de La Porte y alre
 
 - **Consultas por enfermedad**: gripe, tos, dolor de garganta y otras [infecciones respiratorias](/services/enfermedades-respiratorias).
 - **Análisis de sangre** en nuestro [laboratorio](/services/examenes-sangre), con resultados rápidos que te explicamos en español.
-- **El examen I-693 para tu trámite migratorio**, que firma un Civil Surgeon designado por USCIS. Lo explicamos en la página de [exámenes de inmigración](/services/examenes-inmigracion).
+- **El examen I-693 para tu trámite migratorio**, que firma un Civil Surgeon designado por USCIS (temporalmente pausado hasta nuevo aviso). Lo explicamos en la página de [exámenes de inmigración](/services/examenes-inmigracion).
 - **Examen físico DOT** para choferes con licencia CDL, en la página del [examen DOT](/services/examen-dot).
 - **Salud de la mujer**: consultas de [ginecología](/services/ginecologia) básica, Papanicolaou y [métodos anticonceptivos](/services/anticonceptivos).
 - **Seguimiento de enfermedades crónicas** como diabetes, presión alta y colesterol, en [condiciones crónicas](/services/condiciones-cronicas).
