@@ -26,18 +26,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-09
 - [x] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-09
 
-## Tanda 91 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 10/12/2026
+## Tanda 91 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 10/12/2026  ✅ PEDIDA 10/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/en/blog/calor-orina-oscura-trabajo-aire-libre-la-porte  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/blog/examen-dot-cdl-camioneros-laporte  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/en/blog/examen-dot-cdl-camioneros-laporte  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/en/blog/frentes-frios-alergia-resfriado-gripe-la-porte  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/blog/atencion-medica-sin-seguro-laporte  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-11-29
-- [ ] https://www.clinicahispananslaporte.com/services  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananslaporte.com/services/ginecologia  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananslaporte.com/services/examen-heces  — cambiada 2026-12-01
+- [x] https://www.clinicahispananslaporte.com/en/blog/calor-orina-oscura-trabajo-aire-libre-la-porte  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/blog/examen-dot-cdl-camioneros-laporte  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/blog/examen-dot-cdl-camioneros-laporte  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/blog/frentes-frios-alergia-resfriado-gripe-la-porte  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/blog/atencion-medica-sin-seguro-laporte  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services  — cambiada 2026-12-01
+- [x] https://www.clinicahispananslaporte.com/services/ginecologia  — cambiada 2026-12-01
+- [x] https://www.clinicahispananslaporte.com/services/examen-heces  — cambiada 2026-12-01
 
 ## Tanda 94 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
 
