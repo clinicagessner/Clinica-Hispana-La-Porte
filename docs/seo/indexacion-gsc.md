@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 55 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 94 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)  📨 ENVIADA 11/12/2026
+## Tanda 94 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/services/sueros-vitaminados  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananslaporte.com/services/farmacia  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananslaporte.com/services/prueba-tuberculosis  — cambiada 2026-12-01
-- [ ] https://www.clinicahispananslaporte.com/services/prueba-embarazo  — cambiada 2026-12-02
-- [ ] https://www.clinicahispananslaporte.com/en/services/prueba-embarazo  — cambiada 2026-12-02
-- [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-04
-- [ ] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-12-09
-- [ ] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-12-10
-- [ ] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-10
-- [ ] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-10
+- [x] https://www.clinicahispananslaporte.com/services/sueros-vitaminados  — cambiada 2026-12-01
+- [x] https://www.clinicahispananslaporte.com/services/farmacia  — cambiada 2026-12-01
+- [x] https://www.clinicahispananslaporte.com/services/prueba-tuberculosis  — cambiada 2026-12-01
+- [x] https://www.clinicahispananslaporte.com/services/prueba-embarazo  — cambiada 2026-12-02
+- [x] https://www.clinicahispananslaporte.com/en/services/prueba-embarazo  — cambiada 2026-12-02
+- [x] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-04
+- [x] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-12-09
+- [x] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-12-10
+- [x] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-10
+- [x] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-10
 
 ## Tanda 104 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)
 
