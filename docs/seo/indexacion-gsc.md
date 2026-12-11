@@ -13,30 +13,21 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 55 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 94 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
+## Tanda 94 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)  📨 ENVIADA 11/12/2026
 
 - [ ] https://www.clinicahispananslaporte.com/services/sueros-vitaminados  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananslaporte.com/services/farmacia  — cambiada 2026-12-01
 - [ ] https://www.clinicahispananslaporte.com/services/prueba-tuberculosis  — cambiada 2026-12-01
-
-## Tanda 96 — cambios del 2026-12-02 (devueltas de la tanda de hoy por el post del blog semanal)
-
 - [ ] https://www.clinicahispananslaporte.com/services/prueba-embarazo  — cambiada 2026-12-02
 - [ ] https://www.clinicahispananslaporte.com/en/services/prueba-embarazo  — cambiada 2026-12-02
-
-## Tanda 98 — cambios del 2026-12-04 (devueltas por error de GSC el 03/12)
-
 - [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-04
-
-## Tanda 103 — cambios del 2026-12-09 (devueltas de la tanda de hoy por el post del blog semanal)
-
 - [ ] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-12-09
-
-## Tanda 104 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)
-
 - [ ] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-12-10
 - [ ] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-10
 - [ ] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-10
+
+## Tanda 104 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)
+
 - [ ] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-10
 
 ## Tanda 105 — cambios del 2026-12-11 (promo chequeos en familia)
