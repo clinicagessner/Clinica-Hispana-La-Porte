@@ -6,38 +6,12 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananslaporte.com/`, cuenta **clinicaporte@chnuevasalud.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-09; URL Inspection API, datos de hoy 2026-12-09):** 55 de 110 URLs del sitemap indexadas · 55 sin indexar (32 descubierta sin indexar · 19 desconocida · 4 rastreada sin indexar).
+**Estado (actualizado 2026-12-11; URL Inspection API, datos ANTIGUOS del 2026-10-02: antiguos (2026-10-02): --sin-fetch):** 9 de 112 URLs del sitemap indexadas · 103 sin indexar (66 sin datos · 26 descubierta sin indexar · 8 desconocida · 3 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 1 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 34 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-37 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
+55 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
-
-## Tanda 101 — cambios del 2026-12-09 (I-693 pausado en el héroe y la FAQ de la home y en el post de bienvenida)  📨 ENVIADA 09/12/2026  ✅ PEDIDA 09/12/2026
-
-- [x] https://www.clinicahispananslaporte.com/blog/neumonia-o-bronquitis-trabajo-aire-libre-la-porte  — cambiada 2026-12-09 (post nuevo del blog semanal)
-- [x] https://www.clinicahispananslaporte.com/en/blog/neumonia-o-bronquitis-trabajo-aire-libre-la-porte  — cambiada 2026-12-09 (post nuevo del blog semanal)
-- [x] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-09
-- [x] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-09
-- [x] https://www.clinicahispananslaporte.com/blog/bienvenidos-clinica-hispana-nueva-salud  — cambiada 2026-12-09
-- [x] https://www.clinicahispananslaporte.com/en/blog/bienvenidos-clinica-hispana-nueva-salud  — cambiada 2026-12-09
-- [x] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-12-09
-- [x] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-09
-- [x] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-09
-- [x] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-09
-
-## Tanda 91 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 10/12/2026  ✅ PEDIDA 10/12/2026
-
-- [x] https://www.clinicahispananslaporte.com/en/blog/calor-orina-oscura-trabajo-aire-libre-la-porte  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/blog/examen-dot-cdl-camioneros-laporte  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/en/blog/examen-dot-cdl-camioneros-laporte  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/en/blog/frentes-frios-alergia-resfriado-gripe-la-porte  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/blog/atencion-medica-sin-seguro-laporte  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-11-29
-- [x] https://www.clinicahispananslaporte.com/services  — cambiada 2026-12-01
-- [x] https://www.clinicahispananslaporte.com/services/ginecologia  — cambiada 2026-12-01
-- [x] https://www.clinicahispananslaporte.com/services/examen-heces  — cambiada 2026-12-01
 
 ## Tanda 94 — cambios del 2026-12-01 (robots bloquea /*?_rsc= y servicios casi sin rastrear: pedirlas por delante)
 
@@ -65,12 +39,59 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-10
 - [ ] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-10
 
-## Tanda 102
+## Tanda 105 — cambios del 2026-12-11 (promo chequeos en familia)
 
-- [ ] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-10-03 · rastreada 2026-06-09 · rastreada sin indexar · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/prueba-tuberculosis  — cambiada 2026-10-03 · desconocida · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-11
+- [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-11
+- [ ] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-12-11
+- [ ] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-12-11
+
+## Tanda 106
+
+- [ ] https://www.clinicahispananslaporte.com/en/blog/vitamina-b12-beneficios-inyecciones-laporte  — cambiada 2026-10-03 · sin datos de inspección · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/blog  — cambiada 2026-10-03 · desconocida · pedida 2026-10-05 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/blog/chequeo-sin-cita-hombres-que-trabajan-la-porte  — cambiada 2026-11-25 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/blog/control-diabetes-laporte-guia-pacientes  — cambiada 2026-10-03 · descubierta sin indexar · pedida 2026-10-06 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/blog/cortadas-trabajo-herramientas-puntos-tetano-la-porte  — cambiada 2026-11-11 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/blog/frentes-frios-alergia-resfriado-gripe-la-porte  — cambiada 2026-10-07 · sin datos de inspección · pedida 2026-10-13 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/blog/ginecologos-hispanos-laporte-hablan-espanol  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-10-25 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/blog/golpes-torceduras-deporte-ninos-cuando-revisar-la-porte  — cambiada 2026-11-04 · sin datos de inspección · pedida 2026-11-04 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/blog/higado-graso-ultrasonido-abdominal-la-porte  — cambiada 2026-11-22 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/blog/hombres-jovenes-presion-alta-trabajo-energeticas-la-porte  — cambiada 2026-10-28 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
+
+## Tanda 107
+
+- [ ] https://www.clinicahispananslaporte.com/blog/laboratorio-clinico-laporte-analisis-sangre  — cambiada 2026-10-03 · desconocida · pedida 2026-10-06 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/blog/salud-mujer-laporte-servicios-ginecologia  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-10-25 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/blog/sangrado-abundante-entre-reglas-cuando-consultar-la-porte  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/landing/comparacion-clinicas-laporte  — cambiada 2026-10-03 · descubierta sin indexar · pedida 2026-10-06 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/landing/comparacion-clinicas-laporte  — cambiada 2026-10-03 · sin datos de inspección · pedida 2026-10-20 · 9 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/blog/salud-hombre-laporte-chequeos-preventivos  — cambiada 2026-10-03 · sin datos de inspección · pedida 2026-10-20 · 1 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/services/ginecologia  — cambiada 2026-11-22 · sin datos de inspección · pedida 2026-11-24 · 1 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/blog  — cambiada 2026-10-03 · sin datos de inspección · pedida 2026-10-20 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/blog/atencion-medica-sin-seguro-laporte  — cambiada 2026-10-03 · sin datos de inspección · pedida 2026-10-20 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/blog/chequeo-sin-cita-hombres-que-trabajan-la-porte  — cambiada 2026-11-25 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
+
+## Tanda 108
+
+- [ ] https://www.clinicahispananslaporte.com/en/blog/control-diabetes-laporte-guia-pacientes  — cambiada 2026-10-03 · sin datos de inspección · pedida 2026-10-24 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/blog/cortadas-trabajo-herramientas-puntos-tetano-la-porte  — cambiada 2026-11-11 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/blog/ginecologos-hispanos-laporte-hablan-espanol  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-26 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/blog/golpes-torceduras-deporte-ninos-cuando-revisar-la-porte  — cambiada 2026-11-04 · sin datos de inspección · pedida 2026-11-04 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/blog/higado-graso-ultrasonido-abdominal-la-porte  — cambiada 2026-11-22 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/blog/hombres-jovenes-presion-alta-trabajo-energeticas-la-porte  — cambiada 2026-10-28 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/blog/laboratorio-clinico-laporte-analisis-sangre  — cambiada 2026-10-03 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/blog/salud-mujer-laporte-servicios-ginecologia  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-26 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/blog/sangrado-abundante-entre-reglas-cuando-consultar-la-porte  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/services  — cambiada 2026-10-03 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
+
+## Tanda 109
+
+- [ ] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-10-03 · sin datos de inspección · pedida 2026-11-08 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-11-05 · sin datos de inspección · pedida 2026-11-07 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/services/prueba-tuberculosis  — cambiada 2026-10-03 · sin datos de inspección · pedida 2026-11-08 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/services/sueros-vitaminados  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/walk-in  — cambiada 2026-10-03 · sin datos de inspección · pedida 2026-10-24 · 0 impr.
 
 ## Historial (tandas pedidas)
 
@@ -508,3 +529,29 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-11-29
 - [x] https://www.clinicahispananslaporte.com/en/services/unas-encarnadas  — cambiada 2026-11-29
 - [x] https://www.clinicahispananslaporte.com/blog/calor-orina-oscura-trabajo-aire-libre-la-porte  — cambiada 2026-11-29
+
+## Tanda 91 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 10/12/2026  ✅ PEDIDA 10/12/2026
+
+- [x] https://www.clinicahispananslaporte.com/en/blog/calor-orina-oscura-trabajo-aire-libre-la-porte  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/blog/examen-dot-cdl-camioneros-laporte  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/blog/examen-dot-cdl-camioneros-laporte  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/blog/frentes-frios-alergia-resfriado-gripe-la-porte  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/blog/atencion-medica-sin-seguro-laporte  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-11-29
+- [x] https://www.clinicahispananslaporte.com/services  — cambiada 2026-12-01
+- [x] https://www.clinicahispananslaporte.com/services/ginecologia  — cambiada 2026-12-01
+- [x] https://www.clinicahispananslaporte.com/services/examen-heces  — cambiada 2026-12-01
+
+## Tanda 101 — cambios del 2026-12-09 (I-693 pausado en el héroe y la FAQ de la home y en el post de bienvenida)  📨 ENVIADA 09/12/2026  ✅ PEDIDA 09/12/2026
+
+- [x] https://www.clinicahispananslaporte.com/blog/neumonia-o-bronquitis-trabajo-aire-libre-la-porte  — cambiada 2026-12-09 (post nuevo del blog semanal)
+- [x] https://www.clinicahispananslaporte.com/en/blog/neumonia-o-bronquitis-trabajo-aire-libre-la-porte  — cambiada 2026-12-09 (post nuevo del blog semanal)
+- [x] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-09
+- [x] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-09
+- [x] https://www.clinicahispananslaporte.com/blog/bienvenidos-clinica-hispana-nueva-salud  — cambiada 2026-12-09
+- [x] https://www.clinicahispananslaporte.com/en/blog/bienvenidos-clinica-hispana-nueva-salud  — cambiada 2026-12-09
+- [x] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-12-09
+- [x] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-09
+- [x] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-09
+- [x] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-09
