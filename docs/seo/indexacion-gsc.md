@@ -13,17 +13,17 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 52 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 104 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)  📨 ENVIADA 12/12/2026
+## Tanda 104 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-10
-- [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-11
-- [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-11
-- [ ] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-12-11
-- [ ] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-12-11
-- [ ] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-10-03 · rastreada 2026-06-09 · rastreada sin indexar · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/prueba-tuberculosis  — cambiada 2026-10-03 · desconocida · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-03 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-10
+- [x] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-11
+- [x] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-11
+- [x] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-10-03 · rastreada 2026-06-09 · rastreada sin indexar · pedida 2026-11-08 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/prueba-tuberculosis  — cambiada 2026-10-03 · desconocida · pedida 2026-11-08 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-03 · 0 impr.
 
 ## Historial (tandas pedidas)
 
