@@ -6,24 +6,16 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananslaporte.com/`, cuenta **clinicaporte@chnuevasalud.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-12; URL Inspection API, datos ANTIGUOS del 2026-12-09: antiguos (2026-12-09): --sin-fetch):** 55 de 112 URLs del sitemap indexadas · 57 sin indexar (32 descubierta sin indexar · 19 desconocida · 4 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-13; URL Inspection API, datos ANTIGUOS del 2026-12-09: antiguos (2026-12-09): --sin-fetch):** 55 de 112 URLs del sitemap indexadas · 57 sin indexar (32 descubierta sin indexar · 19 desconocida · 4 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-52 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
+56 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-14).
 <!-- /tandas:auto -->
 
-## Tanda 104 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
+## Tanda 105  📨 ENVIADA 13/12/2026
 
-- [x] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-10
-- [x] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-11
-- [x] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-11
-- [x] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-12-11
-- [x] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-12-11
-- [x] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-10-03 · rastreada 2026-06-09 · rastreada sin indexar · pedida 2026-11-08 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/prueba-tuberculosis  — cambiada 2026-10-03 · desconocida · pedida 2026-11-08 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/services/examenes-inmigracion  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-29 · 0 impr.
 
 ## Historial (tandas pedidas)
 
@@ -500,3 +492,15 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-09
 - [x] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-09
 - [x] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-09
+
+## Tanda 104 — cambios del 2026-12-10 (devueltas por error de GSC el 09/12)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
+
+- [x] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-10
+- [x] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-11
+- [x] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-11
+- [x] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-10-03 · rastreada 2026-06-09 · rastreada sin indexar · pedida 2026-11-08 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/prueba-tuberculosis  — cambiada 2026-10-03 · desconocida · pedida 2026-11-08 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-03 · 0 impr.
