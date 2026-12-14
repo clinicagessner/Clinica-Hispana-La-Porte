@@ -13,17 +13,17 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 46 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 105  📨 ENVIADA 14/12/2026
+## Tanda 105  📨 ENVIADA 14/12/2026  ✅ PEDIDA 14/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/en/services/examenes-inmigracion  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-29 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/alergias  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/anticonceptivos  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/cirugias-menores  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/condiciones-cronicas  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/curacion-heridas  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/drenaje-abscesos  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/electrocardiograma  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/examenes-inmigracion  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-29 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/alergias  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/anticonceptivos  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/cirugias-menores  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/condiciones-cronicas  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/curacion-heridas  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/drenaje-abscesos  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/electrocardiograma  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
 
 ## Historial (tandas pedidas)
 
