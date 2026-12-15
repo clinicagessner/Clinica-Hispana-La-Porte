@@ -6,24 +6,13 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananslaporte.com/`, cuenta **clinicaporte@chnuevasalud.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-14; URL Inspection API, datos de hoy 2026-12-14):** 57 de 112 URLs del sitemap indexadas · 55 sin indexar (28 desconocida · 25 descubierta sin indexar · 2 rastreada sin indexar).
+**Estado (actualizado 2026-12-15; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 57 de 112 URLs del sitemap indexadas · 55 sin indexar (28 desconocida · 25 descubierta sin indexar · 2 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-46 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+55 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+Nada pendiente: todas las URLs están indexadas y Google ya rastreó los cambios.
 <!-- /tandas:auto -->
-
-## Tanda 105  📨 ENVIADA 14/12/2026  ✅ PEDIDA 14/12/2026
-
-- [x] https://www.clinicahispananslaporte.com/en/services/examenes-inmigracion  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-29 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/alergias  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/anticonceptivos  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/cirugias-menores  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/condiciones-cronicas  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/curacion-heridas  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/drenaje-abscesos  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/electrocardiograma  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
 
 ## Historial (tandas pedidas)
 
@@ -512,3 +501,15 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-11-05 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
 - [x] https://www.clinicahispananslaporte.com/en/services/prueba-tuberculosis  — cambiada 2026-10-03 · desconocida · pedida 2026-11-08 · 0 impr.
 - [x] https://www.clinicahispananslaporte.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-03 · 0 impr.
+
+## Tanda 105  📨 ENVIADA 14/12/2026  ✅ PEDIDA 14/12/2026
+
+- [x] https://www.clinicahispananslaporte.com/en/services/examenes-inmigracion  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-29 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/alergias  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/anticonceptivos  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/cirugias-menores  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/condiciones-cronicas  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/curacion-heridas  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/drenaje-abscesos  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/electrocardiograma  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
