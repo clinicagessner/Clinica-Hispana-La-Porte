@@ -16,10 +16,10 @@ Nada pendiente: todas las URLs están indexadas y Google ya rastreó los cambios
 
 ## Historial (tandas pedidas)
 
-## Tanda 106 — cambios del 2026-12-16 (post del blog semanal)  📨 ENVIADA 16/12/2026
+## Tanda 106 — cambios del 2026-12-16 (post del blog semanal)  📨 ENVIADA 16/12/2026  ✅ PEDIDA 16/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/blog/dolor-de-cabeza-tension-o-alarma-trabajo-la-porte  — cambiada 2026-12-16
-- [ ] https://www.clinicahispananslaporte.com/en/blog/dolor-de-cabeza-tension-o-alarma-trabajo-la-porte  — cambiada 2026-12-16
+- [x] https://www.clinicahispananslaporte.com/blog/dolor-de-cabeza-tension-o-alarma-trabajo-la-porte  — cambiada 2026-12-16
+- [x] https://www.clinicahispananslaporte.com/en/blog/dolor-de-cabeza-tension-o-alarma-trabajo-la-porte  — cambiada 2026-12-16
 
 ## Tanda 1  ✅ PEDIDA 05/10/2026
 
