@@ -85,6 +85,7 @@ export const SOCIAL_LINKS = {
   nextdoor: "https://nextdoor.com/pages/clinica-hispana-nueva-salud-la-porte-la-porte-tx/",
   yelp: "https://www.yelp.com/biz/clinica-hispana-nueva-salud-la-porte",
   pinterest: "https://www.pinterest.com/clinicahispananslaporte/",
+  linkedin: "https://www.linkedin.com/company/clinica-hispana-nueva-salud-la-porte/",
 } as const;
 
 // Fallback de build para rating/reseñas. La data en vivo la trae
