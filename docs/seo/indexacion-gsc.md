@@ -14,6 +14,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 Nada pendiente: todas las URLs están indexadas y Google ya rastreó los cambios.
 <!-- /tandas:auto -->
 
+## Tanda 107 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)
+
+- [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-16
+- [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-16
+
 ## Historial (tandas pedidas)
 
 ## Tanda 106 — cambios del 2026-12-16 (post del blog semanal)  📨 ENVIADA 16/12/2026  ✅ PEDIDA 16/12/2026
