@@ -6,25 +6,25 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananslaporte.com/`, cuenta **clinicaporte@chnuevasalud.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-16; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 57 de 112 URLs del sitemap indexadas · 55 sin indexar (28 desconocida · 25 descubierta sin indexar · 2 rastreada sin indexar).
+**Estado (actualizado 2026-12-17; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 57 de 114 URLs del sitemap indexadas · 57 sin indexar (28 desconocida · 25 descubierta sin indexar · 2 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 6 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-55 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
-Nada pendiente: todas las URLs están indexadas y Google ya rastreó los cambios.
+51 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
 <!-- /tandas:auto -->
 
-## Tanda 107 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)
+## Tanda 107 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 17/12/2026
 
 - [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-16
 - [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-16
+- [ ] https://www.clinicahispananslaporte.com/services/alergias  — cambiada 2026-11-29 · desconocida · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/services/condiciones-cronicas  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/services/enfermedades-respiratorias  — cambiada 2026-11-29 · desconocida · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/services/examen-fisico-escolar  — cambiada 2026-11-29 · desconocida · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/services/examen-fisico-escolar  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/services/tiroides  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
 
 ## Historial (tandas pedidas)
-
-## Tanda 106 — cambios del 2026-12-16 (post del blog semanal)  📨 ENVIADA 16/12/2026  ✅ PEDIDA 16/12/2026
-
-- [x] https://www.clinicahispananslaporte.com/blog/dolor-de-cabeza-tension-o-alarma-trabajo-la-porte  — cambiada 2026-12-16
-- [x] https://www.clinicahispananslaporte.com/en/blog/dolor-de-cabeza-tension-o-alarma-trabajo-la-porte  — cambiada 2026-12-16
 
 ## Tanda 1  ✅ PEDIDA 05/10/2026
 
@@ -523,3 +523,8 @@ Nada pendiente: todas las URLs están indexadas y Google ya rastreó los cambios
 - [x] https://www.clinicahispananslaporte.com/en/services/drenaje-abscesos  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
 - [x] https://www.clinicahispananslaporte.com/en/services/electrocardiograma  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-11-30 · 0 impr.
 - [x] https://www.clinicahispananslaporte.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-29 · desconocida · pedida 2026-11-30 · 0 impr.
+
+## Tanda 106 — cambios del 2026-12-16 (post del blog semanal)  📨 ENVIADA 16/12/2026  ✅ PEDIDA 16/12/2026
+
+- [x] https://www.clinicahispananslaporte.com/blog/dolor-de-cabeza-tension-o-alarma-trabajo-la-porte  — cambiada 2026-12-16
+- [x] https://www.clinicahispananslaporte.com/en/blog/dolor-de-cabeza-tension-o-alarma-trabajo-la-porte  — cambiada 2026-12-16
