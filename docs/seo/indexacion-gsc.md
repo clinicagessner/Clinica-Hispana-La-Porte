@@ -6,29 +6,24 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananslaporte.com/`, cuenta **clinicaporte@chnuevasalud.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-18; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 57 de 114 URLs del sitemap indexadas · 57 sin indexar (28 desconocida · 25 descubierta sin indexar · 2 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-19; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 57 de 114 URLs del sitemap indexadas · 57 sin indexar (28 desconocida · 25 descubierta sin indexar · 2 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 9 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 7 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 42 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-20).
 <!-- /tandas:auto -->
 
-## Tanda 107 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 18/12/2026
+## Tanda 107 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 19/12/2026
 
 - [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-16
 - [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-16
-- [ ] https://www.clinicahispananslaporte.com/services/anticonceptivos  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/extraccion-implantes  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/infecciones-urinarias  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/prueba-strep  — cambiada 2026-11-29 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/salud-hombre  — cambiada 2026-11-29 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/examenes-sangre  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/extraccion-implantes  — cambiada 2026-11-29 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/infecciones-urinarias  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-
-## Tanda 108
-
+- [ ] https://www.clinicahispananslaporte.com/services/alergias  — cambiada 2026-11-29 · desconocida · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/services/condiciones-cronicas  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/services/enfermedades-respiratorias  — cambiada 2026-11-29 · desconocida · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/services/examen-fisico-escolar  — cambiada 2026-11-29 · desconocida · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/services/examen-fisico-escolar  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/salud-hombre  — cambiada 2026-11-29 · desconocida · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/services/tiroides  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
 
 ## Historial (tandas pedidas)
 
