@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 31 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-22).
 <!-- /tandas:auto -->
 
-## Tanda 107 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 21/12/2026
+## Tanda 107 — cambios del 2026-12-16 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 21/12/2026  ✅ PEDIDA 21/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-16
-- [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-16
-- [ ] https://www.clinicahispananslaporte.com/services/alergias  — cambiada 2026-11-29 · desconocida · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/condiciones-cronicas  — cambiada 2026-11-29 · desconocida · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/enfermedades-respiratorias  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/examen-fisico-escolar  — cambiada 2026-11-29 · desconocida · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/salud-hombre  — cambiada 2026-11-29 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/ultrasonido  — cambiada 2026-11-29 · desconocida · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-29 · desconocida · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/examen-dot  — cambiada 2026-11-29 · rastreada 2026-07-29 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-16
+- [x] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-16
+- [x] https://www.clinicahispananslaporte.com/services/alergias  — cambiada 2026-11-29 · desconocida · pedida 2026-12-03 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/condiciones-cronicas  — cambiada 2026-11-29 · desconocida · pedida 2026-12-03 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/enfermedades-respiratorias  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/examen-fisico-escolar  — cambiada 2026-11-29 · desconocida · pedida 2026-12-03 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/salud-hombre  — cambiada 2026-11-29 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/ultrasonido  — cambiada 2026-11-29 · desconocida · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-29 · desconocida · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/examen-dot  — cambiada 2026-11-29 · rastreada 2026-07-29 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
 
 ## Tanda 108
 
