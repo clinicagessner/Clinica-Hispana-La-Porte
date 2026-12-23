@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananslaporte.com/`, cuenta **clinicaporte@chnuevasalud.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-22; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 59 de 114 URLs del sitemap indexadas · 55 sin indexar (30 descubierta sin indexar · 23 desconocida · 2 rastreada sin indexar).
+**Estado (actualizado 2026-12-23; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 59 de 114 URLs del sitemap indexadas · 55 sin indexar (30 descubierta sin indexar · 23 desconocida · 2 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 20 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 10 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 35 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
 <!-- /tandas:auto -->
 
-## Tanda 108  📨 ENVIADA 22/12/2026
+## Tanda 108  📨 ENVIADA 23/12/2026
 
 - [ ] https://www.clinicahispananslaporte.com/services/anticonceptivos  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/services/cirugias-menores  — cambiada 2026-11-29 · desconocida · pedida 2026-12-08 · 0 impr.
