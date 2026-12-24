@@ -18,6 +18,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/services/prueba-strep  — cambiada 2026-12-23
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-fisico-escolar  — cambiada 2026-12-23
 
+## Tanda 113 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+
+- [ ] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-25
+
 ## Tanda 111
 
 - [ ] https://www.clinicahispananslaporte.com/services  — cambiada 2026-10-03 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
