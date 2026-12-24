@@ -124,5 +124,11 @@
  },
  "en|services|farmacia": {
   "t": "Pharmacy | Nueva Salud La Porte"
+ },
+ "es|pagina|services": {
+  "d": "Atención profesional en español, con precios accesibles y sin cita previa. Nueva Salud La Porte."
+ },
+ "en|pagina|services": {
+  "d": "Professional care in Spanish, with affordable pricing and walk-ins welcome. Nueva Salud La Porte."
  }
 }
