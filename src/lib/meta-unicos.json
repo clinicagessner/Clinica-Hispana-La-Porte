@@ -1,0 +1,128 @@
+{
+ "es|services|condiciones-cronicas": {
+  "t": "Control de Diabetes, Hipertensión y Colesterol | La Porte"
+ },
+ "en|services|condiciones-cronicas": {
+  "t": "Diabetes, Hypertension & Cholesterol Care | Nueva Salud La Porte"
+ },
+ "es|services|alergias": {
+  "t": "Exámenes y Tratamiento de Alergias | Nueva Salud La Porte"
+ },
+ "en|services|alergias": {
+  "t": "Allergy Testing & Treatment | Nueva Salud La Porte"
+ },
+ "es|services|enfermedades-respiratorias": {
+  "t": "Pruebas de Flu y COVID y Enfermedades Respiratorias | La Porte"
+ },
+ "en|services|enfermedades-respiratorias": {
+  "t": "Flu & COVID Testing and Respiratory Illness Care | La Porte"
+ },
+ "es|services|prueba-embarazo": {
+  "t": "Examen y Diagnóstico de Embarazo | Nueva Salud La Porte"
+ },
+ "en|services|prueba-embarazo": {
+  "t": "Pregnancy Testing & Confirmation | Nueva Salud La Porte"
+ },
+ "es|services|anticonceptivos": {
+  "t": "Tratamientos Anticonceptivos | Nueva Salud La Porte"
+ },
+ "en|services|anticonceptivos": {
+  "t": "Contraceptive Methods | Nueva Salud La Porte"
+ },
+ "es|services|extraccion-implantes": {
+  "t": "Extracción de Implantes Subdérmicos | Nueva Salud La Porte"
+ },
+ "en|services|extraccion-implantes": {
+  "t": "Subdermal Implant Removal | Nueva Salud La Porte"
+ },
+ "es|services|infecciones-urinarias": {
+  "t": "Examen de Orina y Tratamiento de Infecciones Urinarias | La Porte"
+ },
+ "en|services|infecciones-urinarias": {
+  "t": "Urinalysis & Urinary Infection Treatment | Nueva Salud La Porte"
+ },
+ "es|services|examen-heces": {
+  "t": "Exámenes de Heces Fecales | Nueva Salud La Porte"
+ },
+ "en|services|examen-heces": {
+  "t": "Stool Tests | Nueva Salud La Porte"
+ },
+ "es|services|prueba-strep": {
+  "t": "Prueba de Estreptococo (Strep Test) | Nueva Salud La Porte"
+ },
+ "en|services|prueba-strep": {
+  "t": "Strep Test | Nueva Salud La Porte"
+ },
+ "es|services|prueba-tuberculosis": {
+  "t": "Examen de Tuberculosis (TB) | Nueva Salud La Porte"
+ },
+ "en|services|prueba-tuberculosis": {
+  "t": "Tuberculosis (TB) Test | Nueva Salud La Porte"
+ },
+ "es|services|examen-alcohol-drogas": {
+  "t": "Exámenes de Alcohol y Drogas | Nueva Salud La Porte"
+ },
+ "en|services|examen-alcohol-drogas": {
+  "t": "Alcohol & Drug Testing | Nueva Salud La Porte"
+ },
+ "es|services|electrocardiograma": {
+  "t": "Electrocardiograma (EKG) | Nueva Salud La Porte"
+ },
+ "en|services|electrocardiograma": {
+  "t": "Electrocardiogram (EKG) | Nueva Salud La Porte"
+ },
+ "es|services|examen-dot": {
+  "t": "Examen Físico DOT - Licencia CDL | Nueva Salud La Porte"
+ },
+ "en|services|examen-dot": {
+  "t": "DOT Physical Exam - CDL License | Nueva Salud La Porte"
+ },
+ "es|services|examenes-inmigracion": {
+  "t": "Examen Médico de Inmigración I-693 | Nueva Salud La Porte"
+ },
+ "en|services|examenes-inmigracion": {
+  "t": "Immigration Medical Exam I-693 | Nueva Salud La Porte"
+ },
+ "es|services|vacunas": {
+  "t": "Vacunas contra la Influenza y Toxoide Tetánico | La Porte"
+ },
+ "en|services|vacunas": {
+  "t": "Flu and Tetanus (Tdap) Vaccines | Nueva Salud La Porte"
+ },
+ "es|services|suturas-heridas": {
+  "t": "Suturas de Heridas | Nueva Salud La Porte"
+ },
+ "en|services|suturas-heridas": {
+  "t": "Wound Suturing | Nueva Salud La Porte"
+ },
+ "es|services|curacion-heridas": {
+  "t": "Cura y Curación de Heridas | Nueva Salud La Porte"
+ },
+ "en|services|curacion-heridas": {
+  "t": "Wound Care | Nueva Salud La Porte"
+ },
+ "es|services|cirugias-menores": {
+  "t": "Cirugías Menores | Nueva Salud La Porte"
+ },
+ "en|services|cirugias-menores": {
+  "t": "Minor Surgery | Nueva Salud La Porte"
+ },
+ "es|services|drenaje-abscesos": {
+  "t": "Drenaje de Abscesos | Nueva Salud La Porte"
+ },
+ "en|services|drenaje-abscesos": {
+  "t": "Abscess Drainage | Nueva Salud La Porte"
+ },
+ "es|services|unas-encarnadas": {
+  "t": "Extracción de Uñas Encarnadas | Nueva Salud La Porte"
+ },
+ "en|services|unas-encarnadas": {
+  "t": "Ingrown Toenail Removal | Nueva Salud La Porte"
+ },
+ "es|services|farmacia": {
+  "t": "Farmacia | Nueva Salud La Porte"
+ },
+ "en|services|farmacia": {
+  "t": "Pharmacy | Nueva Salud La Porte"
+ }
+}
