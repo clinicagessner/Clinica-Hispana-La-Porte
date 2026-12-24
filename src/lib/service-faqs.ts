@@ -234,9 +234,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Puedo salir con la inyección anticonceptiva puesta el mismo día de la consulta?",
-      answer: "Sí, la inyección anticonceptiva se aplica en el consultorio de La Porte. Antes revisamos tu presión y, si hace falta, una prueba de embarazo. La consulta inicial es gratis; los exámenes y el tratamiento se pagan aparte.",
+      answer: "Sí. En la clínica de Spencer Hwy, en La Porte, te ponemos la inyección ahí mismo, después de tomarte la presión y, cuando hace falta, de una prueba de embarazo. La primera consulta no se cobra; solo pagas los exámenes y el método.",
       questionEn: "Can I leave with the birth control shot on the day of my visit?",
-      answerEn: "Yes, the birth control shot is given in the La Porte exam room. First we check your blood pressure and, when needed, a pregnancy test. The initial consultation is free; tests and treatment are paid separately.",
+      answerEn: "Yes. At our Spencer Hwy clinic in La Porte we give you the shot right there, after taking your blood pressure and, when needed, a pregnancy test. The first visit is free; you only pay for tests and the method itself.",
     },
   ],
   "prueba-embarazo": [
