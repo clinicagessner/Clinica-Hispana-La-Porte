@@ -25,11 +25,15 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-25
 
+## Tanda 114 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
+
+- [ ] https://www.clinicahispananslaporte.com/services/ginecologia  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/en/services/ginecologia  — cambiada 2026-12-25
+
 ## Tanda 111
 
 - [ ] https://www.clinicahispananslaporte.com/services  — cambiada 2026-10-03 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/services/examen-heces  — cambiada 2026-10-03 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/ginecologia  — cambiada 2026-11-22 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/examenes-sangre  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/extraccion-implantes  — cambiada 2026-11-29 · desconocida · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/infecciones-urinarias  — cambiada 2026-11-29 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
