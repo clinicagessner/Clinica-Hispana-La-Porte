@@ -34,7 +34,7 @@ const CONTENT: Record<Locale, PromotionsLandingContent> = {
     eyebrow: "Promociones del mes",
     title: "Promociones de nuestra clínica hispana",
     subtitle:
-      "Ofertas en exámenes y servicios de salud, con atención 100% en español, sin cita previa y sin necesidad de seguro en La Porte, TX. Llámanos para confirmar disponibilidad.",
+      "En La Porte, TX, estas ofertas reúnen exámenes y servicios de salud a menor precio. Atendemos 100% en español, sin cita previa y sin seguro. Confirma la disponibilidad por teléfono.",
     limitedTime: "Oferta por tiempo limitado",
     priceLabel: "Por solo",
     includesLabel: "Incluye",
@@ -48,22 +48,22 @@ const CONTENT: Record<Locale, PromotionsLandingContent> = {
       {
         question: "¿Hasta cuándo son válidas las promociones?",
         answer:
-          "Son por tiempo limitado. Llámanos para confirmar la promoción vigente y disponibilidad antes de tu visita.",
+          "Por tiempo limitado. Como van cambiando, lo mejor es una llamada antes de tu visita para saber qué promoción está vigente y si queda disponibilidad.",
       },
       {
         question: "¿Necesito cita o seguro para aprovecharlas?",
         answer:
-          "No. Atendemos sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM y sin necesidad de seguro.",
+          "No hace falta. La atención es sin cita, de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, y no pedimos seguro.",
       },
       {
         question: "¿Cómo reservo una promoción?",
         answer:
-          "Llámanos, escríbenos por el formulario o visítanos sin cita. Te atendemos 100% en español.",
+          "Escríbenos por el formulario, llámanos o pasa por la clínica de Spencer Hwy sin cita. Toda la atención es 100% en español.",
       },
     ],
     finalTitle: "Aprovecha la promoción. Tu salud no espera.",
     finalBody:
-      "Llámanos o déjanos tus datos y te atendemos hoy mismo, en español.",
+      "Déjanos tu nombre y teléfono, o llámanos, y te recibimos hoy mismo con atención en español.",
   },
   en: {
     metaTitle:
@@ -74,7 +74,7 @@ const CONTENT: Record<Locale, PromotionsLandingContent> = {
     eyebrow: "This month's offers",
     title: "Promotions at our Hispanic clinic",
     subtitle:
-      "Offers on exams and health services, with care 100% in Spanish, walk-ins welcome and no insurance needed in La Porte, TX. Call us to confirm availability.",
+      "In La Porte, TX, these offers bring together exams and health services at a lower price. Care is 100% in Spanish, walk-ins welcome and no insurance needed. Confirm availability by phone.",
     limitedTime: "Limited-time offer",
     priceLabel: "For only",
     includesLabel: "Includes",
@@ -88,22 +88,22 @@ const CONTENT: Record<Locale, PromotionsLandingContent> = {
       {
         question: "How long are the promotions valid?",
         answer:
-          "They are for a limited time. Call us to confirm the current promotion and availability before your visit.",
+          "For a limited time. Since they change, a call before your visit is the best way to know which promotion is running and whether spots remain.",
       },
       {
         question: "Do I need an appointment or insurance to use them?",
         answer:
-          "No. We welcome walk-ins Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM and no insurance is needed.",
+          "Not needed. We see walk-ins Monday to Saturday 9 AM to 9 PM and Sunday 9 AM to 7 PM, and we do not ask for insurance.",
       },
       {
         question: "How do I book a promotion?",
         answer:
-          "Call us, message us through the form or visit us without an appointment. We care for you 100% in Spanish.",
+          "Write to us through the form, call us or stop by the Spencer Hwy clinic without an appointment. All care is 100% in Spanish.",
       },
     ],
     finalTitle: "Take advantage of the offer. Your health can't wait.",
     finalBody:
-      "Call us or leave your details and we'll see you today, in Spanish.",
+      "Leave us your name and phone number, or call, and we will see you today with care in Spanish.",
   },
 };
 
