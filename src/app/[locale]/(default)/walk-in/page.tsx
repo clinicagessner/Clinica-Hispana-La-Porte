@@ -20,90 +20,132 @@ import type { Locale } from "@/types";
 
 // COPY local bilingüe (sin message keys), propio de esta landing.
 const COPY = {
-  es: {
-    metaTitle: "Clínica Sin Cita en La Porte, TX | Abierto 7 Días",
-    metaDescription:
-      "Atención médica sin cita en La Porte, TX, en español y sin seguro. Lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM.",
-    eyebrow: "Atención sin cita previa",
-    title: "Clínica hispana sin cita: te atendemos hoy, en español",
-    subtitle:
-      "No necesitas agendar. Llega a Clínica Hispana Nueva Salud La Porte cuando lo necesites: te recibimos con precios accesibles y sin necesidad de seguro, de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM.",
-    call: "Llamar ahora",
-    directions: "Cómo llegar",
-    benefitsTitle: "Por qué venir sin cita",
-    benefits: [
-      { title: "Sin cita previa", body: "Llega cuando puedas; te atendemos el mismo día." },
-      { title: "Sin seguro necesario", body: "Precios accesibles y transparentes para todos." },
-      { title: "100% en español", body: "Un equipo que te escucha y te explica en tu idioma." },
-      { title: "Todos los días", body: "Lunes a sábado de 9 AM a 9 PM; domingo de 9 AM a 7 PM." },
-    ],
-    stepsTitle: "Cómo funciona",
-    steps: [
-      { n: "1", title: "Llega o llama", body: "Ven directamente o llámanos para avisar que vas en camino." },
-      { n: "2", title: "Te evaluamos", body: "Nuestro equipo médico te atiende en español el mismo día." },
-      { n: "3", title: "Recibes tu plan", body: "Diagnóstico, tratamiento y los siguientes pasos, claros." },
-    ],
-    faqTitle: "Preguntas frecuentes",
-    faqs: [
+  "es": {
+    "metaTitle": "Clínica Sin Cita en La Porte, TX | Abierto 7 Días",
+    "metaDescription": "Atención médica sin cita en La Porte, TX, en español y sin seguro. Lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM.",
+    "eyebrow": "La Porte · consulta al momento",
+    "title": "En La Porte te atendemos el día que llegues",
+    "subtitle": "Para los vecinos de La Porte, Deer Park y Shoreacres: Clínica Hispana Nueva Salud La Porte da consulta sin reservación, de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM. No necesitas seguro.",
+    "call": "Llamar ahora",
+    "directions": "Cómo llegar",
+    "benefitsTitle": "Por qué nos eligen los vecinos",
+    "benefits": [
       {
-        question: "¿De verdad no necesito cita?",
-        answer: "Correcto. Puedes llegar sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM.",
+        "title": "Sin reservar",
+        "body": "Decides venir y vienes."
       },
       {
-        question: "¿Atienden si no tengo seguro?",
-        answer: "Sí. No necesitas seguro médico; manejamos precios accesibles.",
+        "title": "Tarifas claras",
+        "body": "Sin sorpresas en la cuenta."
       },
       {
-        question: "¿Qué servicios puedo recibir sin cita?",
-        answer:
-          "Consultas de medicina familiar, laboratorio y análisis de sangre, exámenes físicos (escolares, deportivos, para el trabajo y DOT), pruebas de drogas, vacunas, tratamiento de infecciones y más.",
+        "title": "Equipo bilingüe",
+        "body": "Español o inglés, como prefieras."
       },
+      {
+        "title": "Fines de semana incluidos",
+        "body": "Lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM."
+      }
     ],
-    finalTitle: "Estamos abiertos. Ven cuando nos necesites.",
-    finalBody: "9606 Spencer Hwy Ste D, La Porte, TX 77571",
+    "stepsTitle": "El recorrido de tu visita",
+    "steps": [
+      {
+        "n": "1",
+        "title": "Aviso en recepción",
+        "body": "Nos dices por qué vienes."
+      },
+      {
+        "n": "2",
+        "title": "Valoración médica",
+        "body": "Te examinan y, si conviene, se toman muestras ahí mismo."
+      },
+      {
+        "n": "3",
+        "title": "Indicaciones",
+        "body": "Te explicamos el tratamiento y resolvemos preguntas."
+      }
+    ],
+    "faqTitle": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "question": "¿Necesito reservar con anticipación?",
+        "answer": "No. Atendemos al momento, de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM."
+      },
+      {
+        "question": "¿Puedo ir aunque no tenga seguro?",
+        "answer": "Sí, sin problema."
+      },
+      {
+        "question": "¿Qué servicios dan el mismo día?",
+        "answer": "Medicina general, laboratorio, exámenes físicos, tratamiento de infecciones y atención de heridas menores."
+      }
+    ],
+    "finalTitle": "Cerca de casa, en Spencer Hwy.",
+    "finalBody": "9606 Spencer Hwy Ste D, La Porte, TX 77571"
   },
-  en: {
-    metaTitle: "Walk-In Clinic in La Porte, TX | Open 7 Days",
-    metaDescription:
-      "Walk-in medical care in La Porte, in Spanish, with affordable pricing, no insurance required. Mon–Sat 9 AM to 9 PM; Sunday 9 AM to 7 PM.",
-    eyebrow: "Walk-ins welcome",
-    title: "Hispanic walk-in clinic: we see you today, in Spanish",
-    subtitle:
-      "No need to schedule. Come to Clínica Hispana Nueva Salud La Porte whenever you need: we see you with affordable pricing and no insurance required, Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM.",
-    call: "Call now",
-    directions: "Get directions",
-    benefitsTitle: "Why walk in",
-    benefits: [
-      { title: "No appointment", body: "Come when you can; we see you the same day." },
-      { title: "No insurance needed", body: "Affordable, transparent pricing for everyone." },
-      { title: "100% in Spanish", body: "A team that listens and explains in your language." },
-      { title: "Every day", body: "Mon–Sat 9 AM to 9 PM; Sunday 9 AM to 7 PM." },
-    ],
-    stepsTitle: "How it works",
-    steps: [
-      { n: "1", title: "Walk in or call", body: "Come directly or call to let us know you're on the way." },
-      { n: "2", title: "We evaluate you", body: "Our medical team sees you in Spanish the same day." },
-      { n: "3", title: "Get your plan", body: "Clear diagnosis, treatment and next steps." },
-    ],
-    faqTitle: "Frequently asked questions",
-    faqs: [
+  "en": {
+    "metaTitle": "Walk-In Clinic in La Porte, TX | Open 7 Days",
+    "metaDescription": "Walk-in medical care in La Porte, in Spanish, with affordable pricing, no insurance required. Mon–Sat 9 AM to 9 PM; Sunday 9 AM to 7 PM.",
+    "eyebrow": "La Porte · care on the spot",
+    "title": "In La Porte we see you the day you come",
+    "subtitle": "For neighbors in La Porte, Deer Park and Shoreacres: Clínica Hispana Nueva Salud La Porte offers visits without reservation, Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM. Insurance isn't required.",
+    "call": "Call now",
+    "directions": "Get directions",
+    "benefitsTitle": "Why neighbors choose us",
+    "benefits": [
       {
-        question: "Do I really not need an appointment?",
-        answer: "Correct. You can walk in Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM.",
+        "title": "No reservation",
+        "body": "You decide to come and you come."
       },
       {
-        question: "Do you see patients without insurance?",
-        answer: "Yes. You don't need insurance; we offer affordable pricing.",
+        "title": "Clear rates",
+        "body": "No surprises on the bill."
       },
       {
-        question: "Which services can I get as a walk-in?",
-        answer:
-          "Family medicine visits, lab and blood work, physical exams (school, sports, work and DOT), drug testing, vaccines, infection treatment and more.",
+        "title": "Bilingual team",
+        "body": "Spanish or English, as you prefer."
       },
+      {
+        "title": "Weekends included",
+        "body": "Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM."
+      }
     ],
-    finalTitle: "We're open. Come whenever you need us.",
-    finalBody: "9606 Spencer Hwy Ste D, La Porte, TX 77571",
-  },
+    "stepsTitle": "The path of your visit",
+    "steps": [
+      {
+        "n": "1",
+        "title": "Notice at the desk",
+        "body": "You tell us why you're here."
+      },
+      {
+        "n": "2",
+        "title": "Medical assessment",
+        "body": "You're examined and, when useful, samples are taken right there."
+      },
+      {
+        "n": "3",
+        "title": "Instructions",
+        "body": "We explain the treatment and answer questions."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faqs": [
+      {
+        "question": "Do I need to reserve in advance?",
+        "answer": "No. We see people on the spot, Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM."
+      },
+      {
+        "question": "May I come even without insurance?",
+        "answer": "Yes, no problem."
+      },
+      {
+        "question": "Which services are same-day?",
+        "answer": "General medicine, lab work, physical exams, infection treatment and minor wound care."
+      }
+    ],
+    "finalTitle": "Close to home, on Spencer Hwy.",
+    "finalBody": "9606 Spencer Hwy Ste D, La Porte, TX 77571"
+  }
 } as const;
 
 const BENEFIT_ICONS = [DoorOpen, Wallet, HeartHandshake, Clock];
