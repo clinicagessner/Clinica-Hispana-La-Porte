@@ -369,16 +369,16 @@ export const SERVICES: Service[] = [
       "chronic disease clinic la porte",
     ],
     features: [
-      "Diagnóstico y monitoreo de laboratorio",
-      "Control de glucosa, presión y colesterol",
       "Ajuste de medicamentos",
       "Plan de alimentación y hábitos",
+      "Diagnóstico y monitoreo de laboratorio",
+      "Control de glucosa, presión y colesterol",
     ],
     featuresEn: [
-      "Diagnosis and lab monitoring",
-      "Glucose, blood pressure and cholesterol control",
       "Medication adjustment",
       "Nutrition and lifestyle plan",
+      "Diagnosis and lab monitoring",
+      "Glucose, blood pressure and cholesterol control",
     ],
     longDescription: `La diabetes, la presión alta y el colesterol elevado no duelen, y por eso muchas personas en La Porte llevan años sin saber que los tienen o sin controlarlos. En Clínica Hispana Nueva Salud La Porte te hacemos el diagnóstico con laboratorio propio, te damos un plan que puedas cumplir y te vemos con regularidad, en español y sin cita.
 
@@ -467,16 +467,16 @@ Many of our patients lost their follow-up when they changed jobs or insurance. H
       "thyroid clinic la porte",
     ],
     features: [
-      "Pruebas de función tiroidea (TSH, T3, T4)",
-      "Diagnóstico de hipo e hipertiroidismo",
       "Tratamiento y ajuste de medicamentos",
       "Seguimiento en español",
+      "Pruebas de función tiroidea (TSH, T3, T4)",
+      "Diagnóstico de hipo e hipertiroidismo",
     ],
     featuresEn: [
-      "Thyroid function tests (TSH, T3, T4)",
-      "Diagnosis of hypo- and hyperthyroidism",
       "Treatment and medication adjustment",
       "Follow-up in Spanish",
+      "Thyroid function tests (TSH, T3, T4)",
+      "Diagnosis of hypo- and hyperthyroidism",
     ],
     longDescription: `Cansancio que no se quita con dormir, kilos que suben o bajan sin explicación, caída de cabello, frío cuando los demás tienen calor, palpitaciones o nerviosismo: muchas veces la respuesta está en la tiroides. En Clínica Hispana Nueva Salud La Porte hacemos el perfil tiroideo en nuestro laboratorio, sin cita ni orden médica, y el equipo médico inicia o ajusta tu tratamiento en la misma clínica, en español.
 
@@ -563,16 +563,16 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
       "allergy clinic la porte",
     ],
     features: [
-      "Evaluación de síntomas y desencadenantes",
-      "Tratamiento de alergias respiratorias y de piel",
       "Manejo de rinitis y congestión",
       "Atención en español",
+      "Evaluación de síntomas y desencadenantes",
+      "Tratamiento de alergias respiratorias y de piel",
     ],
     featuresEn: [
-      "Evaluation of symptoms and triggers",
-      "Treatment of respiratory and skin allergies",
       "Management of rhinitis and congestion",
       "Care in Spanish",
+      "Evaluation of symptoms and triggers",
+      "Treatment of respiratory and skin allergies",
     ],
     longDescription: `En la zona de La Porte las alergias no dan tregua: polen de roble y cedro en invierno y primavera, pasto en verano, ambrosía en otoño, y humedad y moho todo el año. En Clínica Hispana Nueva Salud La Porte identificamos qué te está afectando y te damos un tratamiento que te deje respirar y dormir bien, en español y sin cita.
 
@@ -675,16 +675,16 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
       "respiratory illness la porte",
     ],
     features: [
-      "Prueba rápida de flu y COVID",
-      "Diagnóstico en la consulta",
       "Tratamiento de gripe, tos y bronquitis",
       "Atención sin cita en español",
+      "Prueba rápida de flu y COVID",
+      "Diagnóstico en la consulta",
     ],
     featuresEn: [
-      "Rapid flu and COVID testing",
-      "Diagnosis during your visit",
       "Treatment of flu, cough and bronchitis",
       "Walk-in care in Spanish",
+      "Rapid flu and COVID testing",
+      "Diagnosis during your visit",
     ],
     longDescription: `Fiebre, dolor de cuerpo, tos y garganta irritada pueden ser influenza, COVID, un resfriado fuerte o una bronquitis, y cada una se trata distinto. En Clínica Hispana Nueva Salud La Porte te hacemos las pruebas rápidas y te damos el diagnóstico y el tratamiento en la misma visita, sin cita, en español y también los fines de semana.
 
@@ -787,16 +787,16 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
       "kids physical la porte",
     ],
     features: [
-      "Examen físico completo para niños y adultos",
-      "Signos vitales: presión, peso, talla, pulso",
       "Formularios de escuela, equipo o trabajo llenados",
       "Análisis de sangre y orina rápidos si los necesitas",
+      "Examen físico completo para niños y adultos",
+      "Signos vitales: presión, peso, talla, pulso",
     ],
     featuresEn: [
-      "Complete physical exam for kids and adults",
-      "Vitals: blood pressure, weight, height, pulse",
       "School, team or employer forms completed",
       "Fast blood and urine tests if needed",
+      "Complete physical exam for kids and adults",
+      "Vitals: blood pressure, weight, height, pulse",
     ],
     longDescription: `¿Buscas un examen físico cerca de ti sin cita? En Clínica Hispana Nueva Salud La Porte hacemos exámenes físicos para niños, jóvenes y adultos: para la escuela, para practicar deportes, para el trabajo o simplemente como chequeo anual. Rápido, en español y con todos los formularios listos.
 
@@ -986,16 +986,16 @@ If you are looking for gynecology care in Spanish in La Porte, TX, you need neit
       "pregnancy testing la porte",
     ],
     features: [
-      "Prueba de embarazo confiable",
-      "Confirmación médica",
       "Orientación sobre próximos pasos",
       "Atención en español",
+      "Prueba de embarazo confiable",
+      "Confirmación médica",
     ],
     featuresEn: [
-      "Reliable pregnancy test",
-      "Medical confirmation",
       "Guidance on next steps",
       "Care in Spanish",
+      "Reliable pregnancy test",
+      "Medical confirmation",
     ],
     longDescription: `¿Tienes un retraso y quieres salir de la duda hoy? En Clínica Hispana Nueva Salud La Porte hacemos pruebas de embarazo en orina y en sangre sin cita, con el resultado explicado por personal médico y en español. Sea cual sea el resultado, te acompañamos con información clara y sin juicios.
 
@@ -1080,16 +1080,16 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
       "birth control pills la porte",
     ],
     features: [
-      "Orientación personalizada",
-      "Pastillas e inyección anticonceptiva",
       "Inicio y seguimiento del método",
       "Atención en español",
+      "Orientación personalizada",
+      "Pastillas e inyección anticonceptiva",
     ],
     featuresEn: [
-      "Personalized guidance",
-      "Birth control pills and injection",
       "Method start and follow-up",
       "Care in Spanish",
+      "Personalized guidance",
+      "Birth control pills and injection",
     ],
     longDescription: `Decidir cuándo y cómo formar tu familia es tu derecho. En Clínica Hispana Nueva Salud La Porte te damos información clara y sin juicios para que elijas el método anticonceptivo que mejor se adapta a ti, y te lo iniciamos en la misma visita, sin cita.
 
@@ -1182,16 +1182,16 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
       "birth control implant removal la porte",
     ],
     features: [
-      "Procedimiento ambulatorio",
-      "Anestesia local",
       "Personal capacitado",
       "Cuidado posterior explicado",
+      "Procedimiento ambulatorio",
+      "Anestesia local",
     ],
     featuresEn: [
-      "Outpatient procedure",
-      "Local anesthesia",
       "Trained staff",
       "After-care explained",
+      "Outpatient procedure",
+      "Local anesthesia",
     ],
     longDescription: `El implante anticonceptivo del brazo dura 3 años (en algunos casos hasta 5, según indicación médica) y después hay que retirarlo, ya sea para colocar uno nuevo, cambiar de método o buscar un embarazo. En Clínica Hispana Nueva Salud La Porte lo extraemos con anestesia local en un procedimiento de unos 15 minutos, sin cita, en español y sin seguro; pregunta el precio por teléfono.
 
@@ -1392,16 +1392,16 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
       "clinical lab la porte",
     ],
     features: [
-      "Biometría y química sanguínea",
-      "Glucosa, colesterol y triglicéridos",
       "Pruebas de tiroides, hígado y riñón",
       "Resultados explicados en español",
+      "Biometría y química sanguínea",
+      "Glucosa, colesterol y triglicéridos",
     ],
     featuresEn: [
-      "CBC and blood chemistry",
-      "Glucose, cholesterol and triglycerides",
       "Thyroid, liver and kidney tests",
       "Results explained in Spanish",
+      "CBC and blood chemistry",
+      "Glucose, cholesterol and triglycerides",
     ],
     longDescription: `¿Necesitas análisis de sangre cerca de ti sin esperar semanas por una cita? En Clínica Hispana Nueva Salud La Porte tomamos la muestra cuando llegas, sin cita, y un médico te explica los resultados en español. Sales sabiendo qué significa cada valor y qué hacer después.
 
@@ -1524,16 +1524,16 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
       "uti doctor la porte",
     ],
     features: [
-      "Examen de orina en la clínica",
-      "Diagnóstico de infección urinaria",
       "Tratamiento rápido",
       "Atención sin cita en español",
+      "Examen de orina en la clínica",
+      "Diagnóstico de infección urinaria",
     ],
     featuresEn: [
-      "In-clinic urinalysis",
-      "Diagnosis of urinary infection",
       "Fast treatment",
       "Walk-in care in Spanish",
+      "In-clinic urinalysis",
+      "Diagnosis of urinary infection",
     ],
     longDescription: `El examen de orina ayuda a detectar infecciones urinarias y otras condiciones. En Clínica Hispana Nueva Salud La Porte te hacemos el examen de orina en la clínica y, si hay infección, sales con tu receta electrónica.
 
@@ -1624,16 +1624,16 @@ If you have urinary infection symptoms in La Porte, TX, come to our Hispanic cli
       "stool lab la porte",
     ],
     features: [
-      "Análisis de heces fecales",
-      "Detección de parásitos e infecciones",
       "Evaluación de síntomas digestivos",
       "Resultados explicados en español",
+      "Análisis de heces fecales",
+      "Detección de parásitos e infecciones",
     ],
     featuresEn: [
-      "Stool analysis",
-      "Detection of parasites and infections",
       "Digestive symptom evaluation",
       "Results explained in Spanish",
+      "Stool analysis",
+      "Detection of parasites and infections",
     ],
     longDescription: `Diarrea que no se quita, dolor de estómago, gases, sangre en las evacuaciones o un niño que no sube de peso: muchas veces la respuesta está en un examen de heces. En Clínica Hispana Nueva Salud La Porte lo procesamos en nuestro laboratorio, te explicamos el resultado en español y te damos el tratamiento en la misma clínica.
 
@@ -1732,16 +1732,16 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
       "strep throat doctor la porte",
     ],
     features: [
-      "Prueba rápida de estreptococo",
-      "Resultado rápido",
       "Tratamiento si es positivo",
       "Atención sin cita en español",
+      "Prueba rápida de estreptococo",
+      "Resultado rápido",
     ],
     featuresEn: [
-      "Rapid strep test",
-      "Quick result",
       "Treatment if positive",
       "Walk-in care in Spanish",
+      "Rapid strep test",
+      "Quick result",
     ],
     longDescription: `Un dolor de garganta que aparece de golpe, con fiebre y sin tos, puede ser estreptococo, y esa sí necesita antibiótico. En Clínica Hispana Nueva Salud La Porte hacemos la prueba rápida en la misma visita, te damos un resultado rápido y, si sale positiva, sales con el tratamiento. Sin cita, en español y también los fines de semana.
 
@@ -1846,16 +1846,16 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
       "tb skin test la porte",
     ],
     features: [
-      "Prueba cutánea de tuberculosis (PPD)",
-      "Lectura del resultado",
       "Útil para trabajo y escuela",
       "Atención en español",
+      "Prueba cutánea de tuberculosis (PPD)",
+      "Lectura del resultado",
     ],
     featuresEn: [
-      "Tuberculosis skin test (PPD)",
-      "Result reading",
       "Useful for work and school",
       "Care in Spanish",
+      "Tuberculosis skin test (PPD)",
+      "Result reading",
     ],
     longDescription: `¿Te piden una prueba de tuberculosis para el trabajo, la escuela o un trámite? En Clínica Hispana Nueva Salud La Porte aplicamos la prueba cutánea PPD sin cita, hacemos la lectura entre 48 y 72 horas después y te entregamos el resultado por escrito, todo explicado en español.
 
@@ -1950,16 +1950,16 @@ Because we are open every day, the reading is easy to fit in: placed on Monday, 
       "sti testing la porte",
     ],
     features: [
-      "Pruebas confidenciales y sin juicios",
-      "Evaluación de síntomas y riesgo",
       "Tratamiento disponible",
       "Atención en español",
+      "Pruebas confidenciales y sin juicios",
+      "Evaluación de síntomas y riesgo",
     ],
     featuresEn: [
-      "Confidential, judgment-free testing",
-      "Symptom and risk assessment",
       "Treatment available",
       "Care in Spanish",
+      "Confidential, judgment-free testing",
+      "Symptom and risk assessment",
     ],
     longDescription: `Hacerte una prueba de enfermedades de transmisión sexual no tiene por qué ser incómodo. En Clínica Hispana Nueva Salud La Porte te atendemos sin cita, en un consultorio privado, con personal que habla tu idioma y no juzga. El resultado es solo tuyo.
 
@@ -2072,16 +2072,16 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
       "drug screening la porte",
     ],
     features: [
-      "Prueba de drogas para empleo",
-      "Prueba de alcohol",
       "Proceso rápido",
       "Documentación del resultado",
+      "Prueba de drogas para empleo",
+      "Prueba de alcohol",
     ],
     featuresEn: [
-      "Drug test for employment",
-      "Alcohol test",
       "Fast process",
       "Result documentation",
+      "Drug test for employment",
+      "Alcohol test",
     ],
     longDescription: `¿Tu nuevo empleo pide una prueba de drogas antes de empezar, o tu empresa hace pruebas aleatorias y te tocó hoy? En Clínica Hispana Nueva Salud La Porte hacemos pruebas de drogas en orina y de alcohol sin cita, con resultado rápido y documentación lista para tu empleador, en español y los 7 días de la semana.
 
@@ -2198,16 +2198,16 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
       "ecg la porte spanish",
     ],
     features: [
-      "Estudio rápido y sin dolor",
-      "Evaluación del ritmo cardiaco",
       "Útil para exámenes médicos",
       "Resultados en español",
+      "Estudio rápido y sin dolor",
+      "Evaluación del ritmo cardiaco",
     ],
     featuresEn: [
-      "Fast and painless test",
-      "Heart-rhythm evaluation",
       "Useful for medical exams",
       "Results in Spanish",
+      "Fast and painless test",
+      "Heart-rhythm evaluation",
     ],
     longDescription: `El electrocardiograma (EKG o ECG) registra la actividad eléctrica del corazón en unos 5 minutos, sin dolor y sin radiación. En Clínica Hispana Nueva Salud La Porte lo hacemos sin cita y el equipo médico lo interpreta en el momento, así que sales de la clínica sabiendo cómo está tu ritmo cardiaco, en español.
 
@@ -2294,16 +2294,16 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
       "abdominal ultrasound la porte",
     ],
     features: [
-      "Ultrasonido abdominal y pélvico",
-      "Ultrasonido de embarazo",
       "Equipo moderno",
       "Atención en español",
+      "Ultrasonido abdominal y pélvico",
+      "Ultrasonido de embarazo",
     ],
     featuresEn: [
-      "Abdominal and pelvic ultrasound",
-      "Pregnancy ultrasound",
       "Modern equipment",
       "Care in Spanish",
+      "Abdominal and pelvic ultrasound",
+      "Pregnancy ultrasound",
     ],
     longDescription: `¿Buscas un ultrasonido cerca de ti sin esperar semanas por una cita? En Clínica Hispana Nueva Salud La Porte hacemos ultrasonidos diagnósticos y de embarazo en la misma clínica, sin seguro y con el equipo médico explicándote en español lo que se ve en pantalla.
 
@@ -2399,16 +2399,16 @@ No doctor's order or insurance needed. Our medical center is at ${CONTACT_INFO.a
       "dot medical exam walk in",
     ],
     features: [
-      "Certificado DOT si apruebas",
-      "Sin cita, 7 días a la semana",
       "Para obtener o renovar la licencia CDL",
       "Atención en español y sin seguro",
+      "Certificado DOT si apruebas",
+      "Sin cita, 7 días a la semana",
     ],
     featuresEn: [
-      "DOT certificate if you pass",
-      "Walk-ins welcome, 7 days a week",
       "To obtain or renew your CDL license",
       "Care in Spanish, flat self-pay price",
+      "DOT certificate if you pass",
+      "Walk-ins welcome, 7 days a week",
     ],
     longDescription: `Si manejas tráiler, camión de volteo, pipa o cualquier vehículo comercial, necesitas tu certificado médico DOT vigente para conservar la licencia CDL. En Clínica Hispana Nueva Salud La Porte hacemos el examen físico DOT sin cita, en español, y si cumples los requisitos sales con tu certificado, los 7 días de la semana.
 
@@ -2519,16 +2519,16 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
       "uscis authorized doctor la porte",
     ],
     features: [
-      "Médico autorizado (civil surgeon)",
-      "Formulario I-693 sellado",
       "Vacunas requeridas disponibles",
       "Proceso explicado en español",
+      "Médico autorizado (civil surgeon)",
+      "Formulario I-693 sellado",
     ],
     featuresEn: [
-      "Authorized civil surgeon",
-      "Sealed Form I-693",
       "Required vaccines available",
       "Process explained in Spanish",
+      "Authorized civil surgeon",
+      "Sealed Form I-693",
     ],
     longDescription: `Si estás ajustando tu estatus para la residencia permanente, USCIS te pedirá el Formulario I-693 llenado por un médico autorizado, conocido como civil surgeon. En Clínica Hispana Nueva Salud La Porte hacemos el examen médico de inmigración completo, con las pruebas y vacunas en el mismo lugar, y te entregamos el sobre sellado listo para tu trámite, todo explicado en español.
 
@@ -2639,16 +2639,16 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
       "tdap vaccine la porte",
     ],
     features: [
-      "Vacuna contra la influenza (flu)",
-      "Toxoide tetánico",
       "Aplicación por personal médico",
       "Atención en español",
+      "Vacuna contra la influenza (flu)",
+      "Toxoide tetánico",
     ],
     featuresEn: [
-      "Influenza (flu) vaccine",
-      "Tetanus toxoid",
       "Administered by medical staff",
       "Care in Spanish",
+      "Influenza (flu) vaccine",
+      "Tetanus toxoid",
     ],
     longDescription: `En Clínica Hispana Nueva Salud La Porte aplicamos la vacuna contra la influenza y el toxoide tetánico sin cita y en español. Llegas, te evaluamos en unos minutos y sales protegido, con tu comprobante de vacunación si lo necesitas para el trabajo o la escuela.
 
@@ -2751,16 +2751,16 @@ No health insurance or appointment needed. Our medical center is at ${CONTACT_IN
       "vitamin drip la porte",
     ],
     features: [
-      "Suero de vitamina B12",
-      "Evaluación médica previa",
       "Aplicación por personal médico",
       "Atención en español",
+      "Suero de vitamina B12",
+      "Evaluación médica previa",
     ],
     featuresEn: [
-      "Vitamin B12 IV drip",
-      "Medical evaluation first",
       "Administered by medical staff",
       "Care in Spanish",
+      "Vitamin B12 IV drip",
+      "Medical evaluation first",
     ],
     longDescription: `El suero vitaminado, también llamado terapia IV, lleva vitamina B12 directamente a la sangre, así que el cuerpo la aprovecha de inmediato en lugar de perder parte en la digestión. En Clínica Hispana Nueva Salud La Porte lo aplica personal médico después de revisar tu presión y tu historial, en un cubículo cómodo y sin cita.
 
@@ -2863,16 +2863,16 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
       "cut treatment la porte",
     ],
     features: [
-      "Cierre de heridas con suturas",
-      "Limpieza y desinfección",
       "Atención sin cita previa",
       "Indicaciones de cuidado posterior",
+      "Cierre de heridas con suturas",
+      "Limpieza y desinfección",
     ],
     featuresEn: [
-      "Wound closure with sutures",
-      "Cleaning and disinfection",
       "Walk-ins welcome",
       "After-care instructions",
+      "Wound closure with sutures",
+      "Cleaning and disinfection",
     ],
     longDescription: `Un corte en la cocina, una caída de la bicicleta, una herida con una herramienta en el trabajo: si los bordes están abiertos y no dejan de sangrar, necesita puntos, y cuanto antes mejor. En Clínica Hispana Nueva Salud La Porte suturamos heridas sin cita, con anestesia local y en español, los 7 días de la semana, a una fracción de lo que cuesta una sala de urgencias.
 
@@ -2977,16 +2977,16 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
       "wound cleaning la porte",
     ],
     features: [
-      "Limpieza y desinfección",
-      "Cambio de vendajes",
       "Seguimiento de la cicatrización",
       "Atención en español",
+      "Limpieza y desinfección",
+      "Cambio de vendajes",
     ],
     featuresEn: [
-      "Cleaning and disinfection",
-      "Dressing changes",
       "Healing follow-up",
       "Care in Spanish",
+      "Cleaning and disinfection",
+      "Dressing changes",
     ],
     longDescription: `Hay heridas que no se resuelven con una curita: la incisión después de una cirugía, una quemadura con aceite o vapor, una llaga en el pie de una persona con diabetes o un raspón grande que se infectó. En Clínica Hispana Nueva Salud La Porte hacemos curaciones profesionales y damos seguimiento hasta que la herida cierre, sin cita y en español.
 
@@ -3081,16 +3081,16 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
       "lipoma removal la porte",
     ],
     features: [
-      "Procedimientos ambulatorios",
-      "Anestesia local",
       "Extracción de lunares, quistes y lipomas",
       "Cuidado posterior explicado",
+      "Procedimientos ambulatorios",
+      "Anestesia local",
     ],
     featuresEn: [
-      "Outpatient procedures",
-      "Local anesthesia",
       "Removal of moles, cysts and lipomas",
       "After-care explained",
+      "Outpatient procedures",
+      "Local anesthesia",
     ],
     longDescription: `Ese lunar que roza con el cinturón, el quiste en la espalda que se inflama cada tanto o la bolita blanda en el brazo que lleva años creciendo se pueden quitar en una sola visita, con anestesia local y sin hospital. En Clínica Hispana Nueva Salud La Porte hacemos cirugías menores ambulatorias sin cita, en español y sin seguro.
 
@@ -3183,16 +3183,16 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
       "boil treatment la porte",
     ],
     features: [
-      "Drenaje del absceso",
-      "Limpieza y desinfección",
       "Anestesia local",
       "Indicaciones de cuidado posterior",
+      "Drenaje del absceso",
+      "Limpieza y desinfección",
     ],
     featuresEn: [
-      "Abscess drainage",
-      "Cleaning and disinfection",
       "Local anesthesia",
       "After-care instructions",
+      "Abscess drainage",
+      "Cleaning and disinfection",
     ],
     longDescription: `Un bulto rojo, caliente, duro y cada vez más doloroso, a veces con un punto blanco en el centro, es casi siempre un absceso: una bolsa de pus que el cuerpo no puede eliminar solo. Los antibióticos por sí solos no lo curan; hay que drenarlo. En Clínica Hispana Nueva Salud La Porte lo drenamos con anestesia local, sin cita y en español.
 
@@ -3289,16 +3289,16 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
       "toenail doctor la porte",
     ],
     features: [
-      "Tratamiento de la uña encarnada",
-      "Anestesia local",
       "Alivio del dolor",
       "Indicaciones de cuidado posterior",
+      "Tratamiento de la uña encarnada",
+      "Anestesia local",
     ],
     featuresEn: [
-      "Ingrown toenail treatment",
-      "Local anesthesia",
       "Pain relief",
       "After-care instructions",
+      "Ingrown toenail treatment",
+      "Local anesthesia",
     ],
     longDescription: `Cuando el borde de la uña del dedo gordo se clava en la piel, cada paso duele, el zapato de seguridad se vuelve un castigo y el dedo se pone rojo, hinchado y a veces con pus. En Clínica Hispana Nueva Salud La Porte tratamos la uña encarnada con anestesia local en una sola visita, sin cita y en español, para que salgas caminando con alivio.
 
@@ -3397,16 +3397,16 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
       "medications after doctor visit la porte",
     ],
     features: [
-      "Farmacia dentro del mismo local de la clínica",
-      "Compras lo que te recetó nuestro equipo médico al terminar",
       "Medicamentos de marca y genéricos",
       "Explicación de cada medicamento en español",
+      "Farmacia dentro del mismo local de la clínica",
+      "Compras lo que te recetó nuestro equipo médico al terminar",
     ],
     featuresEn: [
-      "Pharmacy inside the clinic building",
-      "Buy what our medical team prescribed as soon as you finish",
       "Brand-name and generic medications",
       "Each medication explained in Spanish",
+      "Pharmacy inside the clinic building",
+      "Buy what our medical team prescribed as soon as you finish",
     ],
     longDescription: `Cuando terminas la consulta ya te sientes mal, es tarde o vienes con niños; lo último que quieres es manejar a otro lado y hacer fila. Por eso Clínica Hispana Nueva Salud La Porte tiene farmacia en la clínica: al salir del consultorio compras aquí mismo los medicamentos que te recetó nuestro equipo médico y te vas a casa con el tratamiento listo.
 
