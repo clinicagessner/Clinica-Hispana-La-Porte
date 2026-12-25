@@ -76,7 +76,7 @@ export const SERVICE_META: Record<
 > = {
   ginecologia: {
     es: { title: "Clínica para la Mujer y Ginecología en La Porte, TX", description: "Clínica para la mujer en La Porte, TX: papanicolaou, cultivos, ultrasonido e inyección anticonceptiva en un mismo lugar. Consulta inicial gratis." },
-    en: { title: "Women's Clinic & Gynecology Care in La Porte, TX", description: "Women's clinic in La Porte, TX: Pap smear, cultures, ultrasound and the birth control shot in one place. Free initial consultation, care in Spanish." },
+    en: { title: "Women's Clinic & Gynecology Care in La Porte, TX", description: "Women's clinic on Spencer Hwy, La Porte: Pap smear, cultures, ultrasound and the birth control shot in one place. Free initial consultation, care." },
   },
   "salud-hombre": {
     es: { title: "Urología y Salud del Hombre en La Porte, TX", description: "Urología y salud del hombre en La Porte, TX: PSA, examen de orina, vejiga hiperactiva y chequeo hormonal, en español. Consulta inicial gratis." },
@@ -87,7 +87,7 @@ export const SERVICE_META: Record<
     en: { title: "Walk-In Blood Tests in La Porte, TX | Lab Work", description: "Walk-in blood tests in La Porte, TX: CBC, chemistry, glucose, cholesterol and thyroid. Sample drawn at the clinic, results explained in your language." },
   },
   "sueros-vitaminados": {
-    es: { title: "Sueros Vitaminados (Terapia IV) sin Cita en La Porte, TX", description: "Sueros vitaminados y terapia IV en La Porte, TX: suero de vitamina B12 por vía intravenosa, aplicado por personal médico. Sin cita y en español." },
+    es: { title: "Sueros Vitaminados (Terapia IV) sin Cita en La Porte, TX", description: "Sueros vitaminados y terapia IV en Spencer Hwy, La Porte: suero de vitamina B12 por vía intravenosa, aplicado por personal médico. Sin cita." },
     en: { title: "IV Vitamin Therapy & IV Drips in La Porte, TX", description: "IV vitamin therapy in La Porte, TX: a vitamin B12 drip given through a vein by our medical staff. Walk-ins welcome, Spanish spoken." },
   },
   "enfermedades-transmision-sexual": {
