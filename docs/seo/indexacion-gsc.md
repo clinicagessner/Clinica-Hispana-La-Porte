@@ -58,7 +58,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-12-25
 
-## Tanda 146
+## Tanda 155
 
 - [ ] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-25 · desconocida · pedida 2026-12-11 · 0 impr.
@@ -71,7 +71,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
 
-## Tanda 147
+## Tanda 156
 
 - [ ] https://www.clinicahispananslaporte.com/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
@@ -84,7 +84,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-12-14 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-12-21 · 0 impr.
 
-## Tanda 148
+## Tanda 157
 
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-12-14 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-12-12 · 0 impr.
@@ -97,7 +97,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/en/services/salud-hombre  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-12-12 · 0 impr.
 
-## Tanda 149
+## Tanda 158
 
 - [ ] https://www.clinicahispananslaporte.com/en/services/suturas-heridas  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-12-08 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/tiroides  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-12-03 · 0 impr.
@@ -110,7 +110,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/blog/control-diabetes-laporte-guia-pacientes  — cambiada 2026-10-03 · descubierta sin indexar · pedida 2026-10-06 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/blog/cortadas-trabajo-herramientas-puntos-tetano-la-porte  — cambiada 2026-11-11 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
 
-## Tanda 150
+## Tanda 159
 
 - [ ] https://www.clinicahispananslaporte.com/blog/diabetes-turnos-de-noche-trabajo-la-porte  — cambiada 2026-12-02 · sin datos de inspección · pedida 2026-12-03 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/blog/examen-dot-cdl-camioneros-laporte  — cambiada 2026-11-29 · desconocida · pedida 2026-12-10 · 0 impr.
@@ -123,7 +123,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/blog/medicos-autorizados-uscis-laporte-civil-surgeon  — descubierta sin indexar · pedida 2026-11-29 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/blog/neumonia-o-bronquitis-trabajo-aire-libre-la-porte  — cambiada 2026-12-09 · sin datos de inspección · pedida 2026-12-09 · 0 impr.
 
-## Tanda 151
+## Tanda 160
 
 - [ ] https://www.clinicahispananslaporte.com/blog/salud-mujer-laporte-servicios-ginecologia  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-10-25 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/blog/sangrado-abundante-entre-reglas-cuando-consultar-la-porte  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-19 · 0 impr.
@@ -136,7 +136,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/en/blog/calor-orina-oscura-trabajo-aire-libre-la-porte  — cambiada 2026-11-29 · sin datos de inspección · pedida 2026-12-10 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/blog/chequeo-sin-cita-hombres-que-trabajan-la-porte  — cambiada 2026-11-25 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
 
-## Tanda 152
+## Tanda 161
 
 - [ ] https://www.clinicahispananslaporte.com/en/blog/control-diabetes-laporte-guia-pacientes  — cambiada 2026-10-03 · sin datos de inspección · pedida 2026-10-24 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/blog/cortadas-trabajo-herramientas-puntos-tetano-la-porte  — cambiada 2026-11-11 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
@@ -149,7 +149,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/en/blog/hombres-jovenes-presion-alta-trabajo-energeticas-la-porte  — cambiada 2026-10-28 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/blog/laboratorio-clinico-laporte-analisis-sangre  — cambiada 2026-10-03 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
 
-## Tanda 153
+## Tanda 162
 
 - [ ] https://www.clinicahispananslaporte.com/en/blog/medicos-autorizados-uscis-laporte-civil-surgeon  — sin datos de inspección · pedida 2026-11-29 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/blog/neumonia-o-bronquitis-trabajo-aire-libre-la-porte  — cambiada 2026-12-09 · sin datos de inspección · pedida 2026-12-09 · 0 impr.
