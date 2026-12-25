@@ -18,18 +18,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/services/prueba-strep  — cambiada 2026-12-23
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-fisico-escolar  — cambiada 2026-12-23
 
-## Tanda 113 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
-
-- [ ] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-25
-
-## Tanda 114 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
-
-- [ ] https://www.clinicahispananslaporte.com/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/en/services/ginecologia  — cambiada 2026-12-25
-
 ## Tanda 115 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
 - [ ] https://www.clinicahispananslaporte.com/en/services  — cambiada 2026-12-24
@@ -42,6 +30,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-24
 - [ ] https://www.clinicahispananslaporte.com/services/prueba-embarazo  — cambiada 2026-12-24
 - [ ] https://www.clinicahispananslaporte.com/en/services/prueba-embarazo  — cambiada 2026-12-24
+
+## Tanda 118 — cambios del 2026-12-25 (FAQ de cirugías menores y palabras clave del post de ginecología (análisis diario)) · 📨 ENVIADA 25/12/2026
+
+- [ ] https://www.clinicahispananslaporte.com/services/cirugias-menores  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/en/services/cirugias-menores  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/blog/ginecologos-hispanos-laporte-hablan-espanol  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/en/blog/ginecologos-hispanos-laporte-hablan-espanol  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/services/ginecologia  — cambiada 2026-12-25
+- [ ] https://www.clinicahispananslaporte.com/en/services/ginecologia  — cambiada 2026-12-25
 
 ## Tanda 116
 
