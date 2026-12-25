@@ -349,9 +349,9 @@ export const SERVICES: Service[] = [
     title: "Control de Diabetes, Hipertensión y Colesterol",
     titleEn: "Diabetes, Hypertension & Cholesterol Care",
     shortDescription:
-      "Exámenes y control de diabetes, presión alta y dislipidemias (colesterol y triglicéridos), con seguimiento cercano.",
+      "Control de diabetes, hipertensión y dislipidemias en Spencer Hwy, La Porte. Laboratorio y seguimiento. Te vemos sin cita y sin seguro.",
     shortDescriptionEn:
-      "Testing and management of diabetes, high blood pressure and dyslipidemia (cholesterol and triglycerides), with close follow-up.",
+      "Diabetes, hypertension and dyslipidemia management on Spencer Hwy, La Porte. Lab work and follow-up. Seen without an appointment or insurance.",
     description:
       "Control de diabetes, hipertensión y dislipidemias en Spencer Hwy, La Porte. Laboratorio y seguimiento. Te vemos sin cita y sin seguro.",
     descriptionEn:
@@ -447,9 +447,9 @@ Many of our patients lost their follow-up when they changed jobs or insurance. H
     title: "Examen de Tiroides (TSH, T3, T4) y Tratamiento sin Cita",
     titleEn: "Thyroid Test (TSH, T3, T4) & Treatment, Walk-In",
     shortDescription:
-      "Diagnóstico y tratamiento de enfermedades de la tiroides (hipotiroidismo e hipertiroidismo) con seguimiento en español.",
+      "Examen de tiroides en La Porte, TX sin cita: TSH, T3 y T4, diagnóstico y tratamiento de hipo e hipertiroidismo. En español y sin seguro.",
     shortDescriptionEn:
-      "Diagnosis and treatment of thyroid conditions (hypothyroidism and hyperthyroidism) with follow-up in Spanish.",
+      "Walk-in thyroid test on Spencer Hwy, La Porte: TSH, T3 and T4, diagnosis and treatment of hypo- and hyperthyroidism. In Spanish, no insurance needed.",
     description:
       "Examen de tiroides en La Porte, TX sin cita: TSH, T3 y T4, diagnóstico y tratamiento de hipo e hipertiroidismo. En español y sin seguro.",
     descriptionEn:
@@ -543,9 +543,9 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     title: "Exámenes y Tratamiento de Alergias",
     titleEn: "Allergy Testing & Treatment",
     shortDescription:
-      "Evaluación y tratamiento de alergias estacionales, respiratorias y de la piel, con atención en español.",
+      "Exámenes y tratamiento de alergias en Spencer Hwy, La Porte. Diagnóstico y manejo.",
     shortDescriptionEn:
-      "Evaluation and treatment of seasonal, respiratory and skin allergies, with care in Spanish.",
+      "Allergy testing and treatment on Spencer Hwy, La Porte. Diagnosis and management.",
     description:
       "Exámenes y tratamiento de alergias en Spencer Hwy, La Porte. Diagnóstico y manejo.",
     descriptionEn:
@@ -655,9 +655,9 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
     title: "Pruebas de Flu y COVID y Enfermedades Respiratorias",
     titleEn: "Flu & COVID Testing and Respiratory Illness Care",
     shortDescription:
-      "Pruebas de detección de influenza (flu) y COVID, y tratamiento de gripe, tos y enfermedades respiratorias.",
+      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Spencer Hwy, La Porte. Sin cita previa. Equipo bilingüe y precios razonables.",
     shortDescriptionEn:
-      "Influenza (flu) and COVID detection testing, plus treatment of flu, cough and respiratory illnesses.",
+      "Flu and COVID testing and respiratory illness treatment on Spencer Hwy, La Porte. Walk-ins welcome. Bilingual team and reasonable prices.",
     description:
       "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Spencer Hwy, La Porte. Sin cita previa. Equipo bilingüe y precios razonables.",
     descriptionEn:
@@ -858,9 +858,9 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     title: "Atención Ginecológica: Papanicolaou y Cultivos",
     titleEn: "Gynecology Care: Pap Smear & Cultures",
     shortDescription:
-      "Papanicolaou, cultivos vaginales y tratamiento de infecciones vaginales, con privacidad y en español.",
+      "Atención ginecológica en La Porte, TX: papanicolaou, cultivos vaginales y tratamiento de infecciones. En español, con precios accesibles.",
     shortDescriptionEn:
-      "Pap smear, vaginal cultures and treatment of vaginal infections, with privacy and in Spanish.",
+      "Gynecology care in La Porte, TX: Pap smear, vaginal cultures and infection treatment. In Spanish, with affordable pricing.",
     description:
       "Atención ginecológica en La Porte, TX: papanicolaou, cultivos vaginales y tratamiento de infecciones. En español, con precios accesibles.",
     descriptionEn:
@@ -966,9 +966,9 @@ If you are looking for gynecology care in Spanish in La Porte, TX, you need neit
     title: "Examen y Diagnóstico de Embarazo",
     titleEn: "Pregnancy Testing & Confirmation",
     shortDescription:
-      "Pruebas de embarazo confiables y orientación sobre tus siguientes pasos, en español.",
+      "Examen y diagnóstico de embarazo en Spencer Hwy, La Porte. Pruebas confiables y orientación. Equipo bilingüe y precios razonables.",
     shortDescriptionEn:
-      "Reliable pregnancy tests and guidance on your next steps, in Spanish.",
+      "Pregnancy testing and confirmation on Spencer Hwy, La Porte. Reliable tests and guidance. Bilingual team and reasonable prices.",
     description:
       "Examen y diagnóstico de embarazo en Spencer Hwy, La Porte. Pruebas confiables y orientación. Equipo bilingüe y precios razonables.",
     descriptionEn:
@@ -1060,9 +1060,9 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
     title: "Tratamientos Anticonceptivos",
     titleEn: "Contraceptive Methods",
     shortDescription:
-      "Orientación y métodos anticonceptivos (pastillas, inyección y más) para decidir con información, en español.",
+      "Tratamientos anticonceptivos en Spencer Hwy, La Porte: orientación, pastillas e inyección. Equipo bilingüe y precios razonables.",
     shortDescriptionEn:
-      "Guidance and contraceptive methods (pills, injection and more) to decide with clear information, in Spanish.",
+      "Contraceptive methods on Spencer Hwy, La Porte: guidance, pills and injection. Bilingual team and reasonable prices.",
     description:
       "Tratamientos anticonceptivos en Spencer Hwy, La Porte: orientación, pastillas e inyección. Equipo bilingüe y precios razonables.",
     descriptionEn:
@@ -1162,9 +1162,9 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     title: "Extracción de Implantes Subdérmicos",
     titleEn: "Subdermal Implant Removal",
     shortDescription:
-      "Retiro seguro de implantes anticonceptivos subdérmicos del brazo, por personal capacitado.",
+      "Extracción de implantes subdérmicos en Spencer Hwy, La Porte, procedimiento seguro. Equipo bilingüe y precios razonables.",
     shortDescriptionEn:
-      "Safe removal of subdermal arm contraceptive implants by trained staff.",
+      "Subdermal implant removal on Spencer Hwy, La Porte, a safe procedure. Bilingual team and reasonable prices.",
     description:
       "Extracción de implantes subdérmicos en Spencer Hwy, La Porte, procedimiento seguro. Equipo bilingüe y precios razonables.",
     descriptionEn:
@@ -1269,9 +1269,9 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
     title: "Exámenes del Hombre: PSA y Chequeo Hormonal",
     titleEn: "Men's Health Exams: PSA & Hormone Panel",
     shortDescription:
-      "Exámenes de salud del hombre: antígeno prostático (PSA), testosterona y chequeo general, en español.",
+      "Exámenes del hombre en La Porte, TX: PSA, panel hormonal y chequeo general. Laboratorio y atención en español, con precios accesibles.",
     shortDescriptionEn:
-      "Men's health exams: prostate antigen (PSA), testosterone and general checkup, in Spanish.",
+      "Men's health exams in La Porte, TX: PSA, hormone panel and general checkup. Lab work and care in Spanish, with affordable pricing.",
     description:
       "Exámenes del hombre en La Porte, TX: PSA, panel hormonal y chequeo general. Laboratorio y atención en español, con precios accesibles.",
     descriptionEn:
@@ -1372,9 +1372,9 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
     title: "Análisis de Sangre y Laboratorio",
     titleEn: "Blood Tests & Lab Work",
     shortDescription:
-      "Análisis de sangre completos con resultados rápidos e interpretación en español, sin cita previa.",
+      "Análisis de sangre en La Porte, TX: biometría, química, glucosa, colesterol y más. Resultados en español, con precios accesibles.",
     shortDescriptionEn:
-      "Complete blood work with fast results and results explained in Spanish, no appointment needed.",
+      "Blood tests in La Porte, TX: CBC, chemistry, glucose, cholesterol and more. Results in Spanish, with affordable pricing.",
     description:
       "Análisis de sangre en La Porte, TX: biometría, química, glucosa, colesterol y más. Resultados en español, con precios accesibles.",
     descriptionEn:
@@ -1506,7 +1506,7 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     shortDescription:
       "Examen de orina y tratamiento rápido de infecciones urinarias, en español.",
     shortDescriptionEn:
-      "Urinalysis and fast urinary infection treatment, in Spanish.",
+      "Urinalysis and fast urinary infection treatment in La Porte, TX. In Spanish, with affordable pricing.",
     description:
       "Examen de orina y tratamiento rápido de infecciones urinarias en La Porte, TX. En español, con precios accesibles.",
     descriptionEn:
@@ -1604,9 +1604,9 @@ If you have urinary infection symptoms in La Porte, TX, come to our Hispanic cli
     title: "Exámenes de Heces Fecales",
     titleEn: "Stool Tests",
     shortDescription:
-      "Análisis de heces fecales para detectar infecciones y problemas digestivos, en español.",
+      "Exámenes de heces fecales en Spencer Hwy, La Porte. Detección de parásitos e infecciones.",
     shortDescriptionEn:
-      "Stool analysis to detect infections and digestive problems, in Spanish.",
+      "Stool tests on Spencer Hwy, La Porte. Detection of parasites and infections.",
     description:
       "Exámenes de heces fecales en Spencer Hwy, La Porte. Detección de parásitos e infecciones.",
     descriptionEn:
@@ -1712,7 +1712,7 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
     title: "Prueba de Estreptococo (Strep Test)",
     titleEn: "Strep Test",
     shortDescription:
-      "Prueba rápida de estreptococo (strep) para el dolor de garganta, con resultado rápido.",
+      "Prueba de estreptococo (strep test) en Spencer Hwy, La Porte. Resultado rápido y tratamiento. Te vemos sin cita y sin seguro.",
     shortDescriptionEn:
       "Rapid strep test for sore throat, with a quick result.",
     description:
@@ -1826,9 +1826,9 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     title: "Examen de Tuberculosis (TB)",
     titleEn: "Tuberculosis (TB) Test",
     shortDescription:
-      "Prueba de tuberculosis (PPD) para trabajo, escuela o trámites, con lectura en español.",
+      "Examen de tuberculosis (TB/PPD) en Spencer Hwy, La Porte. Para trabajo y escuela.",
     shortDescriptionEn:
-      "Tuberculosis (PPD) test for work, school or paperwork, with reading in Spanish.",
+      "Tuberculosis (TB/PPD) test on Spencer Hwy, La Porte. For work and school.",
     description:
       "Examen de tuberculosis (TB/PPD) en Spencer Hwy, La Porte. Para trabajo y escuela.",
     descriptionEn:
@@ -1930,9 +1930,9 @@ Because we are open every day, the reading is easy to fit in: placed on Monday, 
     title: "Pruebas de Enfermedades de Transmisión Sexual (STD)",
     titleEn: "Sexually Transmitted Disease (STD) Testing",
     shortDescription:
-      "Pruebas de enfermedades de transmisión sexual confidenciales y sin juicios, con tratamiento.",
+      "Pruebas de ETS/STD confidenciales en La Porte, TX. Resultados y tratamiento en español, con precios accesibles.",
     shortDescriptionEn:
-      "Confidential, judgment-free sexually transmitted disease testing, with treatment.",
+      "Confidential STD testing in La Porte, TX. Results and treatment in Spanish, with affordable pricing.",
     description:
       "Pruebas de ETS/STD confidenciales en La Porte, TX. Resultados y tratamiento en español, con precios accesibles.",
     descriptionEn:
@@ -2050,9 +2050,9 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
     title: "Exámenes de Alcohol y Drogas",
     titleEn: "Alcohol & Drug Testing",
     shortDescription:
-      "Pruebas de alcohol y drogas para trabajo y trámites, rápidas y con documentación.",
+      "Exámenes de alcohol y drogas en Spencer Hwy, La Porte. Para empleo y trámites. Te vemos sin cita y sin seguro.",
     shortDescriptionEn:
-      "Alcohol and drug testing for work and paperwork, fast and with documentation.",
+      "Alcohol and drug testing on Spencer Hwy, La Porte. For employment and paperwork. Seen without an appointment or insurance.",
     description:
       "Exámenes de alcohol y drogas en Spencer Hwy, La Porte. Para empleo y trámites. Te vemos sin cita y sin seguro.",
     descriptionEn:
@@ -2178,9 +2178,9 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     title: "Electrocardiograma (EKG)",
     titleEn: "Electrocardiogram (EKG)",
     shortDescription:
-      "Electrocardiograma (EKG) rápido y sin dolor para evaluar la salud de tu corazón, en español.",
+      "Electrocardiograma EKG en Spencer Hwy, La Porte, rápido y sin dolor. Resultados y atención. Equipo bilingüe y precios razonables.",
     shortDescriptionEn:
-      "Fast, painless electrocardiogram (EKG) to evaluate your heart health, in Spanish.",
+      "Electrocardiogram EKG on Spencer Hwy, La Porte, fast and painless. Results and care. Bilingual team and reasonable prices.",
     description:
       "Electrocardiograma EKG en Spencer Hwy, La Porte, rápido y sin dolor. Resultados y atención. Equipo bilingüe y precios razonables.",
     descriptionEn:
@@ -2274,9 +2274,9 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
     title: "Ultrasonido y Ecografía",
     titleEn: "Ultrasound & Sonography",
     shortDescription:
-      "Ultrasonidos diagnósticos y de embarazo con equipo moderno y atención en español.",
+      "Ultrasonido y ecografía en Spencer Hwy, La Porte: abdominal, pélvico y de embarazo. Te vemos sin cita y sin seguro.",
     shortDescriptionEn:
-      "Diagnostic and pregnancy ultrasounds with modern equipment and care in Spanish.",
+      "Ultrasound and sonography on Spencer Hwy, La Porte: abdominal, pelvic and pregnancy. Seen without an appointment or insurance.",
     description:
       "Ultrasonido y ecografía en Spencer Hwy, La Porte: abdominal, pélvico y de embarazo. Te vemos sin cita y sin seguro.",
     descriptionEn:
@@ -2497,9 +2497,9 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     title: "Examen Médico de Inmigración I-693",
     titleEn: "Immigration Medical Exam I-693",
     shortDescription:
-      "Examen médico de inmigración con médico autorizado por USCIS y el Formulario I-693 sellado.",
+      "Examen médico de inmigración I-693 en La Porte, TX con médico autorizado por USCIS: examen físico, pruebas, vacunas y formulario sellado. En español.",
     shortDescriptionEn:
-      "Immigration medical exam with a USCIS-authorized physician and the sealed Form I-693.",
+      "I-693 immigration medical exam in La Porte, TX with a USCIS-authorized physician: physical exam, tests, vaccines and sealed form. In Spanish.",
     description:
       "Examen médico de inmigración I-693 en La Porte, TX con médico autorizado por USCIS: examen físico, pruebas, vacunas y formulario sellado. En español.",
     descriptionEn:
@@ -2619,9 +2619,9 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
     title: "Vacunas contra la Influenza y Toxoide Tetánico",
     titleEn: "Flu and Tetanus (Tdap) Vaccines",
     shortDescription:
-      "Vacuna contra la influenza (flu) y toxoide tetánico, aplicadas por personal médico, en español.",
+      "Vacunas de flu y toxoide tetánico en Spencer Hwy, La Porte. Aplicación por personal médico.",
     shortDescriptionEn:
-      "Influenza (flu) vaccine and tetanus toxoid, administered by medical staff, in Spanish.",
+      "Flu and tetanus vaccines on Spencer Hwy, La Porte. Administered by medical staff.",
     description:
       "Vacunas de flu y toxoide tetánico en Spencer Hwy, La Porte. Aplicación por personal médico.",
     descriptionEn:
@@ -2731,9 +2731,9 @@ No health insurance or appointment needed. Our medical center is at ${CONTACT_IN
     title: "Sueros Vitaminados (Terapia IV)",
     titleEn: "Vitamin IV Therapy",
     shortDescription:
-      "Suero de vitamina B12 por vía intravenosa, aplicado por personal médico.",
+      "Sueros vitaminados (terapia IV) en La Porte, TX: suero de vitamina B12 por vía intravenosa, en español y con precios accesibles.",
     shortDescriptionEn:
-      "Intravenous vitamin B12 drip, administered by medical staff.",
+      "Vitamin IV therapy in La Porte, TX: a vitamin B12 IV drip, in Spanish and with affordable pricing.",
     description:
       "Sueros vitaminados (terapia IV) en La Porte, TX: suero de vitamina B12 por vía intravenosa, en español y con precios accesibles.",
     descriptionEn:
@@ -2843,9 +2843,9 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     title: "Suturas de Heridas",
     titleEn: "Wound Suturing",
     shortDescription:
-      "Suturas (puntos) para cerrar heridas de forma segura, sin cita previa y en español.",
+      "Suturas de heridas en Spencer Hwy, La Porte. Cierre de cortes y heridas. Te vemos sin cita y sin seguro.",
     shortDescriptionEn:
-      "Sutures (stitches) to close wounds safely, walk-ins welcome and in Spanish.",
+      "Wound suturing on Spencer Hwy, La Porte. Closing cuts and wounds. Seen without an appointment or insurance.",
     description:
       "Suturas de heridas en Spencer Hwy, La Porte. Cierre de cortes y heridas. Te vemos sin cita y sin seguro.",
     descriptionEn:
@@ -2957,9 +2957,9 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
     title: "Cura y Curación de Heridas",
     titleEn: "Wound Care",
     shortDescription:
-      "Limpieza, curación y cambio de vendajes de heridas para una buena cicatrización, en español.",
+      "Cura y curación de heridas en Spencer Hwy, La Porte. Limpieza y vendajes. Te vemos sin cita y sin seguro.",
     shortDescriptionEn:
-      "Cleaning, wound care and dressing changes for proper healing, in Spanish.",
+      "Wound care on Spencer Hwy, La Porte. Cleaning and dressings. Seen without an appointment or insurance.",
     description:
       "Cura y curación de heridas en Spencer Hwy, La Porte. Limpieza y vendajes. Te vemos sin cita y sin seguro.",
     descriptionEn:
@@ -3061,9 +3061,9 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
     title: "Cirugías Menores",
     titleEn: "Minor Surgery",
     shortDescription:
-      "Procedimientos de cirugía menor ambulatoria (lunares, quistes, lipomas) con anestesia local.",
+      "Cirugías menores en Spencer Hwy, La Porte: lunares, quistes y lipomas. Procedimiento ambulatorio.",
     shortDescriptionEn:
-      "Minor outpatient surgical procedures (moles, cysts, lipomas) with local anesthesia.",
+      "Minor surgery on Spencer Hwy, La Porte: moles, cysts and lipomas. Outpatient procedure.",
     description:
       "Cirugías menores en Spencer Hwy, La Porte: lunares, quistes y lipomas. Procedimiento ambulatorio.",
     descriptionEn:
@@ -3163,9 +3163,9 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     title: "Drenaje de Abscesos",
     titleEn: "Abscess Drainage",
     shortDescription:
-      "Drenaje de abscesos e infecciones de piel para aliviar el dolor y favorecer la curación.",
+      "Drenaje de abscesos en Spencer Hwy, La Porte. Tratamiento de infecciones de piel. Te vemos sin cita y sin seguro.",
     shortDescriptionEn:
-      "Drainage of abscesses and skin infections to relieve pain and promote healing.",
+      "Abscess drainage on Spencer Hwy, La Porte. Treatment of skin infections. Seen without an appointment or insurance.",
     description:
       "Drenaje de abscesos en Spencer Hwy, La Porte. Tratamiento de infecciones de piel. Te vemos sin cita y sin seguro.",
     descriptionEn:
@@ -3269,9 +3269,9 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
     title: "Extracción de Uñas Encarnadas",
     titleEn: "Ingrown Toenail Removal",
     shortDescription:
-      "Tratamiento de uñas encarnadas para aliviar el dolor y prevenir infecciones, en español.",
+      "Extracción de uñas encarnadas en Spencer Hwy, La Porte. Procedimiento con anestesia local. Equipo bilingüe y precios razonables.",
     shortDescriptionEn:
-      "Ingrown toenail treatment to relieve pain and prevent infection, in Spanish.",
+      "Ingrown toenail removal on Spencer Hwy, La Porte. Procedure with local anesthesia. Bilingual team and reasonable prices.",
     description:
       "Extracción de uñas encarnadas en Spencer Hwy, La Porte. Procedimiento con anestesia local. Equipo bilingüe y precios razonables.",
     descriptionEn:
