@@ -988,9 +988,9 @@ export const SERVICE_FAQS: Record<string, ServiceFaq[]> = {
     },
     {
       question: "¿Analizan el lunar o el quiste que me quitan?",
-      answer: "Cuando la lesión lo amerita, la enviamos a patología y te avisamos el resultado en 1 a 2 semanas. Si un lunar tiene características sospechosas, te referimos con dermatología antes de retirarlo.",
+      answer: "Cuando la lesión lo amerita, la enviamos a patología y te avisamos el resultado en 1 a 2 semanas. Si un lunar tiene características sospechosas, el equipo médico te explica el siguiente paso antes de retirarlo.",
       questionEn: "Do you analyze the mole or cyst you remove?",
-      answerEn: "When the lesion warrants it, we send it to pathology and let you know the result in 1 to 2 weeks. If a mole has suspicious features, we refer you to dermatology before removing it.",
+      answerEn: "When the lesion warrants it, we send it to pathology and let you know the result in 1 to 2 weeks. If a mole has suspicious features, the medical team explains the next step before removing it.",
     },
     {
       question: "¿Cuándo puedo volver a trabajar?",

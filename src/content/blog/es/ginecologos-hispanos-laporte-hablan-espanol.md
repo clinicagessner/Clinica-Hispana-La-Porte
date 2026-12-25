@@ -9,7 +9,7 @@ category: "Salud de la mujer"
 cover: "/images/blog/ginecologos-hispanos-la porte-hablan-espanol.webp"
 coverAlt: "Consulta de ginecología en español para la mujer hispana en La Porte"
 keywords:
-  - "ginecólogo la porte español"
+  - "ginecología en español la porte"
   - "clínica de la mujer la porte"
   - "papanicolaou la porte"
 services:

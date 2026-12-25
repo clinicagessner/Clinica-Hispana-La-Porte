@@ -9,7 +9,7 @@ category: "Women's health"
 cover: "/images/blog/ginecologos-hispanos-la porte-hablan-espanol.webp"
 coverAlt: "Gynecology visit in Spanish for Hispanic women in La Porte"
 keywords:
-  - "gynecologist la porte spanish"
+  - "gynecology in spanish la porte"
   - "womens clinic la porte"
   - "pap smear la porte"
 services:
