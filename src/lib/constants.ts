@@ -277,9 +277,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Check your testosterone",
     price: "$79",
     blurb:
-      "¿Cansancio, poca energía, menos deseo sexual o dificultad con la erección? Pueden ser señales de testosterona baja. Nuestra promoción incluye examen de testosterona, examen de orina y consulta médica gratis. Precio regular $220, ahora por solo $79.",
+      "Cuando el cansancio, la poca energía, la baja de deseo o los problemas de erección se juntan, puede ser testosterona baja. En La Porte el examen de testosterona con examen de orina y consulta médica gratis cuesta $79; el precio regular es $220.",
     blurbEn:
-      "Fatigue, low energy, less sex drive or trouble with erections? These can be signs of low testosterone. Our promotion includes a testosterone test, a urine test and a free medical consultation. Regular price $220, now for only $79.",
+      "When tiredness, low energy, lower desire or erection problems pile up, it may be low testosterone. In La Porte the testosterone test with a urine test and a free medical consultation is $79; the regular price is $220.",
     includes: [
       "Examen de testosterona",
       "Examen de orina",
@@ -302,9 +302,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Complete women's checkup",
     price: "$179",
     blurb:
-      "Cuida tu salud con nuestro chequeo completo de la mujer: ultrasonido pélvico, papanicolaou, examen de orina y consulta médica gratis, con atención privada en español. Precio regular $300, ahora por solo $179.",
+      "Chequeo de la mujer en Spencer Hwy, La Porte, con atención privada en español: papanicolaou, ultrasonido pélvico, examen de orina y consulta médica gratis. De $300 baja a $179.",
     blurbEn:
-      "Take care of your health with our complete women's checkup: pelvic ultrasound, Pap smear, urine test and a free medical consultation, with private care in Spanish. Regular price $300, now for only $179.",
+      "A women's checkup on Spencer Hwy, La Porte, with private care in Spanish: Pap smear, pelvic ultrasound, urine test and a free medical consultation. Down from $300 to $179.",
     includes: [
       "Ultrasonido pélvico",
       "Papanicolaou",
