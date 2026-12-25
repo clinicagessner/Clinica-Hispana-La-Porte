@@ -39,8 +39,8 @@ const COPY = {
         "body": "Sin sorpresas en la cuenta."
       },
       {
-        "title": "Equipo bilingüe",
-        "body": "Español o inglés, como prefieras."
+        "title": "En tu idioma",
+        "body": "Toda la consulta se explica en español."
       },
       {
         "title": "Fines de semana incluidos",
@@ -102,8 +102,8 @@ const COPY = {
         "body": "No surprises on the bill."
       },
       {
-        "title": "Bilingual team",
-        "body": "Spanish or English, as you prefer."
+        "title": "In your language",
+        "body": "The whole visit is explained in Spanish."
       },
       {
         "title": "Weekends included",

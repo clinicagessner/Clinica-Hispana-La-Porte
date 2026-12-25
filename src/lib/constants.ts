@@ -655,13 +655,13 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
     title: "Pruebas de Flu y COVID y Enfermedades Respiratorias",
     titleEn: "Flu & COVID Testing and Respiratory Illness Care",
     shortDescription:
-      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Spencer Hwy, La Porte. Sin cita previa. Equipo bilingüe y precios razonables.",
+      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Spencer Hwy, La Porte. Sin cita previa. Atención en español y precios razonables.",
     shortDescriptionEn:
-      "Flu and COVID testing and respiratory illness treatment on Spencer Hwy, La Porte. Walk-ins welcome. Bilingual team and reasonable prices.",
+      "Flu and COVID testing and respiratory illness treatment on Spencer Hwy, La Porte. Walk-ins welcome. Care in Spanish at reasonable prices.",
     description:
-      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Spencer Hwy, La Porte. Sin cita previa. Equipo bilingüe y precios razonables.",
+      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Spencer Hwy, La Porte. Sin cita previa. Atención en español y precios razonables.",
     descriptionEn:
-      "Flu and COVID testing and respiratory illness treatment on Spencer Hwy, La Porte. Walk-ins welcome. Bilingual team and reasonable prices.",
+      "Flu and COVID testing and respiratory illness treatment on Spencer Hwy, La Porte. Walk-ins welcome. Care in Spanish at reasonable prices.",
     keywords: [
       "prueba de covid la porte",
       "prueba de flu la porte",
@@ -966,13 +966,13 @@ If you are looking for gynecology care in Spanish in La Porte, TX, you need neit
     title: "Examen y Diagnóstico de Embarazo",
     titleEn: "Pregnancy Testing & Confirmation",
     shortDescription:
-      "Examen y diagnóstico de embarazo en Spencer Hwy, La Porte. Pruebas confiables y orientación. Equipo bilingüe y precios razonables.",
+      "Examen y diagnóstico de embarazo en Spencer Hwy, La Porte. Pruebas confiables y orientación. Atención en español y precios razonables.",
     shortDescriptionEn:
-      "Pregnancy testing and confirmation on Spencer Hwy, La Porte. Reliable tests and guidance. Bilingual team and reasonable prices.",
+      "Pregnancy testing and confirmation on Spencer Hwy, La Porte. Reliable tests and guidance. Care in Spanish at reasonable prices.",
     description:
-      "Examen y diagnóstico de embarazo en Spencer Hwy, La Porte. Pruebas confiables y orientación. Equipo bilingüe y precios razonables.",
+      "Examen y diagnóstico de embarazo en Spencer Hwy, La Porte. Pruebas confiables y orientación. Atención en español y precios razonables.",
     descriptionEn:
-      "Pregnancy testing and confirmation on Spencer Hwy, La Porte. Reliable tests and guidance. Bilingual team and reasonable prices.",
+      "Pregnancy testing and confirmation on Spencer Hwy, La Porte. Reliable tests and guidance. Care in Spanish at reasonable prices.",
     keywords: [
       "prueba de embarazo la porte",
       "examen de embarazo la porte",
@@ -1060,13 +1060,13 @@ Our medical center is at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTAC
     title: "Tratamientos Anticonceptivos",
     titleEn: "Contraceptive Methods",
     shortDescription:
-      "Tratamientos anticonceptivos en Spencer Hwy, La Porte: orientación, pastillas e inyección. Equipo bilingüe y precios razonables.",
+      "Tratamientos anticonceptivos en Spencer Hwy, La Porte: orientación, pastillas e inyección. Atención en español y precios razonables.",
     shortDescriptionEn:
-      "Contraceptive methods on Spencer Hwy, La Porte: guidance, pills and injection. Bilingual team and reasonable prices.",
+      "Contraceptive methods on Spencer Hwy, La Porte: guidance, pills and injection. Care in Spanish at reasonable prices.",
     description:
-      "Tratamientos anticonceptivos en Spencer Hwy, La Porte: orientación, pastillas e inyección. Equipo bilingüe y precios razonables.",
+      "Tratamientos anticonceptivos en Spencer Hwy, La Porte: orientación, pastillas e inyección. Atención en español y precios razonables.",
     descriptionEn:
-      "Contraceptive methods on Spencer Hwy, La Porte: guidance, pills and injection. Bilingual team and reasonable prices.",
+      "Contraceptive methods on Spencer Hwy, La Porte: guidance, pills and injection. Care in Spanish at reasonable prices.",
     keywords: [
       "anticonceptivos la porte",
       "metodos anticonceptivos la porte",
@@ -1162,13 +1162,13 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     title: "Extracción de Implantes Subdérmicos",
     titleEn: "Subdermal Implant Removal",
     shortDescription:
-      "Extracción de implantes subdérmicos en Spencer Hwy, La Porte, procedimiento seguro. Equipo bilingüe y precios razonables.",
+      "Extracción de implantes subdérmicos en Spencer Hwy, La Porte, procedimiento seguro. Atención en español y precios razonables.",
     shortDescriptionEn:
-      "Subdermal implant removal on Spencer Hwy, La Porte, a safe procedure. Bilingual team and reasonable prices.",
+      "Subdermal implant removal on Spencer Hwy, La Porte, a safe procedure. Care in Spanish at reasonable prices.",
     description:
-      "Extracción de implantes subdérmicos en Spencer Hwy, La Porte, procedimiento seguro. Equipo bilingüe y precios razonables.",
+      "Extracción de implantes subdérmicos en Spencer Hwy, La Porte, procedimiento seguro. Atención en español y precios razonables.",
     descriptionEn:
-      "Subdermal implant removal on Spencer Hwy, La Porte, a safe procedure. Bilingual team and reasonable prices.",
+      "Subdermal implant removal on Spencer Hwy, La Porte, a safe procedure. Care in Spanish at reasonable prices.",
     keywords: [
       "extraccion de implante subdermico la porte",
       "quitar implante del brazo la porte",
@@ -2178,13 +2178,13 @@ We look forward to seeing you at our medical center, at ${CONTACT_INFO.address},
     title: "Electrocardiograma (EKG)",
     titleEn: "Electrocardiogram (EKG)",
     shortDescription:
-      "Electrocardiograma EKG en Spencer Hwy, La Porte, rápido y sin dolor. Resultados y atención. Equipo bilingüe y precios razonables.",
+      "Electrocardiograma EKG en Spencer Hwy, La Porte, rápido y sin dolor. Resultados y atención. Atención en español y precios razonables.",
     shortDescriptionEn:
-      "Electrocardiogram EKG on Spencer Hwy, La Porte, fast and painless. Results and care. Bilingual team and reasonable prices.",
+      "Electrocardiogram EKG on Spencer Hwy, La Porte, fast and painless. Results and care. Care in Spanish at reasonable prices.",
     description:
-      "Electrocardiograma EKG en Spencer Hwy, La Porte, rápido y sin dolor. Resultados y atención. Equipo bilingüe y precios razonables.",
+      "Electrocardiograma EKG en Spencer Hwy, La Porte, rápido y sin dolor. Resultados y atención. Atención en español y precios razonables.",
     descriptionEn:
-      "Electrocardiogram EKG on Spencer Hwy, La Porte, fast and painless. Results and care. Bilingual team and reasonable prices.",
+      "Electrocardiogram EKG on Spencer Hwy, La Porte, fast and painless. Results and care. Care in Spanish at reasonable prices.",
     keywords: [
       "electrocardiograma la porte",
       "ekg la porte español",
@@ -3269,13 +3269,13 @@ Find our medical center at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONT
     title: "Extracción de Uñas Encarnadas",
     titleEn: "Ingrown Toenail Removal",
     shortDescription:
-      "Extracción de uñas encarnadas en Spencer Hwy, La Porte. Procedimiento con anestesia local. Equipo bilingüe y precios razonables.",
+      "Extracción de uñas encarnadas en Spencer Hwy, La Porte. Procedimiento con anestesia local. Atención en español y precios razonables.",
     shortDescriptionEn:
-      "Ingrown toenail removal on Spencer Hwy, La Porte. Procedure with local anesthesia. Bilingual team and reasonable prices.",
+      "Ingrown toenail removal on Spencer Hwy, La Porte. Procedure with local anesthesia. Care in Spanish at reasonable prices.",
     description:
-      "Extracción de uñas encarnadas en Spencer Hwy, La Porte. Procedimiento con anestesia local. Equipo bilingüe y precios razonables.",
+      "Extracción de uñas encarnadas en Spencer Hwy, La Porte. Procedimiento con anestesia local. Atención en español y precios razonables.",
     descriptionEn:
-      "Ingrown toenail removal on Spencer Hwy, La Porte. Procedure with local anesthesia. Bilingual team and reasonable prices.",
+      "Ingrown toenail removal on Spencer Hwy, La Porte. Procedure with local anesthesia. Care in Spanish at reasonable prices.",
     keywords: [
       "uña encarnada la porte",
       "extraccion de uña encarnada la porte",
