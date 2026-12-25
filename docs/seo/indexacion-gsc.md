@@ -31,18 +31,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/services/prueba-embarazo  — cambiada 2026-12-24
 - [ ] https://www.clinicahispananslaporte.com/en/services/prueba-embarazo  — cambiada 2026-12-24
 
-## Tanda 118 — cambios del 2026-12-25 (FAQ de cirugías menores y palabras clave del post de ginecología (análisis diario)) · 📨 ENVIADA 25/12/2026
+## Tanda 118 — cambios del 2026-12-25 (FAQ de cirugías menores y palabras clave del post de ginecología (análisis diario)) · 📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/services/cirugias-menores  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/en/services/cirugias-menores  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/blog/ginecologos-hispanos-laporte-hablan-espanol  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/en/blog/ginecologos-hispanos-laporte-hablan-espanol  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/en/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/services/cirugias-menores  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/en/services/cirugias-menores  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/blog/ginecologos-hispanos-laporte-hablan-espanol  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/en/blog/ginecologos-hispanos-laporte-hablan-espanol  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/en/services/ginecologia  — cambiada 2026-12-25
 
 ## Tanda 119
 
