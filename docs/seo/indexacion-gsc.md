@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 110 — cambios del 2026-12-23 (devueltas de la tanda enviada hoy por el post del blog semanal)  📨 ENVIADA 26/12/2026
+## Tanda 110 — cambios del 2026-12-23 (devueltas de la tanda enviada hoy por el post del blog semanal)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/services/prueba-strep  — cambiada 2026-12-23
-- [ ] https://www.clinicahispananslaporte.com/en/services/examen-fisico-escolar  — cambiada 2026-12-23
-- [ ] https://www.clinicahispananslaporte.com/en/services  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananslaporte.com/services/examen-dot  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananslaporte.com/services/condiciones-cronicas  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananslaporte.com/en/services/condiciones-cronicas  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananslaporte.com/services/alergias  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananslaporte.com/en/services/alergias  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananslaporte.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
-- [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-24
+- [x] https://www.clinicahispananslaporte.com/services/prueba-strep  — cambiada 2026-12-23
+- [x] https://www.clinicahispananslaporte.com/en/services/examen-fisico-escolar  — cambiada 2026-12-23
+- [x] https://www.clinicahispananslaporte.com/en/services  — cambiada 2026-12-24
+- [x] https://www.clinicahispananslaporte.com/services/examen-dot  — cambiada 2026-12-24
+- [x] https://www.clinicahispananslaporte.com/services/condiciones-cronicas  — cambiada 2026-12-24
+- [x] https://www.clinicahispananslaporte.com/en/services/condiciones-cronicas  — cambiada 2026-12-24
+- [x] https://www.clinicahispananslaporte.com/services/alergias  — cambiada 2026-12-24
+- [x] https://www.clinicahispananslaporte.com/en/services/alergias  — cambiada 2026-12-24
+- [x] https://www.clinicahispananslaporte.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
+- [x] https://www.clinicahispananslaporte.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-24
 
 ## Tanda 115 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
