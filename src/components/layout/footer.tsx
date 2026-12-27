@@ -53,7 +53,7 @@ export function Footer() {
                 <p className="text-xs font-semibold uppercase tracking-widest text-teal-light">
                   {t("followUs")}
                 </p>
-                <div className="mt-2 flex gap-3">
+                <div className="mt-2 flex flex-wrap gap-3">
                   {SOCIAL_LINKS.facebook && (
                     <a
                       href={SOCIAL_LINKS.facebook}
