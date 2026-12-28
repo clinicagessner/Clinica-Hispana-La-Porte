@@ -4,6 +4,26 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Letra provisional mientras cargan Sora e Inter (src/fonts). Arial con las medidas que
+   ponía next/font/google, para que el texto no salte al llegar la fuente. */
+@font-face {
+  font-family: "Sora Fallback";
+  src: local("Arial");
+  ascent-override: 85.29%;
+  descent-override: 25.5%;
+  line-gap-override: 0%;
+  size-adjust: 113.73%;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial");
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+
 /* ────────────────────────────────────────────────────────────
    Paleta de marca Clínica Hispana Nueva Salud La Porte
    (derivada del logo: azul "Nueva Salud" + rojo "Clínica Hispana")
