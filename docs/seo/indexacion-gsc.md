@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 17 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 127 — cambios del 2026-12-25 (cierre de servicios y walk-in)  📨 ENVIADA 28/12/2026
+## Tanda 127 — cambios del 2026-12-25 (cierre de servicios y walk-in)  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/en/services/extraccion-implantes  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/services/electrocardiograma  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/en/services/electrocardiograma  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com/en/services/unas-encarnadas  — cambiada 2026-12-25
-- [ ] https://www.clinicahispananslaporte.com  — cambiada 2026-12-27 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 6583 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-12-21 · indexada · pedida 2026-12-23 · 1 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-12-11 · 1 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-11 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-25 · desconocida · pedida 2026-12-11 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/extraccion-implantes  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/services/electrocardiograma  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/en/services/electrocardiograma  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/services/unas-encarnadas  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com/en/services/unas-encarnadas  — cambiada 2026-12-25
+- [x] https://www.clinicahispananslaporte.com  — cambiada 2026-12-27 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 6583 impr.
+- [x] https://www.clinicahispananslaporte.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-12-21 · indexada · pedida 2026-12-23 · 1 impr.
+- [x] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-12-11 · 1 impr.
+- [x] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-11 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-25 · desconocida · pedida 2026-12-11 · 0 impr.
 
 ## Tanda 128
 
