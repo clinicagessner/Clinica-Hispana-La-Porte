@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 24 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 128  📨 ENVIADA 30/12/2026
+## Tanda 128  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/blog/hormigueo-mano-muneca-trabajo-repetitivo-la-porte  — post nuevo 2026-12-30 (blog semanal)
-- [ ] https://www.clinicahispananslaporte.com/en/blog/hormigueo-mano-muneca-trabajo-repetitivo-la-porte  — post nuevo 2026-12-30 (blog semanal)
-- [ ] https://www.clinicahispananslaporte.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-23 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · desconocida · pedida 2026-12-21 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/examenes-inmigracion  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/farmacia  — cambiada 2026-12-25 · desconocida · pedida 2026-12-11 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/blog/hormigueo-mano-muneca-trabajo-repetitivo-la-porte  — post nuevo 2026-12-30 (blog semanal)
+- [x] https://www.clinicahispananslaporte.com/en/blog/hormigueo-mano-muneca-trabajo-repetitivo-la-porte  — post nuevo 2026-12-30 (blog semanal)
+- [x] https://www.clinicahispananslaporte.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · desconocida · pedida 2026-12-21 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/examenes-inmigracion  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/farmacia  — cambiada 2026-12-25 · desconocida · pedida 2026-12-11 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
 ## Tanda 131 — cambios del 2026-12-30 (devueltas de la tanda enviada el 30/12 para dejar sitio al post nuevo)
 
 - [ ] https://www.clinicahispananslaporte.com/services/sueros-vitaminados  — cambiada 2026-12-30
