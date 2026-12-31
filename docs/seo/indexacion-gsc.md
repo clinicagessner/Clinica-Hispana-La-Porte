@@ -6,32 +6,17 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispananslaporte.com/`, cuenta **clinicaporte@chnuevasalud.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-30; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 63 de 116 URLs del sitemap indexadas · 53 sin indexar (31 descubierta sin indexar · 20 desconocida · 2 rastreada sin indexar).
+**Estado (actualizado 2026-12-31; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 63 de 118 URLs del sitemap indexadas · 55 sin indexar (31 descubierta sin indexar · 20 desconocida · 2 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 20 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-24 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
+34 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 128  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
-
-- [x] https://www.clinicahispananslaporte.com/blog/hormigueo-mano-muneca-trabajo-repetitivo-la-porte  — post nuevo 2026-12-30 (blog semanal)
-- [x] https://www.clinicahispananslaporte.com/en/blog/hormigueo-mano-muneca-trabajo-repetitivo-la-porte  — post nuevo 2026-12-30 (blog semanal)
-- [x] https://www.clinicahispananslaporte.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-23 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · desconocida · pedida 2026-12-21 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/services/examenes-inmigracion  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/services/farmacia  — cambiada 2026-12-25 · desconocida · pedida 2026-12-11 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
-- [x] https://www.clinicahispananslaporte.com/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
-## Tanda 131 — cambios del 2026-12-30 (devueltas de la tanda enviada el 30/12 para dejar sitio al post nuevo)
+## Tanda 131 — cambios del 2026-12-30 (devueltas de la tanda enviada el 30/12 para dejar sitio al post nuevo)  📨 ENVIADA 31/12/2026
 
 - [ ] https://www.clinicahispananslaporte.com/services/sueros-vitaminados  — cambiada 2026-12-30
 - [ ] https://www.clinicahispananslaporte.com/services/ultrasonido  — cambiada 2026-12-30
-
-## Tanda 129
-
 - [ ] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-27 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 838 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
@@ -40,10 +25,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-14 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-07-29 · rastreada sin indexar · pedida 2026-12-21 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-12 · 0 impr.
+
+## Tanda 132
+
 - [ ] https://www.clinicahispananslaporte.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 
-## Tanda 130
+## Tanda 133
 
 - [ ] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-12 · 0 impr.
 - [ ] https://www.clinicahispananslaporte.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · desconocida · pedida 2026-12-04 · 0 impr.
@@ -638,3 +626,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispananslaporte.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-12-11 · 1 impr.
 - [x] https://www.clinicahispananslaporte.com/services/curacion-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-11 · 0 impr.
 - [x] https://www.clinicahispananslaporte.com/services/drenaje-abscesos  — cambiada 2026-12-25 · desconocida · pedida 2026-12-11 · 0 impr.
+
+## Tanda 128  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
+
+- [x] https://www.clinicahispananslaporte.com/blog/hormigueo-mano-muneca-trabajo-repetitivo-la-porte  — post nuevo 2026-12-30 (blog semanal)
+- [x] https://www.clinicahispananslaporte.com/en/blog/hormigueo-mano-muneca-trabajo-repetitivo-la-porte  — post nuevo 2026-12-30 (blog semanal)
+- [x] https://www.clinicahispananslaporte.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · desconocida · pedida 2026-12-21 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/examenes-inmigracion  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/farmacia  — cambiada 2026-12-25 · desconocida · pedida 2026-12-11 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
