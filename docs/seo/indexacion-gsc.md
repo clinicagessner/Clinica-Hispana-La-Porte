@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 34 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 131 — cambios del 2026-12-30 (devueltas de la tanda enviada el 30/12 para dejar sitio al post nuevo)  📨 ENVIADA 31/12/2026
+## Tanda 131 — cambios del 2026-12-30 (devueltas de la tanda enviada el 30/12 para dejar sitio al post nuevo)  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.clinicahispananslaporte.com/services/sueros-vitaminados  — cambiada 2026-12-30
-- [ ] https://www.clinicahispananslaporte.com/services/ultrasonido  — cambiada 2026-12-30
-- [ ] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-27 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 838 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · desconocida · pedida 2026-12-14 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-14 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-07-29 · rastreada sin indexar · pedida 2026-12-21 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-12 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/services/sueros-vitaminados  — cambiada 2026-12-30
+- [x] https://www.clinicahispananslaporte.com/services/ultrasonido  — cambiada 2026-12-30
+- [x] https://www.clinicahispananslaporte.com/services/vacunas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-11 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en  — cambiada 2026-12-27 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 838 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · desconocida · pedida 2026-12-14 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-21 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · desconocida · pedida 2026-12-14 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-07-29 · rastreada sin indexar · pedida 2026-12-21 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/examen-heces  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-12 · 0 impr.
 
 ## Tanda 132
 
