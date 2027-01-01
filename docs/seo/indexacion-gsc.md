@@ -13,18 +13,27 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 43 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 132  📨 ENVIADA 01/01/2027
+## Tanda 134 — cambios del 2027-01-02 (devueltas por error de GSC el 01/01)
 
-- [ ] https://www.clinicahispananslaporte.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-12 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/prueba-strep  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-12 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/salud-hombre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/suturas-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.clinicahispananslaporte.com/en/services/tiroides  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispananslaporte.com/en/services/prueba-strep  — cambiada 2027-01-02
+- [ ] https://www.clinicahispananslaporte.com/en/services/prueba-tuberculosis  — cambiada 2027-01-02
+- [ ] https://www.clinicahispananslaporte.com/en/services/salud-hombre  — cambiada 2027-01-02
+- [ ] https://www.clinicahispananslaporte.com/en/services/sueros-vitaminados  — cambiada 2027-01-02
+- [ ] https://www.clinicahispananslaporte.com/en/services/suturas-heridas  — cambiada 2027-01-02
+- [ ] https://www.clinicahispananslaporte.com/en/services/tiroides  — cambiada 2027-01-02
+
+## Tanda 132  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
+
+- [x] https://www.clinicahispananslaporte.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/farmacia  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-12 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/prueba-strep  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-12 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/salud-hombre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · desconocida · pedida 2026-12-12 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/suturas-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
+- [x] https://www.clinicahispananslaporte.com/en/services/tiroides  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
 
 ## Tanda 133
 
