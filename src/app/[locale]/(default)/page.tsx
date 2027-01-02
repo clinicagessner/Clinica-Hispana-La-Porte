@@ -30,8 +30,8 @@ export async function generateMetadata({
   // Meta de la home (landing de Ads): ≤155 caracteres. SITE_CONFIG.description
   // sigue siendo la descripción larga del schema, llms y manifest.
   const description = isEn
-    ? "Hispanic clinic in La Porte, TX: care in Spanish, walk-ins welcome, no insurance needed. Family medicine, lab, gynecology, DOT and immigration exams."
-    : "Clínica hispana en La Porte, TX: atención en español, sin cita y sin seguro. Medicina familiar, laboratorio, ginecología, examen DOT e inmigración.";
+    ? "Hispanic clinic in La Porte, TX: care in Spanish, walk-ins welcome, no insurance needed. Family medicine, lab, gynecology, DOT, immigration exams (paused)."
+    : "Clínica hispana en La Porte, TX: atención en español, sin cita y sin seguro. Medicina familiar, laboratorio, ginecología, DOT e inmigración (en pausa).";
   return {
     title,
     description,
