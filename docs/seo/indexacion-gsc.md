@@ -22,6 +22,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispananslaporte.com/en/services/suturas-heridas  — cambiada 2027-01-02
 - [ ] https://www.clinicahispananslaporte.com/en/services/tiroides  — cambiada 2027-01-02
 
+## Tanda 135 — cambios del 2027-01-02 (descripción de portada: I-693 en pausa)
+
+- [ ] https://www.clinicahispananslaporte.com/  — cambiada 2027-01-02
+- [ ] https://www.clinicahispananslaporte.com/en  — cambiada 2027-01-02
+
 ## Tanda 132  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
 
 - [x] https://www.clinicahispananslaporte.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-14 · 0 impr.
